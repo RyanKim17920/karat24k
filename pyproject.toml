@@ -1,0 +1,16 @@
+[project]
+name = "karat24k"
+version = "1.0.0"
+description = "Training, data pipeline and evaluation of Karat-24K, a 248M-parameter language model"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+# Python 3.12 is for everything except data stages 00 to 04 and 08, which are separate scripts for Python 3.10 (data/README.md).
+# The scripts run from the repository root. Pinned environments: requirements/train.txt, rl.txt, eval.txt and data.txt.
+
+[project.urls]
+Model = "https://huggingface.co/ryankim17920/karat-24k"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

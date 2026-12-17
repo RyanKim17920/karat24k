@@ -1,0 +1,10 @@
+{
+ "note": "Training sample of the tokenizer. sample_bytes: text per stage. window: GPT-2 tokens per sampled window. The end of each bin after train_share is the evaluation pool. raw_vocab counts the special tokens, build_tok.py cuts the merge list later.",
+ "sample_bytes": {"pretrain": 5.5e9, "midtrain": 1.5e9, "sft": 1.0e9},
+ "window": 2000000,
+ "bytes_per_gpt2_token": 4.4,
+ "train_share": 0.9,
+ "seed": 1234,
+ "raw_vocab": 49152,
+ "min_frequency": 2
+}

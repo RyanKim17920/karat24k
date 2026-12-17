@@ -1,0 +1,14 @@
+# Model, chat and training (Python 3.12). The CUDA 13 build of torch from PyPI needs a driver that supports CUDA 13.
+torch==2.15.0
+numpy==2.5.5
+safetensors==0.8.0
+tokenizers==0.23.3
+# The Kimi Delta Attention kernel, used on H100-class GPUs only. Other GPUs and the CPU do not need these packages.
+triton==3.9.0 ; sys_platform == "linux"
+tilelang==0.1.16 ; sys_platform == "linux"
+# The CUDA compiler that TileLang calls. All three parts must have the same version, and pip does not enforce that by itself.
+nvidia-cuda-nvcc==13.2.86 ; sys_platform == "linux"
+nvidia-cuda-crt==13.2.86 ; sys_platform == "linux"
+nvidia-nvvm==13.2.86 ; sys_platform == "linux"
+# Tests
+pytest==9.2.0

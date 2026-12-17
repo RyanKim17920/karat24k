@@ -1,0 +1,11 @@
+{"outputs": {
+ "math/train.jsonl": {"bytes": 84859433, "note": "no recorded hash: one metadata key of the GSM8K items has another name than in the released build. The size is the recorded one, because the new key has the same length"},
+ "math/panel.jsonl": {"bytes": 538881, "sha256": "e63412c7140b6cf6ce61c338126251e07f4c1ffee4b863caa111720197c08f41"},
+ "code/train.jsonl": {"bytes": 820272667, "sha256": "8d216021d852327b29041b8c1ebdb7d18bacc35e929eec10101dd2d7207efbca"},
+ "code/panel.jsonl": {"bytes": 1590769, "sha256": "85914cc2096f3accb1eaba1b40d38390ede99319a7c6d08ccda91409a9943b59"},
+ "if/train.jsonl": {"bytes": 572517654, "sha256": "deac30026eb9ec8ead99bb545bb478384aff934bb26b6ccd4985cb3d7eef0057"},
+ "if/panel.jsonl": {"bytes": 4577487, "sha256": "ed74ff0caab69f1179d8f6fecd506027e9bfe83312e0e23d3cccd6bb22752247"},
+ "agentic/train.jsonl": {"bytes": 824246493, "sha256": "cca9d9a05473c3a44c9053ad4688e3ecc1cc8ed05326aa65e2e257e38915d9c3"},
+ "agentic/panel.jsonl": {"bytes": 6518412, "sha256": "293dfe8f8ae916178f95f3bb38de3476b1bcba15bbb5dda24070edf4ccd382a7"},
+ "rl_ukeys.pre_backfill.npy": {"bytes": 1787104, "sha256": "74eb80aaef58e84a117ff4a3e32803a67daf86cc2cd9732dbc89fa38912cf710"}
+}}

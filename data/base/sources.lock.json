@@ -1,0 +1,17 @@
+{
+ "note": "Pins that the scripts of Stage 0 read. The upstreams of its other sources are in stages/01_pretrain/sources.lock.json.",
+ "pg19": {
+  "repo": "emozilla/pg19",
+  "repo_type": "dataset",
+  "revision": "c021754c8e01c5b1cc83a1f549c1f97fbbb756b8"
+ },
+ "main_phase": {
+  "note": "FineWeb-Edu bins in GPT-2 ids below $GOLDEN_DATA",
+  "files": [
+   {
+    "path": "fineweb-edu-100bt/train.bin",
+    "sha256": "dc6471225c11bd045ad0fdd97d49b91287572a4b859e4ab97d59ae0edd113c20"
+   }
+  ]
+ }
+}

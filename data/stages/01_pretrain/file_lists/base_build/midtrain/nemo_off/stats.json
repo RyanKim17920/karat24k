@@ -1,0 +1,17 @@
+{
+"repo": "nvidia/Llama-Nemotron-Post-Training-Dataset",
+"files": [
+{
+"file": "SFT/chat/chat.jsonl",
+"group": null
+},
+{
+"file": "SFT/safety/safety.jsonl",
+"group": null
+},
+{
+"file": "SFT/science/science.jsonl",
+"group": null
+}
+]
+}

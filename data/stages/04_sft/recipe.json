@@ -1,0 +1,51 @@
+{
+ "note": "Budgets, shares, limits and seeds of the SFT build, in tokens. tokens null = the whole source, max_tokens null = one window, flag_default null = the flag is never omitted.",
+ "parse": {
+  "before_rl_keys": ["openthink", "libremath", "finance", "math_v4_cot", "math_v4_tir", "sci_vendor", "sci_so", "agentic_v4", "if_chat_v4", "chat_v4", "ukisai", "compprog"],
+  "after_rl_keys": ["bluenimbus", "qcn_code", "glm52_code", "glm52_think", "minimax_code", "so_human", "cc_human"],
+  "token_cap": {
+   "math_v4_cot": 14e9, "math_v4_tir": 6e9, "sci_vendor": 6e9, "sci_so": 2.5e9, "openthink": 1e12, "libremath": 1e12, "compprog": 4e9,
+   "agentic_v4": 1e13, "if_chat_v4": 1e13, "chat_v4": 1e13, "ukisai": 1e12, "finance": 1e12, "bluenimbus": 1e12, "qcn_code": 1e12,
+   "glm52_code": 1e12, "glm52_think": 1e12, "minimax_code": 1e12, "so_human": 1e12, "cc_human": 1e12
+  }
+ },
+ "identity": {"conversations": 2400, "seed": 24},
+ "sources": {
+  "karat_identity": {"block": "identity", "tokens": null, "policy": "given", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "math_v4_cot": {"block": "reasoning", "tokens": 1.465e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": null},
+  "sci_vendor": {"block": "reasoning", "tokens": 0.45e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": null},
+  "openthink": {"block": "reasoning", "tokens": null, "policy": "on_pairoff", "flag_default": "on", "pair_share": 1.0, "max_tokens": null},
+  "libremath": {"block": "reasoning", "tokens": null, "policy": "on_pairoff", "flag_default": "on", "pair_share": 1.0, "max_tokens": null},
+  "agentic_v4": {"block": "agentic", "tokens": 0.40e9, "policy": "mix50", "flag_default": null, "pair_share": 1.0, "max_tokens": null},
+  "math_v4_tir": {"block": "agentic", "tokens": 0.25e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": null},
+  "ukisai": {"block": "agentic", "tokens": null, "policy": "mix50", "flag_default": null, "pair_share": 1.0, "max_tokens": null},
+  "finance": {"block": "agentic", "tokens": null, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "if_chat_v4": {"block": "if", "tokens": 0.755e9, "policy": "mix40", "flag_default": "off", "pair_share": 1.0, "max_tokens": null},
+  "chat_v4": {"block": "chat", "tokens": 0.80e9, "policy": "off_pairon", "flag_default": "off", "pair_share": 1.0, "max_tokens": null},
+  "sci_so": {"block": "reasoning", "tokens": 0.60e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": null},
+  "compprog": {"block": "reasoning", "tokens": 0.25e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": 16384},
+  "pub_omr_sft": {"block": "reasoning", "tokens": 0.03e9, "policy": "on", "flag_default": "on", "pair_share": 0.0, "max_tokens": null},
+  "pub_st2_think": {"block": "reasoning", "tokens": 0.06e9, "policy": "on_pairoff", "flag_default": "on", "pair_share": 1.0, "max_tokens": null},
+  "pub_st2_instruct": {"block": "chat", "tokens": 0.15e9, "policy": "off", "flag_default": "off", "pair_share": 0.0, "max_tokens": null},
+  "pub_oci": {"block": "code", "tokens": 0.45e9, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "pub_omi2": {"block": "short_math", "tokens": 0.25e9, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "pub_numina_sft": {"block": "short_math", "tokens": 0.15e9, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "bluenimbus": {"block": "code", "tokens": null, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "qcn_code": {"block": "code", "tokens": null, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "glm52_think": {"block": "code", "tokens": null, "policy": "on", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "glm52_code": {"block": "code", "tokens": null, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": null},
+  "minimax_code": {"block": "code", "tokens": null, "policy": "mix50", "flag_default": null, "pair_share": 0.5, "max_tokens": null},
+  "so_human": {"block": "code", "tokens": 0.15e9, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": 4096},
+  "cc_human": {"block": "code", "tokens": 0.10e9, "policy": "off", "flag_default": null, "pair_share": 0.0, "max_tokens": 8192}
+ },
+ "select": {
+  "seed": 2424,
+  "val_token_cap": 1500000,
+  "answers_per_prompt": {"default": 2, "source": {"math_v4_cot": 4, "sci_vendor": 4, "sci_so": 4, "cc_human": 3}},
+  "flag_omission_share": 0.10,
+  "tail_share": 0.10,
+  "tail_weight": {"block": {"agentic": 3.0, "if": 3.0}, "source_of_2026": 2.0, "other": 1.0}
+ },
+ "rebalance": {"windows": 48001, "seed": 0, "shares": {"reasoning": 0.20, "replay": 0.03}, "overfill": 1.003, "replay_start_token": 30000000000},
+ "clean": {"seed": 0, "max_think_tokens": 8000}
+}

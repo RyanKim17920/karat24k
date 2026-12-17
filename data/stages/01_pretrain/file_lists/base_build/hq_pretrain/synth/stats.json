@@ -1,0 +1,65 @@
+{
+"repo": "PleIAs/SYNTH",
+"files": [
+{
+"file": "synth_001.parquet",
+"group": null
+},
+{
+"file": "synth_002.parquet",
+"group": null
+},
+{
+"file": "synth_003.parquet",
+"group": null
+},
+{
+"file": "synth_004.parquet",
+"group": null
+},
+{
+"file": "synth_005.parquet",
+"group": null
+},
+{
+"file": "synth_006.parquet",
+"group": null
+},
+{
+"file": "synth_007.parquet",
+"group": null
+},
+{
+"file": "synth_008.parquet",
+"group": null
+},
+{
+"file": "synth_009.parquet",
+"group": null
+},
+{
+"file": "synth_010.parquet",
+"group": null
+},
+{
+"file": "synth_011.parquet",
+"group": null
+},
+{
+"file": "synth_012.parquet",
+"group": null
+},
+{
+"file": "synth_013.parquet",
+"group": null
+},
+{
+"file": "synth_014.parquet",
+"group": null
+},
+{
+"file": "synth_015.parquet",
+"group": null
+}
+]
+}

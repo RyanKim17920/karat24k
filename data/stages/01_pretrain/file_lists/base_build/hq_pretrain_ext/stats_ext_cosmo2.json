@@ -1,0 +1,17 @@
+{
+"repo": "HuggingFaceTB/smollm-corpus",
+"files": [
+{
+"file": "cosmopedia-v2/train-00043-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00050-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00057-of-00104.parquet",
+"group": null
+}
+]
+}

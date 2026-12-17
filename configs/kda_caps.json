@@ -1,0 +1,24 @@
+{
+  "bound_at_step": 73099,
+  "relative_cap": 2.0,
+  "caps": {
+    "blocks.0.attn.log_decay_rate": 4.409948823931527,
+    "blocks.1.attn.log_decay_rate": 4.574290512087655,
+    "blocks.2.attn.log_decay_rate": 3.9702675323513272,
+    "blocks.3.attn.log_decay_rate": 4.443802831652475,
+    "blocks.5.attn.log_decay_rate": 4.43524312782557,
+    "blocks.6.attn.log_decay_rate": 3.55421399879725,
+    "blocks.8.attn.log_decay_rate": 3.872951028826547,
+    "blocks.9.attn.log_decay_rate": 3.581902263644052,
+    "blocks.11.attn.log_decay_rate": 3.6781284790066007,
+    "blocks.12.attn.log_decay_rate": 4.031749008181405,
+    "blocks.14.attn.log_decay_rate": 4.28479146766932,
+    "blocks.15.attn.log_decay_rate": 4.120049951556039,
+    "blocks.17.attn.log_decay_rate": 4.156906364443612,
+    "blocks.18.attn.log_decay_rate": 3.764606950762582,
+    "blocks.20.attn.log_decay_rate": 4.320712326052499,
+    "blocks.21.attn.log_decay_rate": 4.152470586779428,
+    "blocks.22.attn.log_decay_rate": 3.93763422775538,
+    "blocks.23.attn.log_decay_rate": 3.043178318026376
+  }
+}

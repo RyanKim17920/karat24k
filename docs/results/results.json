@@ -1,0 +1,345 @@
+{
+ "what": "Scores behind the tables in docs/evaluation.md. All values are fractions.",
+ "where_the_numbers_come_from": { "release": "Release document written on 2026-12-12, when the final evaluation ran. We found no raw outputs or score files of this evaluation, so these values cannot be recomputed from files and have three decimals.", "rl-joint-step75": "Same release document. Saved score files on the full test sets match it to three decimals for seven rows: MBPP+, HumanEval+, IFEval mean and prompt strict, and bfcl_simple, bfcl_multiple and bfcl_parallel. The other values trace only to the document and have three decimals.", "sft": "Score files of the evaluation run. They agree with the release document to three decimals.", "baselines": "Score files of the evaluation run. They agree with the release document to three decimals, except the SmolLM2-360M-Instruct bfcl_v4 rows (see notes)." },
+ "models": { "release": "model.pt, MOPD step 50", "rl-joint-step75": "rl-joint-step75 in karat-24k-checkpoints, joint RL step 75, the starting point of MOPD", "sft": "sft in karat-24k-checkpoints, the starting point of RL", "LFM2.5-350M": "LiquidAI/LFM2.5-350M", "LFM2-350M": "LiquidAI/LFM2-350M", "SmolLM2-360M-Instruct": "HuggingFaceTB/SmolLM2-360M-Instruct", "KLM-1.6-Chat": "MinimaLabs/KLM-1.6-Chat" },
+ "protocol": {
+  "decoding": "greedy, zero-shot chat prompts, full test sets, our own harness",
+  "karat": "fp32, trained loop count 2, 'Reasoning: off' unless the name says reasoning_on",
+  "baselines": "bf16, transformers 5.24.1, each model's own chat template, thinking off where the template has a switch. Model revisions were not recorded.",
+  "max_new_tokens": { "gsm8k": 1024, "gsm8k_reasoning_on": 3072, "math500": 2048, "math500_reasoning_on": 4096, "ifeval": 1536, "humaneval_plus": 1024, "mbpp_plus": 1024, "mmlu": 256, "bfcl_simple": 384, "bfcl_multiple": 384, "bfcl_parallel": 512, "needle": 48, "bfcl_v4": 512, "tool_simulator_per_turn": 256 },
+  "se": "Binomial standard error, sqrt(p(1-p)/n). Approximate for ifeval_mean_of_4, which averages four metrics.",
+  "cut_off_at_limit": "Share of answers that stopped at the token limit. Inside results it is given only where a score file has it. For release and rl-joint-step75 only the MATH-500 shares are known. They are in release_length and come from the release document.",
+  "ifeval_mean_of_4": "Mean of prompt-level and instruction-level accuracy, strict and loose."
+ },
+ "notes": [
+  "The bfcl_simple, bfcl_multiple and bfcl_parallel rows are our harness's own scoring of three BFCL categories. The bfcl_v4 rows use the official bfcl_eval scorer and a prompt handler of ours.",
+  "The tables show these values in percent with one decimal. Half-way values are rounded up, for example 0.7825 to 78.3.",
+  "bfcl_v4_overall_partial is not the leaderboard number. Web search, Java and JavaScript were not run, and the official weights are rescaled over what ran.",
+  "BFCL v4 context limits: KLM-1.6-Chat 16,384 tokens, SmolLM2-360M-Instruct 8,192, Karat 65,536 by harness default, no cap for the LFM models. An entry that does not fit counts as failed.",
+  "BFCL v4 was run twice on the sft checkpoint. Overall came out at 0.194 in the run used here and 0.190 in the other one. Only multi-turn and memory differed. For comparison, release and rl-joint-step75 are 0.009 apart (0.190 and 0.199).",
+  "tool_simulator rows come from our own multi-turn tool-use simulator. The models were trained on tasks from the same simulator, and these are 600 held-out tasks. The call rates are shares of all calls made in those tasks.",
+  "LiveCodeBench was run on the baselines and the sft checkpoint but not on the release, so it is left out.",
+  "The release step was picked by comparing MOPD steps 25, 50 and 75 on checks that include subsets of these benchmarks. That gives the release scores a small selection bias.",
+  "The SmolLM2-360M-Instruct bfcl_v4 rows come from a later run of the released eval code, after a fix that passes the system message of an item to this model. The 668 entries whose prompt changes were generated again. The other 4,199 were kept from a run without the fix. The first published overall was 0.102."
+ ],
+ "results": {
+  "gsm8k": {
+   "n": 1319,
+   "scores": {
+    "release": { "value": 0.522, "se": 0.014 },
+    "rl-joint-step75": { "value": 0.502, "se": 0.014 },
+    "sft": { "value": 0.487491, "se": 0.0138, "cut_off_at_limit": 0.0644 },
+    "LFM2.5-350M": { "value": 0.299469, "se": 0.0126, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.411676, "se": 0.0136, "cut_off_at_limit": 0.0091 },
+    "SmolLM2-360M-Instruct": { "value": 0.067475, "se": 0.0069, "cut_off_at_limit": 0.1926 },
+    "KLM-1.6-Chat": { "value": 0.217589, "se": 0.0114, "cut_off_at_limit": 0.1145 }
+   }
+  },
+  "gsm8k_reasoning_on": {
+   "n": 1319,
+   "scores": {
+    "release": { "value": 0.504, "se": 0.014 },
+    "rl-joint-step75": { "value": 0.498, "se": 0.014 },
+    "sft": { "value": 0.463988, "se": 0.0137, "cut_off_at_limit": 0.1751 }
+   }
+  },
+  "math500": {
+   "n": 500,
+   "scores": {
+    "release": { "value": 0.304, "se": 0.021 },
+    "rl-joint-step75": { "value": 0.276, "se": 0.02 },
+    "sft": { "value": 0.268, "se": 0.0198, "cut_off_at_limit": 0.262 },
+    "LFM2.5-350M": { "value": 0.136, "se": 0.0153, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.202, "se": 0.018, "cut_off_at_limit": 0.018 },
+    "SmolLM2-360M-Instruct": { "value": 0.004, "se": 0.0028, "cut_off_at_limit": 0.43 },
+    "KLM-1.6-Chat": { "value": 0.164, "se": 0.0166, "cut_off_at_limit": 0.31 }
+   }
+  },
+  "math500_reasoning_on": {
+   "n": 500,
+   "scores": {
+    "release": { "value": 0.286, "se": 0.02 },
+    "rl-joint-step75": { "value": 0.278, "se": 0.02 },
+    "sft": { "value": 0.22, "se": 0.0185, "cut_off_at_limit": 0.434 }
+   }
+  },
+  "mbpp_plus": {
+   "n": 378,
+   "scores": {
+    "release": { "value": 0.315, "se": 0.024 },
+    "rl-joint-step75": { "value": 0.323, "se": 0.024 },
+    "sft": { "value": 0.251323, "se": 0.0223, "cut_off_at_limit": 0.0952 },
+    "LFM2.5-350M": { "value": 0.280423, "se": 0.0231, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.074074, "se": 0.0135, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.238095, "se": 0.0219, "cut_off_at_limit": 0.0159 },
+    "KLM-1.6-Chat": { "value": 0.185185, "se": 0.02, "cut_off_at_limit": 0.0026 }
+   }
+  },
+  "humaneval_plus": {
+   "n": 164,
+   "scores": {
+    "release": { "value": 0.177, "se": 0.03 },
+    "rl-joint-step75": { "value": 0.177, "se": 0.03 },
+    "sft": { "value": 0.170732, "se": 0.0294, "cut_off_at_limit": 0.0915 },
+    "LFM2.5-350M": { "value": 0.134146, "se": 0.0266, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.097561, "se": 0.0232, "cut_off_at_limit": 0.0061 },
+    "SmolLM2-360M-Instruct": { "value": 0.189024, "se": 0.0306, "cut_off_at_limit": 0.0671 },
+    "KLM-1.6-Chat": { "value": 0.134146, "se": 0.0266, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "mmlu": {
+   "n": 14042,
+   "scores": {
+    "release": { "value": 0.362, "se": 0.004 },
+    "rl-joint-step75": { "value": 0.354, "se": 0.004 },
+    "sft": { "value": 0.361487, "se": 0.0041, "cut_off_at_limit": 0.0942 },
+    "LFM2.5-350M": { "value": 0.378009, "se": 0.0041, "cut_off_at_limit": 0.0016 },
+    "LFM2-350M": { "value": 0.367968, "se": 0.0041, "cut_off_at_limit": 0.1049 },
+    "SmolLM2-360M-Instruct": { "value": 0.254024, "se": 0.0037, "cut_off_at_limit": 0.0001 },
+    "KLM-1.6-Chat": { "value": 0.265062, "se": 0.0037, "cut_off_at_limit": 0.0039 }
+   }
+  },
+  "ifeval_mean_of_4": {
+   "n": 541,
+   "scores": {
+    "release": { "value": 0.498, "se": 0.021 },
+    "rl-joint-step75": { "value": 0.5, "se": 0.021 },
+    "sft": { "value": 0.407503, "se": 0.0211, "cut_off_at_limit": 0.5194 },
+    "LFM2.5-350M": { "value": 0.771702, "se": 0.018, "cut_off_at_limit": 0.0591 },
+    "LFM2-350M": { "value": 0.647829, "se": 0.0205, "cut_off_at_limit": 0.0555 },
+    "SmolLM2-360M-Instruct": { "value": 0.398423, "se": 0.021, "cut_off_at_limit": 0.3475 },
+    "KLM-1.6-Chat": { "value": 0.697413, "se": 0.0198, "cut_off_at_limit": 0.0129 }
+   }
+  },
+  "ifeval_prompt_strict": {
+   "n": 541,
+   "scores": {
+    "release": { "value": 0.42, "se": 0.021 },
+    "rl-joint-step75": { "value": 0.414, "se": 0.021 },
+    "sft": { "value": 0.321627, "se": 0.0201 },
+    "LFM2.5-350M": { "value": 0.715342, "se": 0.0194 },
+    "LFM2-350M": { "value": 0.567468, "se": 0.0213 },
+    "SmolLM2-360M-Instruct": { "value": 0.327172, "se": 0.0202 },
+    "KLM-1.6-Chat": { "value": 0.628466, "se": 0.0208 }
+   }
+  },
+  "bfcl_simple": {
+   "n": 400,
+   "scores": {
+    "release": { "value": 0.74, "se": 0.022 },
+    "rl-joint-step75": { "value": 0.725, "se": 0.022 },
+    "sft": { "value": 0.72, "se": 0.0224, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.81, "se": 0.0196, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.7825, "se": 0.0206, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.1425, "se": 0.0175, "cut_off_at_limit": 0.2 },
+    "KLM-1.6-Chat": { "value": 0.6925, "se": 0.0231, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "bfcl_multiple": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.75, "se": 0.031 },
+    "rl-joint-step75": { "value": 0.69, "se": 0.033 },
+    "sft": { "value": 0.73, "se": 0.0314, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.63, "se": 0.0341, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.44, "se": 0.0351, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.075, "se": 0.0186, "cut_off_at_limit": 0.285 },
+    "KLM-1.6-Chat": { "value": 0.645, "se": 0.0338, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "bfcl_parallel": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.605, "se": 0.035 },
+    "rl-joint-step75": { "value": 0.585, "se": 0.035 },
+    "sft": { "value": 0.58, "se": 0.0349, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.56, "se": 0.0351, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.42, "se": 0.0349, "cut_off_at_limit": 0.005 },
+    "SmolLM2-360M-Instruct": { "value": 0.01, "se": 0.007, "cut_off_at_limit": 0.26 },
+    "KLM-1.6-Chat": { "value": 0.25, "se": 0.0306, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "needle_8k": {
+   "n": 50,
+   "scores": {
+    "release": { "value": 1.0, "se": 0.0 },
+    "rl-joint-step75": { "value": 1.0, "se": 0.0 },
+    "sft": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.94, "se": 0.0336, "cut_off_at_limit": 0.0 },
+    "KLM-1.6-Chat": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "needle_32k": {
+   "n": 50,
+   "scores": {
+    "release": { "value": 1.0, "se": 0.0 },
+    "rl-joint-step75": { "value": 1.0, "se": 0.0 },
+    "sft": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "KLM-1.6-Chat": { "value": 0.86, "se": 0.0491, "cut_off_at_limit": 0.28 }
+   }
+  },
+  "tool_simulator_success": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.92, "se": 0.011 },
+    "rl-joint-step75": { "value": 0.898, "se": 0.012 },
+    "sft": { "value": 0.905, "se": 0.012 }
+   }
+  },
+  "tool_simulator_duplicate_call_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.007 },
+    "rl-joint-step75": { "value": 0.008 },
+    "sft": { "value": 0.008304 }
+   }
+  },
+  "tool_simulator_repeat_previous_call_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.003 },
+    "rl-joint-step75": { "value": 0.004 },
+    "sft": { "value": 0.002622 }
+   }
+  },
+  "tool_simulator_error_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.051 },
+    "rl-joint-step75": { "value": 0.055 },
+    "sft": { "value": 0.053322 }
+   }
+  },
+  "bfcl_v4_overall_partial": {
+   "n": 4756,
+   "scores": {
+    "release": { "value": 0.19 },
+    "rl-joint-step75": { "value": 0.199 },
+    "sft": { "value": 0.193672 },
+    "LFM2.5-350M": { "value": 0.222644 },
+    "LFM2-350M": { "value": 0.15772 },
+    "SmolLM2-360M-Instruct": { "value": 0.095664 },
+    "KLM-1.6-Chat": { "value": 0.108251 }
+   }
+  },
+  "bfcl_v4_non_live": {
+   "n": 1000,
+   "scores": {
+    "release": { "value": 0.614 },
+    "rl-joint-step75": { "value": 0.621 },
+    "sft": { "value": 0.595 },
+    "LFM2.5-350M": { "value": 0.64125 },
+    "LFM2-350M": { "value": 0.45 },
+    "SmolLM2-360M-Instruct": { "value": 0.05875 },
+    "KLM-1.6-Chat": { "value": 0.431875 }
+   }
+  },
+  "bfcl_v4_live": {
+   "n": 1351,
+   "scores": {
+    "release": { "value": 0.396 },
+    "rl-joint-step75": { "value": 0.369 },
+    "sft": { "value": 0.375278 },
+    "LFM2.5-350M": { "value": 0.515914 },
+    "LFM2-350M": { "value": 0.276092 },
+    "SmolLM2-360M-Instruct": { "value": 0.031828 },
+    "KLM-1.6-Chat": { "value": 0.284234 }
+   }
+  },
+  "bfcl_v4_irrelevance": {
+   "n": 1124,
+   "scores": {
+    "release": { "value": 0.715 },
+    "rl-joint-step75": { "value": 0.829 },
+    "sft": { "value": 0.671983 },
+    "LFM2.5-350M": { "value": 0.825094 },
+    "LFM2-350M": { "value": 0.696267 },
+    "SmolLM2-360M-Instruct": { "value": 0.694023 },
+    "KLM-1.6-Chat": { "value": 0.159945 }
+   }
+  },
+  "bfcl_v4_multi_turn": {
+   "n": 800,
+   "scores": {
+    "release": { "value": 0.014 },
+    "rl-joint-step75": { "value": 0.004 },
+    "sft": { "value": 0.015 },
+    "LFM2.5-350M": { "value": 0.04125 },
+    "LFM2-350M": { "value": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.0 },
+    "KLM-1.6-Chat": { "value": 0.0 }
+   }
+  },
+  "bfcl_v4_memory": {
+   "n": 465,
+   "scores": {
+    "release": { "value": 0.034 },
+    "rl-joint-step75": { "value": 0.041 },
+    "sft": { "value": 0.062366 },
+    "LFM2.5-350M": { "value": 0.030108 },
+    "LFM2-350M": { "value": 0.03871 },
+    "SmolLM2-360M-Instruct": { "value": 0.043011 },
+    "KLM-1.6-Chat": { "value": 0.051613 }
+   }
+  },
+  "bfcl_v4_multi_turn_base_repeat_call_rate": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.442 },
+    "rl-joint-step75": { "value": 0.473 },
+    "sft": { "value": 0.607281 },
+    "LFM2.5-350M": { "value": 0.024452 }
+   }
+  }
+ },
+ "release_vs_joint_rl_paired": {
+  "note": "Per-item paired comparison on the full sets, from the release document. ifeval is prompt strict.",
+  "results": {
+   "bfcl_multiple": { "joint_rl": 0.69, "release": 0.75, "delta": 0.06, "paired_se": 0.02, "z": 3.1, "n": 200 },
+   "bfcl_parallel": { "joint_rl": 0.585, "release": 0.605, "delta": 0.02, "paired_se": 0.021, "z": 0.9, "n": 200 },
+   "bfcl_simple": { "joint_rl": 0.725, "release": 0.74, "delta": 0.015, "paired_se": 0.01, "z": 1.5, "n": 400 },
+   "gsm8k": { "joint_rl": 0.502, "release": 0.522, "delta": 0.02, "paired_se": 0.012, "z": 1.7, "n": 1319 },
+   "gsm8k_reasoning_on": { "joint_rl": 0.498, "release": 0.504, "delta": 0.006, "paired_se": 0.013, "z": 0.5, "n": 1319 },
+   "humaneval_plus": { "joint_rl": 0.177, "release": 0.177, "delta": 0.0, "paired_se": 0.017, "z": 0.0, "n": 164 },
+   "ifeval_prompt_strict": { "joint_rl": 0.414, "release": 0.42, "delta": 0.006, "paired_se": 0.015, "z": 0.4, "n": 541 },
+   "math500": { "joint_rl": 0.276, "release": 0.304, "delta": 0.028, "paired_se": 0.018, "z": 1.6, "n": 500 },
+   "math500_reasoning_on": { "joint_rl": 0.278, "release": 0.286, "delta": 0.008, "paired_se": 0.017, "z": 0.5, "n": 500 },
+   "mbpp_plus": { "joint_rl": 0.323, "release": 0.315, "delta": -0.008, "paired_se": 0.015, "z": -0.5, "n": 378 },
+   "mmlu": { "joint_rl": 0.354, "release": 0.362, "delta": 0.008, "paired_se": 0.003, "z": 3.2, "n": 14042 }
+  }
+ },
+ "release_length": {
+  "note": "MATH-500, from the release document.",
+  "mean_tokens": { "release": 646, "release_reasoning_on": 1210, "rl-joint-step75": 434, "rl-joint-step75_reasoning_on": 913 },
+  "cut_off_at_limit": { "release": 0.136, "release_reasoning_on": 0.154, "rl-joint-step75": 0.056, "rl-joint-step75_reasoning_on": 0.066 }
+ },
+ "other_heldout_environments": {
+  "note": "Success rate. The sft column is from a score file, the others from the release document.",
+  "results": {
+   "reasoning_gym_heldout": { "n": 600, "sft": 0.163333, "rl-joint-step75": 0.148, "mopd-step25": 0.168, "release": 0.165 },
+   "reasoning_gym_heldout_reasoning_on": { "n": 600, "sft": 0.156667, "rl-joint-step75": 0.235, "mopd-step25": 0.235, "release": 0.253 },
+   "workplace_assistant_heldout": { "n": 545, "sft": 0.044037, "rl-joint-step75": 0.004, "mopd-step25": 0.062, "release": 0.079 }
+  }
+ },
+ "klm_thinking_on": {
+  "note": "KLM-1.6-Chat thinks by default. These are its scores with thinking on, from a score file. The main table has thinking off.",
+  "results": {
+   "bfcl_multiple": { "value": 0.485, "n": 200, "cut_off_at_limit": 0.365 },
+   "bfcl_parallel": { "value": 0.2, "n": 200, "cut_off_at_limit": 0.33 },
+   "bfcl_simple": { "value": 0.5225, "n": 400, "cut_off_at_limit": 0.315 },
+   "gsm8k": { "value": 0.281274, "n": 1319, "cut_off_at_limit": 0.1895 },
+   "humaneval_plus": { "value": 0.121951, "n": 164, "cut_off_at_limit": 0.0488 },
+   "math500": { "value": 0.172, "n": 500, "cut_off_at_limit": 0.418 },
+   "mbpp_plus": { "value": 0.108466, "n": 378, "cut_off_at_limit": 0.3862 },
+   "mmlu": { "value": 0.116508, "n": 14042, "cut_off_at_limit": 0.9553 },
+   "needle_32k": { "value": 0.0, "n": 50, "cut_off_at_limit": 1.0 },
+   "needle_8k": { "value": 0.0, "n": 50, "cut_off_at_limit": 1.0 },
+   "ifeval_mean_of_4": { "value": 0.694328, "n": 541, "cut_off_at_limit": 0.1516 },
+   "ifeval_prompt_strict": { "value": 0.634011, "n": 541 }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "workplace_assistant": {
+  "repo": "nvidia/Nemotron-RL-agent-workplace_assistant",
+  "repo_type": "dataset",
+  "revision": "3a970327bcd9aea3849d40787ce75f40f26d0546",
+  "files": [
+   {
+    "path": "validation.jsonl",
+    "sha256": "6cce92f9cd8807983c4aa8f1006d5fab5e8c4f16ae28b90222739d98905df01b"
+   }
+  ]
+ }
+}

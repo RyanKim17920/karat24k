@@ -1,0 +1,24 @@
+{
+ "what": "BFCL v4 accuracy by category, scored by the official bfcl_eval evaluator. Web search, Java and JavaScript were not run.",
+ "note": "The per-category scores of the release and of rl-joint-step75 were not kept. Their group scores are in results.json.",
+ "categories": {
+  "live_irrelevance": { "n": 884, "sft": 0.660633, "LFM2.5-350M": 0.791855, "LFM2-350M": 0.642534, "SmolLM2-360M-Instruct": 0.54638, "KLM-1.6-Chat": 0.290724 },
+  "live_multiple": { "n": 1053, "sft": 0.352327, "LFM2.5-350M": 0.505223, "LFM2-350M": 0.245014, "SmolLM2-360M-Instruct": 0.02754, "KLM-1.6-Chat": 0.253561 },
+  "live_parallel_multiple": { "n": 24, "sft": 0.208333, "LFM2.5-350M": 0.5, "LFM2-350M": 0.041667, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.166667 },
+  "live_parallel": { "n": 16, "sft": 0.625, "LFM2.5-350M": 0.5625, "LFM2-350M": 0.125, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.125 },
+  "live_relevance": { "n": 16, "sft": 0.6875, "LFM2.5-350M": 0.75, "LFM2-350M": 0.75, "SmolLM2-360M-Instruct": 0.4375, "KLM-1.6-Chat": 0.875 },
+  "live_simple": { "n": 258, "sft": 0.468992, "LFM2.5-350M": 0.55814, "LFM2-350M": 0.434109, "SmolLM2-360M-Instruct": 0.054264, "KLM-1.6-Chat": 0.430233 },
+  "multi_turn_base": { "n": 200, "sft": 0.02, "LFM2.5-350M": 0.055, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_long_context": { "n": 200, "sft": 0.025, "LFM2.5-350M": 0.035, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_miss_func": { "n": 200, "sft": 0.005, "LFM2.5-350M": 0.015, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_miss_param": { "n": 200, "sft": 0.01, "LFM2.5-350M": 0.06, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "irrelevance": { "n": 240, "sft": 0.683333, "LFM2.5-350M": 0.858333, "LFM2-350M": 0.75, "SmolLM2-360M-Instruct": 0.841667, "KLM-1.6-Chat": 0.029167 },
+  "multiple": { "n": 200, "sft": 0.75, "LFM2.5-350M": 0.63, "LFM2-350M": 0.475, "SmolLM2-360M-Instruct": 0.055, "KLM-1.6-Chat": 0.625 },
+  "parallel_multiple": { "n": 200, "sft": 0.375, "LFM2.5-350M": 0.535, "LFM2-350M": 0.115, "SmolLM2-360M-Instruct": 0.015, "KLM-1.6-Chat": 0.14 },
+  "parallel": { "n": 200, "sft": 0.53, "LFM2.5-350M": 0.585, "LFM2-350M": 0.42, "SmolLM2-360M-Instruct": 0.03, "KLM-1.6-Chat": 0.285 },
+  "simple_python": { "n": 400, "sft": 0.725, "LFM2.5-350M": 0.815, "LFM2-350M": 0.79, "SmolLM2-360M-Instruct": 0.135, "KLM-1.6-Chat": 0.6775 },
+  "memory_kv": { "n": 155, "sft": 0.045161, "LFM2.5-350M": 0.03871, "LFM2-350M": 0.006452, "SmolLM2-360M-Instruct": 0.051613, "KLM-1.6-Chat": 0.03871 },
+  "memory_rec_sum": { "n": 155, "sft": 0.103226, "LFM2.5-350M": 0.045161, "LFM2-350M": 0.070968, "SmolLM2-360M-Instruct": 0.051613, "KLM-1.6-Chat": 0.03871 },
+  "memory_vector": { "n": 155, "sft": 0.03871, "LFM2.5-350M": 0.006452, "LFM2-350M": 0.03871, "SmolLM2-360M-Instruct": 0.025806, "KLM-1.6-Chat": 0.077419 }
+ }
+}

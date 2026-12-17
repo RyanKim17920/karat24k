@@ -1,0 +1,85 @@
+{
+"repo": "HuggingFaceTB/smollm-corpus",
+"files": [
+{
+"file": "cosmopedia-v2/train-00007-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00014-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00021-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00028-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00035-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00042-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00049-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00056-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00063-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00070-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00077-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00084-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00091-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00098-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00001-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00008-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00015-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00022-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00029-of-00104.parquet",
+"group": null
+},
+{
+"file": "cosmopedia-v2/train-00036-of-00104.parquet",
+"group": null
+}
+]
+}

@@ -1,0 +1,21 @@
+# Evaluation. Use its own environment: bfcl-eval pins an older numpy. nltk also needs its punkt_tab data.
+bfcl-eval==2026.3.23
+huggingface-hub==2.7.0
+immutabledict==4.3.1
+langdetect==1.0.9
+math-verify==0.9.0
+nltk==3.10.4
+numpy==1.26.4
+packaging==26.4
+pandas==3.0.6
+# pyarrow 26 refuses numpy 1.26
+pyarrow==25.0.1
+reasoning-gym==0.1.25
+safetensors==0.8.0
+soundfile==0.14.0
+sympy==1.14.0
+tokenizers==0.23.3
+torch==2.15.0
+transformers==5.27.1
+# Tests
+pytest==9.2.0

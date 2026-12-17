@@ -1,0 +1,77 @@
+{
+"repo": "allenai/dolma3_dolmino_mix-100B-1125",
+"files": [
+{
+"file": "data/ingredient1-tinymath-mind/output_000.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_00.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_001.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_01.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_002.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_02.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_003.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_03.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_004.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_04.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_005.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_05.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_006.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_06.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_007.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_07.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_008.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_08.jsonl.zst",
+"group": "tinymath-pot"
+}
+]
+}

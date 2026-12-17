@@ -1,0 +1,14 @@
+{
+ "external_data": "none. Every name, word and value comes from lists in agentic_sim/*.py",
+ "tokenizer": {"path": "tokenizer/tokenizer.json", "sha256": "f302701771ffc9f25899ab0542ccb4301ae42643e7e78ddc9caef79aebd810e3"},
+ "python": {"original_build": "3.10.14", "checked_with": "3.12.11"},
+ "packages": {"numpy": "2.2.6", "tokenizers": "0.22.2"},
+ "seeds": {
+  "note": "first seed and number of seeds",
+  "sft": [0, 235000],
+  "rl_train": [10000000, 80000],
+  "rl_panel": [20000000, 1000],
+  "rl_heldout": [30000000, 3600],
+  "rl_exclusion_set": [0, 250000]
+ }
+}

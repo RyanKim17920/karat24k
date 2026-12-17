@@ -1,0 +1,7 @@
+{
+ "note": "Choices of the Reasoning Gym set. Item i of a dataset is seeded by seed + i, so the training and the held-out range never meet. build_day is the date that time_intervals writes into its metadata. rg_tasks.json has the counts per task.",
+ "train_seed": 1000,
+ "heldout_seed": 10000000,
+ "build_day": [2026, 12, 11],
+ "items": 600
+}

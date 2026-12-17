@@ -1,0 +1,246 @@
+{
+ "init_ckpt": "$RUN_DIR/sft/final_ema.pt",
+ "model_config": "configs/model.json",
+ "out_dir": "$RUN_DIR/rl_agentic_code",
+ "pools_dir": "$DATA_DIR/rl",
+ "domain_pools": {
+  "agentic_mt": "$DATA_DIR/agentic_sim/rl"
+ },
+ "domains": [
+  "agentic",
+  "agentic_mt",
+  "code"
+ ],
+ "dtype": "float32",
+ "seed": 1234,
+ "prompt_eos_prefix": true,
+ "steps": 50,
+ "groups_per_step": 128,
+ "lr": 3.75e-07,
+ "warmup_steps": 5,
+ "betas": [
+  0.9,
+  0.99
+ ],
+ "weight_decay": 0.0,
+ "grad_clip": 1.0,
+ "freeze_ngram": true,
+ "freeze_regex": "ngram_table_",
+ "train_tokens_per_mb": 8192,
+ "temperature": 1.0,
+ "max_new": {
+  "math": 4096,
+  "code": 4096,
+  "if": 5632,
+  "agentic": 1024,
+  "agentic_mt": 1024
+ },
+ "agent_episode_tokens": 4096,
+ "agent_max_turns": 8,
+ "agentic_mt_episode_tokens": 6144,
+ "agentic_mt_max_turns": 14,
+ "agentic_mt_tiers": [
+  1,
+  2,
+  3
+ ],
+ "agentic_mt_share": 0.15,
+ "agentic_mt_err_resend_pen": 0.25,
+ "sample_rows": 256,
+ "cache_gb": 60.0,
+ "probe_n": 4,
+ "g_min": 8,
+ "g_max": 16,
+ "g_minority": 2.0,
+ "abandon_p": 0.03,
+ "prior_a": 1.0,
+ "prior_b": 1.0,
+ "max_rounds": 1,
+ "skip_panel0": true,
+ "hard_floor": {
+  "code": [
+   0.25,
+   0.4,
+   100
+  ],
+  "math": [
+   0.25,
+   0.4,
+   100
+  ]
+ },
+ "hard_src": {
+  "code": [
+   "X-Coder-RL-40k",
+   "Nemotron-RL-coding-competitive_coding",
+   "TACO-verified@MEDIUM",
+   "TACO-verified@MEDIUM_HARD",
+   "TACO-verified@HARD",
+   "TACO-verified@VERY_HARD",
+   "SYNTHETIC-1@competition",
+   "SYNTHETIC-1@HARD",
+   "SYNTHETIC-1@VERY_HARD"
+  ],
+  "math": [
+   "DAPO-Math-17k",
+   "AceReason-Math",
+   "Nemotron-RL-math-OpenMathReasoning",
+   "Polaris-Dataset-53K@0/8",
+   "Polaris-Dataset-53K@1/8",
+   "Polaris-Dataset-53K@2/8",
+   "DeepMath-103K@6.0",
+   "DeepMath-103K@6.5",
+   "DeepMath-103K@7.0",
+   "DeepMath-103K@7.5",
+   "DeepMath-103K@8.0",
+   "DeepMath-103K@8.5",
+   "DeepMath-103K@9.0"
+  ]
+ },
+ "pass_target": [
+  0.5,
+  0.25,
+  100
+ ],
+ "target_floor": 0.3,
+ "retire_pass": 0.9,
+ "easy_cap": {
+  "code": [
+   0.4,
+   0.15,
+   100
+  ],
+  "math": [
+   0.4,
+   0.15,
+   100
+  ]
+ },
+ "easy_src": {
+  "code": [
+   "OpenCodeInstruct",
+   "Dolci-RL-Zero-Code-7B@assert_lines",
+   "TACO-verified@EASY",
+   "SYNTHETIC-1@0",
+   "SYNTHETIC-1@EASY"
+  ],
+  "math": [
+   "gsm8k/train",
+   "LibreMath-v1",
+   "Polaris-Dataset-53K@7/8",
+   "Polaris-Dataset-53K@6/8",
+   "DeepMath-103K@-1.0",
+   "DeepMath-103K@1.0",
+   "DeepMath-103K@1.5",
+   "DeepMath-103K@2.0",
+   "DeepMath-103K@2.5",
+   "DeepMath-103K@3.0",
+   "DeepMath-103K@3.5",
+   "DeepMath-103K@4.0"
+  ]
+ },
+ "max_call_samples": 1600,
+ "oversample_cap": 8.0,
+ "probe_yield0": 0.15,
+ "replay_frac": 0.25,
+ "replay_buffer": 2048,
+ "retire_p": 0.9,
+ "refresh_decay": 0.5,
+ "pool_log_every": 1,
+ "mode_flip": {
+  "math": 0.25,
+  "code": 0.8
+ },
+ "src_weight": {
+  "code": {
+   "OpenCodeInstruct": 1.0,
+   "Dolci-RL-Zero-Code-7B@assert_lines": 1.0,
+   "Dolci-RL-Zero-Code-7B@stdio": 0.3,
+   "TACO-verified@EASY": 1.0,
+   "TACO-verified": 0.2,
+   "SYNTHETIC-1@0": 1.0,
+   "SYNTHETIC-1": 0.2,
+   "X-Coder-RL-40k": 0.08,
+   "Nemotron-RL-coding-competitive_coding": 0.08
+  }
+ },
+ "pm_beta": 0.5,
+ "retire_allcorrect": 2,
+ "band_lo": 0.1,
+ "band_hi": 0.9,
+ "w_allwrong": 0.1,
+ "w_high": 0.05,
+ "explore_floor": 0.25,
+ "bucket_min_obs": 16,
+ "hint_rho_max": 0.6,
+ "hint_rho_min": 0.3,
+ "hint_rho_step": 0.15,
+ "hint_math_sources": [
+  "gsm8k/train",
+  "LibreMath-v1",
+  "DeepScaleR-Preview"
+ ],
+ "domain_init": {
+  "agentic": 0.4,
+  "math": 0.35,
+  "code": 0.25
+ },
+ "if_share": 0.1,
+ "reweight_every": 50,
+ "reweight_momentum": 0.5,
+ "share_floor": 0.05,
+ "share_cap": 0.6,
+ "skip_frac": 0.3,
+ "skip_min_observed": 200,
+ "skip_share": 0.05,
+ "hint": true,
+ "hint_frac": 0.125,
+ "hint_g": 8,
+ "hint_probe_items": 16,
+ "hint_graduate_min": 1,
+ "math_strict": true,
+ "eval_every": 25,
+ "panel_items": 100,
+ "panel_n": 16,
+ "pass_ks": [
+  1,
+  4,
+  16
+ ],
+ "ent_smooth": 5,
+ "len_alert": 0.75,
+ "plateau_window": 100,
+ "plateau_gain": 0.005,
+ "auc_flat": 0.005,
+ "brorl_g": 16,
+ "val_nll_rise": 0.05,
+ "val_nll_evals": 2,
+ "ent_floor": 0.35,
+ "loop_rate_mult": 2.0,
+ "loop_rate_floor": 0.01,
+ "loop_stop_abs": 0.3,
+ "loop_stop_steps": 20,
+ "ent_stop_abs": 0.15,
+ "ent_stop_steps": 20,
+ "hack_top_share": 0.25,
+ "hack_min_n": 32,
+ "hack_min_prompts": 12,
+ "hack_steps": 3,
+ "hack_nonfinite": 0.1,
+ "hack_code_exit": 0.1,
+ "mismatch_kl": 0.001,
+ "mismatch_steps": 3,
+ "filter_zero_var": true,
+ "curriculum": true,
+ "curriculum_lo": 0.2,
+ "curriculum_hi": 0.8,
+ "curriculum_alpha": 0.2,
+ "curriculum_unlock": 0.5,
+ "curriculum_min_obs": 64,
+ "curriculum_out_w": 0.1,
+ "ckpt_every": 5,
+ "log_every": 1,
+ "dump_episodes": 4,
+ "ddp_param_check": true,
+ "strip_eos": false
+}

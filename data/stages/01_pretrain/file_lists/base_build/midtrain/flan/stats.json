@@ -1,0 +1,53 @@
+{
+"repo": "allenai/dolma3_dolmino_mix-100B-1125",
+"files": [
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0000.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0011.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0022.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0033.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0044.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0055.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0066.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0077.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0088.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0099.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0110.json.jsonl.zst",
+"group": "dolmino_1-flan"
+},
+{
+"file": "data/ingredient1-dolmino_1-flan/tulu_flan-0121.json.jsonl.zst",
+"group": "dolmino_1-flan"
+}
+]
+}

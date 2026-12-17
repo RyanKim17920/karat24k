@@ -1,0 +1,293 @@
+{
+ "outputs": {
+  "train.bin": {
+   "bytes": 20063825594,
+   "sha256": "99b83e021a30f752cddcfec7e157aa31d5f03bb368203ac45e908d430d46f6b5",
+   "tokens": 10031912797,
+   "docs": 29043354,
+   "dtype": "uint16",
+   "eos": 32752
+  },
+  "train_docsrc.npy": {
+   "bytes": 29043482,
+   "sha256": "c11164d684f6aeb045a720ce2100e88d7b62469a06bc5f242f0cf52096c3cf15"
+  },
+  "val.bin": {
+   "bytes": 12945176,
+   "sha256": "b721b3768dccad71c00ac05a9bd1fc53a32da8e49f0869af64546d5eb6ad059e",
+   "tokens": 6472588,
+   "docs": 12158
+  },
+  "val_docsrc.npy": {
+   "bytes": 12286,
+   "sha256": "0d0700e7bbad27f4f48028c7ddbc5085865a78e2bfe8733af9920abdb507734b"
+  },
+  "fim_map.json": {
+   "note": "identical to golden-data midtrain/fim_map.json"
+  },
+  "midtrain1_used_ids.json": {
+   "bytes": 24309784,
+   "sha256": "c7be4f1e5b5f79a9375a3fe94c423236571d029b00c492a95e27429336596ec8",
+   "script": "scripts/gen_used_ids.py"
+  }
+ },
+ "intermediates": {
+  "raw_nemotron_agentic_v4": {
+   "pool.bin": {
+    "sha256": "86f95d03c0b71ea4488730ad9a8de564ad95f3f483bfd950846a54f4bbe7f822",
+    "bytes": 567841182
+   },
+   "docsrc.npy": {
+    "sha256": "2f05ff2c75cf1684d074de75d8c7b72f6942901cbf7a2ee2c93df3f856ed3b58",
+    "bytes": 277253
+   },
+   "merge.json": {
+    "sha256": "896452310f9bb6956094319acd2bfcb17169af315457343d1de2547809f392a6",
+    "bytes": 357,
+    "note": "the released pool has other metadata (empty license field, source list). A rebuild has the same tokens and another hash"
+   },
+   "records.jsonl": {
+    "sha256": "ba10c70034ca8976d9e9d119e443b8d50db23321bfdc0fecea85d72d91bd07da",
+    "bytes": 1278345901,
+    "note": "the released pool has other metadata (empty license field, source list). A rebuild has the same tokens and another hash"
+   },
+   "long.jsonl": {
+    "sha256": "a5457cc410257087305e9bd09edd3b6eb2d2ba9112991203c62db5c54d2f0200",
+    "bytes": 1447791223
+   },
+   "index.npz": {
+    "docs": 277125
+   }
+  },
+  "raw_nemotron_if_chat_v4": {
+   "pool.bin": {
+    "sha256": "2b0866d856392ea73bea1325f3ae20ec943cbc227c3a1ee67df7c8be89ea1cdc",
+    "bytes": 675308934
+   },
+   "docsrc.npy": {
+    "sha256": "38665f37093eb2395418e6a8058eb261c7c233468f39bdaf4857150cf9e6ea8c",
+    "bytes": 458013
+   },
+   "merge.json": {
+    "sha256": "4917a77d74a7148e32329577616b7e183df7dfb5aa946295aaf28b42c384d69e",
+    "bytes": 446
+   },
+   "records.jsonl": {
+    "sha256": "38317461ce472cd4f085e7abc8fbe662b3147f45c373fbcb7846b3ea8da70a99",
+    "bytes": 1454905132
+   },
+   "long.jsonl": {
+    "sha256": "9da1c81172df20d104990faa89a80cc99c1ff989201736b836bdcfa8f97fb9d7",
+    "bytes": 754057681
+   },
+   "index.npz": {
+    "docs": 457885
+   }
+  },
+  "raw_nemotron_math_v4_tir": {
+   "pool.bin": {
+    "sha256": "b5e64ef4a8d2eb0d7e752d369a41f99be9c18f734b08b6ea2a1cc8982a5b527f",
+    "bytes": 11098690
+   },
+   "docsrc.npy": {
+    "sha256": "caa3f26d5edfc070083840db60196a385cbae1c2c4f8e726640191d4ff5462ad",
+    "bytes": 3559
+   },
+   "merge.json": {
+    "sha256": "4917a77d74a7148e32329577616b7e183df7dfb5aa946295aaf28b42c384d69e",
+    "bytes": 446
+   },
+   "records.jsonl": {
+    "sha256": "20e7fcba6e6b4785568a54ec9347d06b4571ccca4e732916eed4ead42347bdae",
+    "bytes": 15098554
+   },
+   "long.jsonl": {
+    "sha256": "b6e96b564a2715b2a58f06bbf7a2b7982d0a4593a8e708926deced8e481cb8a8",
+    "bytes": 1492614365
+   },
+   "index.npz": {
+    "docs": 3431
+   }
+  },
+  "raw_ukisai_qwen38_agent": {
+   "pool.bin": {
+    "sha256": "edaf5bf073c57521e8c217743bb700372173cac2a0cfe689218d8a98ac5b72b6",
+    "bytes": 5751524
+   },
+   "docsrc.npy": {
+    "sha256": "2698f23a554fa171fd2d90a1fd942eaf2ca99efa1071a909a7291ec7393ba4f1",
+    "bytes": 1785
+   },
+   "merge.json": {
+    "sha256": "4917a77d74a7148e32329577616b7e183df7dfb5aa946295aaf28b42c384d69e",
+    "bytes": 446
+   },
+   "records.jsonl": {
+    "sha256": "850eb5db1e23179a99f5ec962eff36e3d0a5fc546c3557c4aa31acb56133069a",
+    "bytes": 10357241
+   },
+   "long.jsonl": {
+    "sha256": "02af6775f478602b8cbd117e4db50c1aeedb34704fe31c519ab5cb4ec1444573",
+    "bytes": 28464836
+   },
+   "index.npz": {
+    "docs": 1657
+   }
+  },
+  "raw_nemotron_terminal_pivot": {
+   "pool.bin": {
+    "sha256": "ecbb119b703e98852dc0ae44069a4be70b733a178d739f23416b6b1e7135ad75",
+    "bytes": 101756
+   },
+   "docsrc.npy": {
+    "sha256": "8d135024a4ad1978fe40df6ac2b59acd0b222cb911dd3d38744503efc413663c",
+    "bytes": 162
+   },
+   "merge.json": {
+    "sha256": "4917a77d74a7148e32329577616b7e183df7dfb5aa946295aaf28b42c384d69e",
+    "bytes": 446
+   },
+   "records.jsonl": {
+    "sha256": "a94db2c4205750ec80204800e70ac6de893534c49033cd321717daba3b05261f",
+    "bytes": 197844
+   },
+   "long.jsonl": {
+    "sha256": "963b743d205cf9de7a7c6bae3c611b6de277db2764834310817233845b2c3584",
+    "bytes": 364571
+   },
+   "index.npz": {
+    "docs": 34
+   }
+  },
+  "clean_dec_nemotron_agentic_v4": {
+   "pool.bin": {
+    "sha256": "b3dadcb25a8b5926efb0969b74eaad50daba05beb98f34b10905ee9596c945b3",
+    "bytes": 365432116
+   },
+   "docsrc.npy": {
+    "sha256": "a297b77064ef6ab879d3649783f9d3fabf2b8eac315cf2f370bf959730d7a908",
+    "bytes": 187795
+   },
+   "merge.json": {
+    "sha256": "18913a82f1c8a20e1c5ce2b33447fe6fb871fbb72dd31215c9057f08e8650b32",
+    "bytes": 322,
+    "note": "the released pool has other metadata (empty license field, source list). A rebuild has the same tokens and another hash"
+   },
+   "records.jsonl": {
+    "sha256": "54045bbc4c7e20b32c32800f06a74ded7501ee4f2f14a289f92bfe68a7b76cf4",
+    "bytes": 832239764,
+    "note": "the released pool has other metadata (empty license field, source list). A rebuild has the same tokens and another hash"
+   },
+   "index.npz": {
+    "docs": 187667
+   }
+  },
+  "clean_dec_nemotron_if_chat_v4": {
+   "pool.bin": {
+    "sha256": "909d0004c9b3d196d897cd1b658a187fd4cd0880b7b2fc39f267e88230001c14",
+    "bytes": 578966784
+   },
+   "docsrc.npy": {
+    "sha256": "180f42c71d97d4c762c3e58208a0dda5e47edfe8ffc27c9e6894eaba71f988b3",
+    "bytes": 417605
+   },
+   "merge.json": {
+    "sha256": "12474ff5178b6d2931f8a747fab340e09bf3e7eab528b9edfdae0f01dd41ee30",
+    "bytes": 405
+   },
+   "records.jsonl": {
+    "sha256": "f83193b3277a80b435d874d90b592c574ea8f8140e3c53be9a2be31803c77e6f",
+    "bytes": 1285839779
+   },
+   "index.npz": {
+    "docs": 417477
+   }
+  },
+  "clean_dec_nemotron_math_v4_tir": {
+   "pool.bin": {
+    "sha256": "0d055875d7cf89ccd1721972b5dfa297e775433421d0668d88d5877f4e85aee7",
+    "bytes": 7457852
+   },
+   "docsrc.npy": {
+    "sha256": "404764af38f0a324c39baa2a7c998e7869fb0d09e7ca8cd66f4e7d015377f2d8",
+    "bytes": 2447
+   },
+   "merge.json": {
+    "sha256": "12474ff5178b6d2931f8a747fab340e09bf3e7eab528b9edfdae0f01dd41ee30",
+    "bytes": 405
+   },
+   "records.jsonl": {
+    "sha256": "4f5839499fd99a846bc7273fd5dcdbf3f6f37a484de03c115f578f26a636d50b",
+    "bytes": 10212010
+   },
+   "index.npz": {
+    "docs": 2319
+   }
+  },
+  "clean_dec_ukisai_qwen38_agent": {
+   "pool.bin": {
+    "sha256": "2093527cd770b88f740e806a6fbe25bd332c9bd0b9a5279b30af02980821ec78",
+    "bytes": 5383088
+   },
+   "docsrc.npy": {
+    "sha256": "aa1cfd88f06bc8607a0c62d3160feb970feae52b28a0ca6c0e469eba71e96cb0",
+    "bytes": 1704
+   },
+   "merge.json": {
+    "sha256": "12474ff5178b6d2931f8a747fab340e09bf3e7eab528b9edfdae0f01dd41ee30",
+    "bytes": 405
+   },
+   "records.jsonl": {
+    "sha256": "826556583b09949ff97a41839860de9e6a3e34eb0fea36c9d66668b5ecacd4fd",
+    "bytes": 9808560
+   },
+   "index.npz": {
+    "docs": 1576
+   }
+  },
+  "clean_dec_nemotron_terminal_pivot": {
+   "pool.bin": {
+    "sha256": "c4374977bf61adb33661fcacf0871de15bcc8e81f474a6725904976aba7e4ba6",
+    "bytes": 91468
+   },
+   "docsrc.npy": {
+    "sha256": "f98bc988dcc97c0011a7b5228b3fafb8ed759e41cf3cd20dfb9879b22dfcb079",
+    "bytes": 158
+   },
+   "merge.json": {
+    "sha256": "12474ff5178b6d2931f8a747fab340e09bf3e7eab528b9edfdae0f01dd41ee30",
+    "bytes": 405
+   },
+   "records.jsonl": {
+    "sha256": "e91995013bd133f5f314b2fee4e71164342cb4b7d30bbd783c76888e5720ac39",
+    "bytes": 177743
+   },
+   "index.npz": {
+    "docs": 30
+   }
+  },
+  "agentic_all": {
+   "pool.bin": {
+    "sha256": "d72037d1f716cee8e679396a28d08d989dd3e2590e9b6e81cb2695b36d341038",
+    "bytes": 957331308
+   },
+   "docsrc.npy": {
+    "sha256": "0b08a2e916db3a79b6bb21a8b8943b95a1a1b9e5616751f71055f1d9f1d5cf30",
+    "bytes": 609197
+   },
+   "merge.json": {
+    "sha256": "a67345ad0d5755a7f0e582a5875627a0b1a9ac62b051119ed7b838cc167a8aa0",
+    "bytes": 306
+   },
+   "records.jsonl": {
+    "note": "no recorded hash: the name of the source pool in src_pool was changed after the build. pool.bin holds the same documents and is checked"
+   },
+   "index.npz": {
+    "docs": 609069
+   }
+  },
+  "plan": {
+   "note": "origin.npy, len32.npy and docs.jsonl were byte-identical to the released plan on 2026-12-12"
+  }
+ }
+}

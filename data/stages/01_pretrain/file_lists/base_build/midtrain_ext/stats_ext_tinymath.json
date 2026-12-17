@@ -1,0 +1,269 @@
+{
+"repo": "allenai/dolma3_dolmino_mix-100B-1125",
+"files": [
+{
+"file": "data/ingredient1-tinymath-mind/output_009.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-pot/output_09.jsonl.zst",
+"group": "tinymath-pot"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_010.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_011.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_012.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_013.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_014.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_015.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_016.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_017.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_018.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_019.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_020.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_021.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_022.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_023.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_024.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_025.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_026.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_027.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_028.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_029.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_030.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_031.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_032.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_033.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_034.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_035.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_036.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_037.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_038.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_039.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_040.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_041.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_042.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_043.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_044.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_045.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_046.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_047.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_048.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_049.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_050.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_051.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_052.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_053.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_054.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_055.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_056.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_057.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_058.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_059.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_060.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_061.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_062.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_063.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_064.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_065.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_066.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_067.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_068.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_069.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_070.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_071.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_072.jsonl.zst",
+"group": "tinymath-mind"
+},
+{
+"file": "data/ingredient1-tinymath-mind/output_073.jsonl.zst",
+"group": "tinymath-mind"
+}
+]
+}

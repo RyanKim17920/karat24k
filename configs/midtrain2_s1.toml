@@ -1,0 +1,79 @@
+# Second midtraining stage, part 1: adds the layer 10-17 loop, context 2,048 then 4,096, plain RoPE.
+name = "midtrain2_s1"
+init_from = "midtrain1"
+seed = 0
+tokens_per_step = 524288
+micro_tokens = 32768
+loop = true
+copy_ramp_steps = 0
+
+[[segments]]
+seq_len = 2048
+steps = 1152
+file = "midtrain2_s1/train_2k.bin"
+global_rope_scale = 1.0
+ssmax_pos = "row"
+
+[[segments]]
+seq_len = 4096
+steps = 6542
+file = "midtrain2_s1/train_4k.bin"
+global_rope_scale = 1.0
+ssmax_pos = "row"
+
+[data]
+order = "permutation"
+order_seed = 3000017          # plus the context length of the segment
+order_population = "file"     # permute every window of the file, then take the first draws
+
+[optimizer]
+adamw_lr = 7.5e-4
+muon_lr = 1.25e-3
+adamw_betas = [0.9, 0.95]
+weight_decay = 0.1            # AdamW tensors with two or more dimensions, except tables, depth reads and the loop
+muon_momentum = 0.95
+muon_ns_steps = 5
+ngram_betas = [0.75, 0.95]    # the n-gram tables and the value-embedding table have their own AdamW
+ngram_weight_decay = 0.025
+loop_lr_mult = 10.0           # learning-rate multiplier of the loop gates and read heads (loop.*)
+clip_grad_norm = 1.0
+
+[schedule]
+warmup_steps = 1
+decay_start_step = 0
+decay_shape = "linear"
+end_factor = 0.4
+end_on_last_step = false
+
+[ema]
+beta = 0.9995
+mode = "continue"
+
+[guards]
+slow_params = ["log_decay_rate", "ssmax_scale"]   # KDA decay rates and SSMax scales
+slow_lr_mult = 0.1
+kda_decay_max = 1024.0        # absolute ceiling of the decay rate
+kda_relative_cap = 2.0        # ceiling relative to the largest decay rate at the start of midtrain1
+kda_cap_source = "inherit"
+
+[validation]
+file = "pretrain/val.bin"
+tokens = 2097152              # windows of 1,024 tokens, evenly spaced over the file
+seq_len = 1024
+batch_size = 8
+every_steps = 250
+
+[gate]
+mode = "switch_ema"
+margin = 0.02
+consecutive = 2
+first_step = 0
+grad_norm_limit = 2.0         # stop if more than grad_norm_rate of the last grad_norm_window steps exceed this
+grad_norm_rate = 0.2
+grad_norm_window = 500
+
+[checkpoint]
+rolling_seconds = 900
+keep_every_steps = 954
+keep_full = false
+log_every_steps = 10

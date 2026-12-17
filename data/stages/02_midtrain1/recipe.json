@@ -1,0 +1,7 @@
+{
+ "note": "Choices of the midtrain-1 build. seed, epochs and keep_share are the arguments of plan.py. merge.py orders the sources by the prio value in scripts/sources.py.",
+ "sources": ["nemotron_agentic_v4", "nemotron_if_chat_v4", "nemotron_math_v4_tir", "ukisai_qwen38_agent", "nemotron_terminal_pivot"],
+ "epochs": 4,
+ "keep_share": 0.3,
+ "seed": 31
+}
