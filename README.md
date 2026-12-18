@@ -1,24 +1,12 @@
 # Karat-24K
 
-Code to train, evaluate and run Karat-24K, a 247.7M-parameter chat model trained from scratch. It runs 8 of its 24 blocks twice, mixes linear and global
-attention, and has a switch for step-by-step reasoning.
+Training, evaluation and inference code for Karat-24K, a 247.7M-parameter English chat model trained from scratch on 53.9B pretraining/midtraining tokens (~7.2e19 FLOPs). It runs 8 of its 24 blocks twice, mixes linear and global attention, and has a switch for step-by-step reasoning.
 
 [Model](https://huggingface.co/ryankim17920/karat-24k) · [Stage checkpoints](https://huggingface.co/ryankim17920/karat-24k-checkpoints) · [Pretraining data](https://huggingface.co/datasets/ryankim17920/golden-data) ·
 [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Training](docs/training.md) · [Reproduction guide](docs/REPRODUCE.md)
 
 > [!IMPORTANT]
-> The released model was trained with separate code for each stage. This repository implements the same recipe in one code base, which has **not**
-> itself run the full training.
-
-## Highlights
-
-- **Math:** 52.2% on GSM8K and 30.4% on MATH-500, against 41.2% and 20.2% for the best of four small chat models.
-- **Tool calls:** 75.0% on BFCL multiple, the highest of the five models. On BFCL v4 it trails LFM2.5-350M.
-- **Weak spots:** it trails LFM2.5-350M clearly on IFEval, and also on MMLU and BFCL simple. SmolLM2-360M-Instruct is ahead on
-  HumanEval+, within the standard error.
-- **Low training cost:** 53.9B tokens and about 7.2e19 FLOPs of pretraining and midtraining, less than each of the four baselines by
-  our estimates.
-- **Training chain:** [ten stage checkpoints](https://huggingface.co/ryankim17920/karat-24k-checkpoints), five of them with optimizer state.
+> The released model was trained with separate code per stage. This repo puts the same recipe into one clean code base, which has **not** itself run the full training.
 
 ## Benchmark results
 
@@ -111,17 +99,9 @@ attention, and has a switch for step-by-step reasoning.
 <li><sub>BFCL v4 ran without web search, Java and JavaScript, so this is not the leaderboard number.</sub></li>
 </ol>
 
-The leads on GSM8K and MATH-500 exceed two standard errors of the difference. The MBPP+ lead over LFM2.5-350M is about one, which is weak evidence.
-Before you compare:
+Karat-24K leads the four baselines on GSM8K and MATH-500 by more than two standard errors (and leads BFCL multiple at 75.0%), while clearly trailing LFM2.5-350M on IFEval and slightly on MMLU, BFCL simple and BFCL v4. The MBPP+ lead over LFM2.5-350M is about one standard error, and SmolLM2-360M-Instruct is ahead on HumanEval+ within the standard error.
 
-- **Release scores:** they come from the written record of the final evaluation. We found no saved outputs or score files.
-- **Choice of the step:** step 50 of distillation, the last stage, was picked over steps 25 and 75 with checks that included subsets of these benchmarks,
-  which gives a small upward bias.
-- **Overlap:** the filter against test data kept looser matches. At least half of the text of 21% of MATH-500 and 37% of HumanEval items is in the
-  published midtraining file ([table](docs/evaluation.md#overlap-with-the-training-data)). The RL prompts include the GSM8K training split.
-- **Code scorer:** a solution that calls `exit(0)` passes, for every model.
-
-[All 13 rows, standard errors, settings and known problems](docs/evaluation.md)
+A few caveats before comparing: release scores come from the written record of the final evaluation (no saved outputs or score files), distillation step 50 was chosen over steps 25 and 75 using checks that included subsets of these benchmarks (small upward bias), the code scorer accepts `exit(0)` for every model, and the overlap filter kept looser matches (at least half the text of 21% of MATH-500 and 37% of HumanEval items appears in the published midtraining file — see the [overlap table](docs/evaluation.md#overlap-with-the-training-data) — and RL prompts include the GSM8K training split). [Full 13-row table, standard errors and caveats](docs/evaluation.md).
 
 ## Training efficiency
 
@@ -174,8 +154,7 @@ data are not counted. [Method and sources](docs/training.md#training-efficiency)
 
 *All 24 blocks have the design of the large gold block. The 8 middle blocks run twice with the same weights, and a learned gate g mixes both passes. Depth reads (pink) let a block use the outputs of earlier blocks, the n-gram memory (teal) adds a vector looked up from the last tokens, and the copy head (blue) can repeat tokens from earlier in the text. Blocks are counted from 0.*
 
-18 blocks use Kimi Delta Attention, a linear attention, and 6 use global softmax attention. The
-context length is 32,768 tokens. We did not verify how much any single part contributes to the scores. [Architecture details](docs/architecture.md)
+18 blocks use Kimi Delta Attention (linear attention for recurrence) and 6 use global softmax attention, with a 32,768-token context length, per-block MLP widths, depth reads, Engram n-gram tables and a copy head. Only the middle-block loop was compared on benchmarks. [Architecture details](docs/architecture.md).
 
 ## Quickstart
 
@@ -216,15 +195,9 @@ prompt = encode_prompt(tokenizer, render_chat(messages, reasoning=True))
 print(decode(tokenizer, [t for t in ids if t not in STOP_IDS]))
 ```
 
-- **Chat format and tool calls:** see the [architecture page](docs/architecture.md#chat-format).
-- **Batches and sampling:** several prompts in the list are decoded as a batch. The default is greedy. For sampling, pass `temperature` and `top_p`.
-- **Hardware:** a CPU or any CUDA GPU that PyTorch supports. We tested a CPU, an RTX 4090 and an H100.
-- **Speed:** `generate` gave about 75 to 100 tokens per second for one prompt on two H100 machines, and about 500 to 700 in total for a batch of 8. Both
-  ranges are approximate and for replies of 300 tokens or more. Short replies are slower.
-- **Memory:** about 1 GB for the weights in fp32, plus the decoding cache.
-- **Kernels:** none needed to chat. The fast KDA kernel in `karat/kernels/` is used only on H100-class GPUs (compute capability 9.x), everything else runs
-  plain PyTorch. `KARAT_KDA=torch` or `KARAT_KDA=kernel` sets it by hand.
-- **Not supported:** `transformers`, vLLM and llama.cpp.
+Pass multiple prompts to decode as a batch, and pass `temperature` and `top_p` to sample instead of greedy decoding (see [chat and tool format](docs/architecture.md#chat-format)). Weights take about 1 GB in fp32 plus decoding cache, and run on CPU or any PyTorch-supported CUDA GPU (tested on CPU, RTX 4090 and H100). On two H100 machines, `generate` runs around 75–100 tok/s for a single prompt and 500–700 tok/s total at batch size 8 (for replies of 300+ tokens; shorter replies are slower).
+
+No custom kernels are required to chat. The fast KDA kernel in `karat/kernels/` activates automatically on H100-class GPUs (compute capability 9.x) and falls back to plain PyTorch elsewhere (`KARAT_KDA=torch` or `KARAT_KDA=kernel` overrides it). `transformers`, vLLM and llama.cpp are not supported.
 
 ### Train
 
@@ -267,14 +240,9 @@ barrier, so use a disposable machine or container, as a normal user.
 
 ## Uses and limitations
 
-- **Made for** research on small models, looped architectures and distillation, and experiments with short math, short Python functions and single-turn
-  tool calls.
-- **Math:** it gets about 70% of MATH-500 and almost half of GSM8K wrong.
-- **Instructions:** it follows them less well than three of the four baselines.
-- **Tools:** it is not reliable over several turns, and calls a tool when none applies more often than LFM2.5-350M.
-- **Long context:** finding a short fact in 32k tokens works in our test (n = 50). We did not test harder tasks.
-- **Safety:** it had no dedicated safety training or safety evaluation. Add your own filtering before deployment.
-- **Not for** factual lookup without a source, long multi-turn agents, strict formatting tasks, or any use where a wrong answer causes harm.
+Built for research on small models, looped architectures and distillation, plus quick experiments on short math, Python functions and single-turn tool calls.
+
+It still misses ~70% of MATH-500 and almost half of GSM8K, follows instructions worse than three of the four baselines, is unreliable over multi-turn tool use (and over-calls tools when none apply compared to LFM2.5-350M), and was only tested on simple fact retrieval at 32k context (n = 50). It had no dedicated safety training or safety evaluation — add your own filtering before deploying, and don't use it for factual lookup without a source, long multi-turn agents, strict formatting, or anything where a wrong answer causes harm.
 
 ## License
 
