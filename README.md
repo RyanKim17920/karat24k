@@ -22,6 +22,14 @@ attention, and has a switch for step-by-step reasoning.
 
 ## Benchmark results
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/karat24k-benchmarks-table-dark.png">
+<img alt="Benchmark table: scores in percent of Karat-24K and four small chat models on MMLU, IFEval, GSM8K, MATH-500, HumanEval+, MBPP+ and BFCL v4. The same table is below as text." src="assets/karat24k-benchmarks-table-light.png">
+</picture>
+
+<details>
+<summary>The table as text</summary>
+
 <table>
 <thead><tr>
 <th align="left"></th>
@@ -95,6 +103,7 @@ attention, and has a switch for step-by-step reasoning.
 </tr>
 </tbody>
 </table>
+</details>
 
 <ol>
 <li><sub>Percent. Bold marks the best score in a row, even when the lead is not significant.</sub></li>
@@ -115,6 +124,14 @@ Before you compare:
 [All 13 rows, standard errors, settings and known problems](docs/evaluation.md)
 
 ## Training efficiency
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/karat24k-efficiency-table-dark.png">
+<img alt="Training efficiency table: training tokens and estimated training FLOPs of Karat-24K and four small chat models. The same table is below as text." src="assets/karat24k-efficiency-table-light.png">
+</picture>
+
+<details>
+<summary>The table as text</summary>
 
 <table>
 <thead><tr>
@@ -145,6 +162,7 @@ Before you compare:
 </tr>
 </tbody>
 </table>
+</details>
 
 The training length of LFM2.5-350M is not published, so we
 assumed 4,096 tokens. SFT, RL, failed runs and the larger models that wrote much of our training

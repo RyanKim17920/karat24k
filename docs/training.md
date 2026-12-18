@@ -55,6 +55,14 @@ Pretraining and midtraining 1 together took 125.8 H100 GPU-hours. Where the tabl
 
 ## Training efficiency
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="../assets/karat24k-efficiency-table-full-dark.png">
+<img alt="Training efficiency table: training tokens and estimated training FLOPs of Karat-24K and four small chat models, and both as multiples of Karat-24K. The same table is below as text." src="../assets/karat24k-efficiency-table-full-light.png">
+</picture>
+
+<details>
+<summary>The table as text</summary>
+
 <table>
 <thead><tr>
 <th align="left"></th>
@@ -101,6 +109,7 @@ Pretraining and midtraining 1 together took 125.8 H100 GPU-hours. Where the tabl
 </tr>
 </tbody>
 </table>
+</details>
 
 <ol>
 <li><sub>FLOP convention: one multiply-add is 2 FLOPs, training costs 3 times the forward pass, and attention counts only the positions a token can see. The optimizer is not counted.</sub></li>

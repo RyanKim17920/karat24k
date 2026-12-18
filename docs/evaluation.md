@@ -14,6 +14,14 @@ is off unless a row says otherwise. Karat-24K is the released model, MOPD step 5
 
 ## Scores
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="../assets/karat24k-benchmarks-table-full-dark.png">
+<img alt="Benchmark table: scores in percent of Karat-24K and four small chat models on all benchmarks, by category. The same table is below as text." src="../assets/karat24k-benchmarks-table-full-light.png">
+</picture>
+
+<details>
+<summary>The table as text</summary>
+
 <table>
 <thead><tr>
 <th align="left"></th>
@@ -136,6 +144,7 @@ is off unless a row says otherwise. Karat-24K is the released model, MOPD step 5
 </tr>
 </tbody>
 </table>
+</details>
 
 <ol>
 <li><sub>Scores in percent. The best score in each row is bold, ties included, even when the lead is not significant.</sub></li>
