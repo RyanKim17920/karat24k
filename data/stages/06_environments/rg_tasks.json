@@ -1,0 +1,767 @@
+{
+ "acre": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.312,
+    "reward": 0.312
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.062
+   }
+  }
+ },
+ "aiw": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "base_conversion": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.312,
+    "reward": 0.312
+   }
+  }
+ },
+ "basic_arithmetic": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.138
+   },
+   "on": {
+    "success": 0.625,
+    "reward": 0.625
+   }
+  }
+ },
+ "binary_alternation": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.062
+   }
+  }
+ },
+ "calendar_arithmetic": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.122
+   },
+   "on": {
+    "success": 0.188,
+    "reward": 0.207
+   }
+  }
+ },
+ "chain_sum": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.188,
+    "reward": 0.188
+   },
+   "on": {
+    "success": 0.875,
+    "reward": 0.875
+   }
+  }
+ },
+ "circuit_logic": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.688,
+    "reward": 0.688
+   },
+   "on": {
+    "success": 0.125,
+    "reward": 0.125
+   }
+  }
+ },
+ "color_cube_rotation": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.134
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.003
+   }
+  }
+ },
+ "complex_arithmetic": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.25,
+    "reward": 0.278
+   },
+   "on": {
+    "success": 0.688,
+    "reward": 0.696
+   }
+  }
+ },
+ "count_bits": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "course_schedule": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.562,
+    "reward": 0.562
+   },
+   "on": {
+    "success": 0.312,
+    "reward": 0.312
+   }
+  }
+ },
+ "decimal_arithmetic": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "decimal_chain_sum": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.5,
+    "reward": 0.5
+   }
+  }
+ },
+ "family_relationships": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "fraction_simplification": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.077
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.008
+   }
+  }
+ },
+ "gcd": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.438,
+    "reward": 0.472
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.107
+   }
+  }
+ },
+ "group_anagrams": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.133
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.001
+   }
+  }
+ },
+ "isomorphic_strings": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.625,
+    "reward": 0.625
+   },
+   "on": {
+    "success": 0.188,
+    "reward": 0.188
+   }
+  }
+ },
+ "knight_swap": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.188,
+    "reward": 0.188
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "largest_island": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.0
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.062
+   }
+  }
+ },
+ "lcm": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.067
+   },
+   "on": {
+    "success": 0.75,
+    "reward": 0.75
+   }
+  }
+ },
+ "letter_counting": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.062
+   }
+  }
+ },
+ "list_functions": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.438,
+    "reward": 0.438
+   },
+   "on": {
+    "success": 0.188,
+    "reward": 0.188
+   }
+  }
+ },
+ "mahjong_puzzle": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.312,
+    "reward": 0.312
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "number_format": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.438,
+    "reward": 0.438
+   },
+   "on": {
+    "success": 0.5,
+    "reward": 0.5
+   }
+  }
+ },
+ "number_sequence": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.25,
+    "reward": 0.25
+   }
+  }
+ },
+ "polynomial_equations": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.131
+   },
+   "on": {
+    "success": 0.375,
+    "reward": 0.375
+   }
+  }
+ },
+ "pool_matrix": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "prime_factorization": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.071
+   },
+   "on": {
+    "success": 0.438,
+    "reward": 0.438
+   }
+  }
+ },
+ "products": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.25,
+    "reward": 0.268
+   },
+   "on": {
+    "success": 0.5,
+    "reward": 0.5
+   }
+  }
+ },
+ "ransom_note": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.312,
+    "reward": 0.312
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "rotate_matrix": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.375,
+    "reward": 0.375
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.062
+   }
+  }
+ },
+ "self_reference": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.188,
+    "reward": 0.188
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "simple_equations": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 2,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.156
+   },
+   "on": {
+    "success": 0.375,
+    "reward": 0.438
+   }
+  }
+ },
+ "simple_geometry": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.5,
+    "reward": 0.575
+   }
+  }
+ },
+ "simple_integration": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.125
+   },
+   "on": {
+    "success": 0.125,
+    "reward": 0.125
+   }
+  }
+ },
+ "string_insertion": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.562,
+    "reward": 0.562
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "string_manipulation": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.125,
+    "reward": 0.231
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "syllogism": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.438,
+    "reward": 0.438
+   },
+   "on": {
+    "success": 0.312,
+    "reward": 0.312
+   }
+  }
+ },
+ "time_intervals": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.43
+   },
+   "on": {
+    "success": 0.062,
+    "reward": 0.234
+   }
+  }
+ },
+ "word_sequence_reversal": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.062,
+    "reward": 0.062
+   },
+   "on": {
+    "success": 0.438,
+    "reward": 0.438
+   }
+  }
+ },
+ "zebra_puzzles": {
+  "train": 2000,
+  "heldout": 40,
+  "tier": 1,
+  "pilot": {
+   "off": {
+    "success": 0.438,
+    "reward": 0.438
+   },
+   "on": {
+    "success": 0.25,
+    "reward": 0.25
+   }
+  }
+ },
+ "mini_sudoku": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.302
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "spell_backward": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.089
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.251
+   }
+  }
+ },
+ "word_sorting": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.225
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.202
+   }
+  }
+ },
+ "letter_jumble": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.12
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "sentence_reordering": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.1
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.051
+   }
+  }
+ },
+ "rectangle_count": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.08
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "sudoku": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.074
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ },
+ "tsumego": {
+  "train": 1000,
+  "heldout": 40,
+  "tier": 3,
+  "pilot": {
+   "off": {
+    "success": 0.0,
+    "reward": 0.05
+   },
+   "on": {
+    "success": 0.0,
+    "reward": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "note": "Budgets, shares and seeds of Stage 0. Amounts are GPT-2 tokens. null = the whole source.",
+ "decay_budget": {"fwedu4": 2600000000, "cosmo2": 1600000000, "omi2": 500000000, "smoltalk2": 1200000000, "tulu3": 1000000000, "ot3": 500000000},
+ "prep_budget": {
+  "fwedu4": 7500000000, "finemath4": 5000000000, "cosmo2": 5500000000, "dclm": 5000000000, "finepdfs": 3250000000, "finephrase": 4050000000,
+  "synth": 1650000000, "synth_mt": 1800000000, "finephrase_mt": 1080000000, "tinymath": 270000000, "cranemath": 270000000, "rcqa": 270000000,
+  "flan": 270000000, "numina_mt": 400000000, "tinygsm": 550000000, "nemo_off": 310000000, "st2_mt": 270000000, "omr_mt": 150000000,
+  "stackv2": 1360000000, "nemo_on_mt": 300000000, "omr_tir_mt": 300000000
+ },
+ "code_language_share": {
+  "Python": 0.42, "C++": 0.10, "Java": 0.10, "JavaScript": 0.09, "TypeScript": 0.07, "C": 0.07, "Go": 0.05, "Rust": 0.04, "C#": 0.03, "Shell": 0.03
+ },
+ "sft_budget": {
+  "st2_instruct": null, "dolci": null, "tulu3": null, "smolsmol": null, "omi2": 500000000, "oci": 500000000, "st2_think": 500000000,
+  "numina_sft": null, "omr_sft": 350000000
+ },
+ "sft_subset_cap": {"OpenThoughts3_1.2M_think": 150000000},
+ "trim_pretrain": {
+  "fwedu4": {"keep": 3.40e9, "midtrain_replay": 0.43e9},
+  "dclm": {"keep": 3.00e9, "midtrain_replay": 0.39e9},
+  "finepdfs": {"keep": 1.60e9, "midtrain_replay": 0.25e9},
+  "stackv2": {"keep": 0.80e9, "midtrain_replay": 0.18e9},
+  "finephrase": {"keep": 4.00e9, "midtrain_replay": 0},
+  "synth": {"keep": 1.60e9, "midtrain_replay": 0},
+  "finemath4": {"keep": 1.60e9, "midtrain_replay": 0},
+  "cosmo2": {"keep": 0.40e9, "midtrain_replay": 0}
+ },
+ "trim_midtrain": {
+  "synth_mt": 1.40e9, "finephrase_mt": 0.85e9, "tinymath": 0.20e9, "cranemath": 0.20e9, "rcqa": 0.20e9, "flan": 0.20e9, "numina_mt": 0.20e9,
+  "tinygsm": {"total": 0.35e9, "minus": ["numina_mt"]},
+  "omr_mt": 0.10e9, "st2_mt": 0.12e9,
+  "nemo_off": {"total": 0.35e9, "minus": ["omr_mt", "st2_mt"]}
+ },
+ "mix_sources": {
+  "pretrain": ["fwedu4", "dclm", "finepdfs", "stackv2", "finephrase", "synth", "finemath4", "cosmo2"],
+  "midtrain": ["synth_mt", "finephrase_mt", "tinymath", "cranemath", "rcqa", "flan", "numina_mt", "tinygsm", "nemo_off", "st2_mt", "omr_mt",
+               "replay_fwedu4", "replay_dclm", "replay_finepdfs", "replay_stackv2"],
+  "midtrain_extension": ["synth_mt", "finephrase_mt", "tinymath", "cranemath", "rcqa", "flan", "numina_mt", "tinygsm", "st2_mt", "omr_mt",
+                         "nemo_on_mt", "omr_tir_mt", "replay_fwedu4", "replay_dclm", "replay_finepdfs", "replay_stackv2"],
+  "sft": {
+   "instruct": ["st2_instruct", "dolci", "tulu3", "smolsmol", "omi2", "oci"],
+   "reasoning": ["st2_think", "numina_sft", "omr_sft"]
+  }
+ },
+ "sft_phase_tokens": 5000000000,
+ "extended_total": {"pretrain": 40e9, "midtrain": 12e9},
+ "fiction_tokens": {"pretrain": 1309619221, "midtrain": 259916802, "val_pretrain": 2500000, "val_midtrain": 500000},
+ "fiction_seed": 20261130,
+ "assemble_seed": {"pretrain": 11, "midtrain": 13, "sft": 17}
+}

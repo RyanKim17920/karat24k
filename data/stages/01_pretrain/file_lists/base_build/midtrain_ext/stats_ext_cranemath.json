@@ -1,0 +1,41 @@
+{
+"repo": "allenai/dolma3_dolmino_mix-100B-1125",
+"files": [
+{
+"file": "data/ingredient1-cranemath/shard_00000056-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000063-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000070-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000077-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000084-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000091-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000098-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000105-withid.jsonl.zst",
+"group": "cranemath"
+},
+{
+"file": "data/ingredient1-cranemath/shard_00000112-withid.jsonl.zst",
+"group": "cranemath"
+}
+]
+}

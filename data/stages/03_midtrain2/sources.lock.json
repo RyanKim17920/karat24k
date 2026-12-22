@@ -1,0 +1,1187 @@
+{
+ "note": "Source pools of midtrain 2. docs and tok32k (tokens of our tokenizer, EOS included) are the recorded sizes. No sha256 of a pool was recorded. Upstream repos are Hugging Face datasets. removals lists the files that the folder removals/ of each pool must hold.",
+ "tokenizer": {
+  "path": "tokenizer/tokenizer.json",
+  "sha256": "f302701771ffc9f25899ab0542ccb4301ae42643e7e78ddc9caef79aebd810e3"
+ },
+ "packages": {
+  "python": "3.10.14 in the released build",
+  "numpy": "2.2.6",
+  "tokenizers": "0.22.2",
+  "tiktoken": "0.12.0"
+ },
+ "pools": {
+  "a_agentic_v4": {
+   "block": "agentic",
+   "docs": 202163,
+   "tok32k": 1285718963,
+   "license": "OpenMDW-1.1",
+   "generator": "Qwen3.5-397B-A17B + GLM-5.2 (card; no per-row field)",
+   "filters": "chat rows rendered with tools (reasoning_content dropped); rows w/o assistant content dropped; exact rendered-text dedup; length>32768 dropped",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Agentic-v4",
+     "revision": "18b60c5a9925a85b6c45a6b6ca53e57a18701a51",
+     "files": [
+      "data/tool_calling.jsonl",
+      "data/knowledge_agent.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy",
+    "empty_final_assistant.npy"
+   ]
+  },
+  "a_if_chat_v4": {
+   "block": "agentic",
+   "docs": 80802,
+   "tok32k": 285213062,
+   "license": "OpenMDW-1.1 (prompts from WildChat ODC-BY / LMArena CC-BY-4.0)",
+   "generator": "Kimi-K2.6 / Gemma4-E4B-it / Qwen3.5-397B-A17B (card)",
+   "filters": "chat rows rendered with tools (reasoning_content dropped); rows w/o assistant content dropped; exact rendered-text dedup; length>32768 dropped",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Instruction-Following-Chat-v4",
+     "revision": "53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6",
+     "files": [
+      "data/instruction_following_for_response_length_control.jsonl",
+      "data/multi_turn_instruction_following.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy",
+    "empty_final_assistant.npy"
+   ]
+  },
+  "a_math_v4_tir": {
+   "block": "agentic",
+   "docs": 11743,
+   "tok32k": 134652007,
+   "license": "CC-BY-4.0 / CC-BY-SA-4.0 (per-row license field)",
+   "generator": "DeepSeek-V4-Pro (high)",
+   "filters": "rows assigned to midtrain by prompt hash; tir rows with python tool calls; rendered with tools, reasoning kept as <think>; whole rows <=32768",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Math-v4",
+     "revision": "84d42ad0cb960f07f951b9baa9ed2b46a5a18c66",
+     "files": [
+      "data/train-00000-of-00012.parquet",
+      "data/train-00001-of-00012.parquet",
+      "data/train-00002-of-00012.parquet",
+      "data/train-00003-of-00012.parquet",
+      "data/train-00004-of-00012.parquet",
+      "data/train-00005-of-00012.parquet",
+      "data/train-00006-of-00012.parquet",
+      "data/train-00007-of-00012.parquet",
+      "data/train-00008-of-00012.parquet",
+      "data/train-00009-of-00012.parquet",
+      "data/train-00010-of-00012.parquet",
+      "data/train-00011-of-00012.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "a_swe_misc": {
+   "block": "agentic",
+   "docs": 2528,
+   "tok32k": 45330346,
+   "license": "whitecircle CC-BY-4.0; AlienKevin MIT; greghavens glm-5.2 CC-BY-4.0",
+   "generator": "GLM-5.1 (whitecircle, pi agent, successful only); MiniMax-M2.5 (AlienKevin SWE-smith Rust); GLM-5.2 (greghavens, final cumulative row per trajectory)",
+   "filters": "SWE-bench Full/Verified/Lite/Multilingual repo drop; chat rows rendered with tools (reasoning_content dropped); exact rendered dedup; <=2 traj/task (resolved first, shortest fitting, harness-diverse 2nd); length<=32768 whole docs",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "whitecircle/swe-rebench-v2-glm-5.1-pi-agent-successful-traces",
+     "revision": "0212a89e22d2ab767d1ee81e179491db511342bc",
+     "files": [
+      "data/*.parquet"
+     ]
+    },
+    {
+     "repo": "AlienKevin/SWE-smith-rs-minimax-m2.5-trajectories",
+     "revision": "dfd98db8db1970d485d6897626648a90b54e453b",
+     "files": [
+      "data/*.parquet"
+     ]
+    },
+    {
+     "repo": "greghavens/glm-5.2-coding-and-debugging-traces",
+     "revision": "f115b6689332e3bb2d22c6a42bd22a3ebb95625b",
+     "files": [
+      "data/*.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy",
+    "empty_final_assistant.npy"
+   ]
+  },
+  "a_swe_openswe": {
+   "block": "agentic",
+   "docs": 32569,
+   "tok32k": 531701951,
+   "license": "CC-BY-4.0 (task repos permissive by construction: Scale-SWE / SWE-rebench-V2)",
+   "generator": "Qwen3.8-Flash-Next (v2.0; thinking-low + thinking-medium subsets; per-row metadata.teacher_model)",
+   "filters": "SWE-bench Full/Verified/Lite/Multilingual repo drop; chat rows rendered with tools (reasoning_content dropped); exact rendered dedup; <=2 traj/task (resolved first, shortest fitting, harness-diverse 2nd); length<=32768 whole docs",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Open-SWE-Traces",
+     "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+     "files": [
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00000-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00001-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00002-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00003-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00004-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-low/train-00005-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00000-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00001-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00002-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00003-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00004-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/scale-swe/thinking-medium/train-00005-of-00006.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00000-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00001-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00002-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00003-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00004-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00005-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00006-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00007-of-00008.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00000-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00001-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00002-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00003-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00004-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00005-of-00007.parquet",
+      "data/claudecode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00006-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00000-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00001-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00002-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00003-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00004-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00005-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-low/train-00006-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00000-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00001-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00002-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00003-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00004-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00005-of-00006.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00000-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00001-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00002-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00003-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00004-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00005-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00006-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00007-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00008-of-00009.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00000-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00001-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00002-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00003-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00004-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00005-of-00007.parquet",
+      "data/minisweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00006-of-00007.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00000-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00001-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00002-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00003-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00004-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-low/train-00005-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00000-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00001-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00002-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00003-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00004-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/scale-swe/thinking-medium/train-00005-of-00006.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00000-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00001-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00002-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00003-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00004-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00005-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00006-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00007-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00000-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00001-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00002-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00003-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00004-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00005-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00006-of-00008.parquet",
+      "data/opencode/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00007-of-00008.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00000-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00001-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00002-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00003-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00004-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-low/train-00005-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-medium/train-00000-of-00005.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-medium/train-00001-of-00005.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-medium/train-00002-of-00005.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-medium/train-00003-of-00005.parquet",
+      "data/openhands/qwen38_flash_next/scale-swe/thinking-medium/train-00004-of-00005.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00000-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00001-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00002-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00003-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00004-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00005-of-00007.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00000-of-00006.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00001-of-00006.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00002-of-00006.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00003-of-00006.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00004-of-00006.parquet",
+      "data/openhands/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00005-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00000-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00001-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00002-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00003-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00004-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00005-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-low/train-00006-of-00007.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00000-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00001-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00002-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00003-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00004-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/scale-swe/thinking-medium/train-00005-of-00006.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00000-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00001-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00002-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00003-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00004-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00005-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00006-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-low/train-00007-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00000-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00001-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00002-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00003-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00004-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00005-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00006-of-00008.parquet",
+      "data/sweagent/qwen38_flash_next/swe-rebench-v2/thinking-medium/train-00007-of-00008.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy",
+    "empty_final_assistant.npy"
+   ]
+  },
+  "a_terminal_pivot": {
+   "block": "agentic",
+   "docs": 2169,
+   "tok32k": 36045225,
+   "license": "CC-BY-4.0",
+   "generator": "GLM-5.1 (metadata.teacher_model)",
+   "filters": "rebuild: longest prefix per source_trajectory_uid + its expected_answer as final assistant turn; midtrain-1 uids (30) dropped; exact dedup; length<=32768",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1",
+     "revision": "eaef26944643644c8a3dbbf361ce6128142f5976",
+     "files": [
+      "atcb_terminal_pivot_release_final_v2.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy",
+    "empty_final_assistant.npy"
+   ]
+  },
+  "c_atomic": {
+   "block": "commonsense",
+   "docs": 1839,
+   "tok32k": 3461082,
+   "license": "CC-BY-4.0 (ATOMIC-2020, AllenAI; HF mirror card blank, upstream CC-BY-4.0)",
+   "generator": "human (crowdsourced KG, Hwang et al. 2021); rule-based template verbalisation",
+   "filters": "train split only; 'none' tails dropped; <=3 tails/relation; SIQA overlap filter drop 1287 head events (>=3 content words and Jaccard>=0.6 or subset vs a SIQA train/val context)",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "Estwld/atomic2020-origin",
+     "revision": "82293ed322e798dbe2d1509775bce2a2c40c360b",
+     "files": [
+      "data/train-00000-of-00001-1ca58cdaff3335a9.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "c_behaviors_general": {
+   "block": "commonsense",
+   "docs": 60296,
+   "tok32k": 199960529,
+   "license": "Apache-2.0",
+   "generator": "GPT-OSS-120B (high reasoning effort, final text only; search-grounded on Nemotron-CC-v2.1 HQ)",
+   "filters": "upstream token_count<=7500 prefilter, then rows <=8192 tokens (dropped, not truncated); uniform hash sample; clean_text (gpt-oss unicode); 'Good luck!'/'Happy X!' sign-offs stripped; the release has no behavior-mode field (text, token_count only) so the cause-effect/counterfactual/explanatory restriction could not be applied: whole 'general' config",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "IFM/Pretrain-Behaviors",
+     "revision": "3345e13d7f3f6d0ecb5fdd67b37aed289f3191f5",
+     "files": [
+      "general/general_full.chunk0-bdbff8a5c6-00000.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "c_conceptnet": {
+   "block": "commonsense",
+   "docs": 3876,
+   "tok32k": 6785850,
+   "license": "CC-BY-4.0 (omcs_sentences_free)",
+   "generator": "human (Open Mind Common Sense contributors)",
+   "filters": "lang=en; <3 words / >400 chars / exact dup dropped; CSQA overlap: dropped 149768 sentences containing a CSQA question_concept and its answer (test: any choice) as whole-word phrases",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "conceptnet5/conceptnet5",
+     "revision": "075e1c601ff242f9760ca85cf68b5ec41963d4e6",
+     "files": [
+      "omcs_sentences_free/train-00000-of-00001.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "c_cosmo2": {
+   "block": "commonsense",
+   "docs": 744744,
+   "tok32k": 428151346,
+   "license": "ODC-BY-1.0",
+   "generator": "Mixtral-8x7B-Instruct-v0.1",
+   "filters": "format in ['story_children', 'wikihow', 'story_life_lessons', 'story_morality', 'story', 'story_reddit', 'story_forums', 'dialogue', 'textbook_narrative'] and audience in ['children', 'general', 'young_children'] (dialogue/textbook_narrative: children audiences only); shards that no earlier stage read; HellaSwag title filter on how-to/wikihow docs",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "HuggingFaceTB/smollm-corpus",
+     "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+     "files": [
+      "cosmopedia-v2/train-00002-of-00104.parquet",
+      "cosmopedia-v2/train-00003-of-00104.parquet",
+      "cosmopedia-v2/train-00004-of-00104.parquet",
+      "cosmopedia-v2/train-00005-of-00104.parquet",
+      "cosmopedia-v2/train-00006-of-00104.parquet",
+      "cosmopedia-v2/train-00009-of-00104.parquet",
+      "cosmopedia-v2/train-00010-of-00104.parquet",
+      "cosmopedia-v2/train-00011-of-00104.parquet",
+      "cosmopedia-v2/train-00012-of-00104.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "c_cosmo_wikihow": {
+   "block": "commonsense",
+   "docs": 179191,
+   "tok32k": 162883021,
+   "license": "Apache-2.0",
+   "generator": "Mixtral-8x7B-Instruct-v0.1",
+   "filters": "HellaSwag WikiHow title filter (exact + near Jaccard>=0.8)",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "HuggingFaceTB/cosmopedia",
+     "revision": "0ae6ec63f91742bd2d1eaef4f02232c55d719385",
+     "files": [
+      "data/wikihow/train-00000-of-00002.parquet",
+      "data/wikihow/train-00001-of-00002.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "c_glucose": {
+   "block": "commonsense",
+   "docs": 4584,
+   "tok32k": 17014290,
+   "license": "unclear: the dataset tag says CC-BY-4.0, the card text CC BY-NC 4.0",
+   "generator": "human (crowdsourced causal explanations on ROCStories, Mostafazadeh et al. 2020)",
+   "filters": "train split only; 'escaped' (empty) dimensions dropped; rows grouped by story_id",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "community-datasets/glucose",
+     "revision": "5841bc7e15e5c67d0712db400b460c085165818f",
+     "files": [
+      "glucose/train-00000-of-00001.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "k_code_stackedu": {
+   "block": "code",
+   "docs": 493114,
+   "tok32k": 458288509,
+   "license": "per-file open licences (Common Pile: openly licensed repos only, SPDX in metadata.license, Blue-Oak/ScanCode permissive); The Stack v2 terms apply (abide by original licences incl. attribution; opt-out updates)",
+   "generator": "none (human-written source files; Stack-Edu StarEncoder edu classifier, labels by Llama3-70B-Instruct)",
+   "filters": "metadata.language == file language; int_score >= 3 with int_score >= 4 rows taken first; not is_generated / is_vendor; 64 <= chars <= 120000; rows whose text without whitespace is in ANY reference pool (code of pretrain and midtrain 1, replay and codeio pools) skipped BEFORE selection; seeded random selection per language to a char budget (quota tokens x 3.0); length <= 32768",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "common-pile/stackv2_edu_filtered",
+     "revision": "c354dbe88469a1153e97c6a63ac50591849654de",
+     "files": [
+      "stack-edu-0074.json.gz",
+      "stack-edu-0021.json.gz",
+      "stack-edu-0039.json.gz",
+      "stack-edu-0051.json.gz",
+      "stack-edu-0092.json.gz",
+      "stack-edu-0018.json.gz",
+      "stack-edu-0019.json.gz",
+      "stack-edu-0035.json.gz",
+      "stack-edu-0086.json.gz",
+      "stack-edu-0029.json.gz",
+      "stack-edu-0065.json.gz",
+      "stack-edu-0087.json.gz",
+      "stack-edu-0088.json.gz",
+      "stack-edu-0085.json.gz",
+      "stack-edu-0089.json.gz",
+      "stack-edu-0005.json.gz"
+     ],
+     "notes": [
+      "C",
+      "C#",
+      "C++",
+      "Go",
+      "Java",
+      "JavaScript",
+      "Markdown",
+      "PHP",
+      "Python",
+      "Ruby",
+      "Rust",
+      "Shell",
+      "Swift",
+      "TypeScript"
+     ]
+    }
+   ],
+   "removals": [
+    "dedup_minhash_vs_existing.npy",
+    "dedup_minhash_internal.npy",
+    "dedup_exact_vs_existing.npy",
+    "dedup_exact_internal.npy"
+   ]
+  },
+  "k_code_swallow2": {
+   "block": "code",
+   "docs": 510821,
+   "tok32k": 1021613081,
+   "license": "Apache-2.0 (dataset card); card: usage subject to The Stack v2 licensing terms (bigcode/the-stack-v2-train-smol-ids); rows carry source-file license_type (mostly no_license); content is LLM-rewritten Python",
+   "generator": "Qwen3-235B-A22B-Instruct-2507 (1-stage LLM rewrite of The Stack v2 Python, SeedCoder-prompt quality score 'medium' by Qwen3-14B, ruff auto-format before/after)",
+   "filters": "field `text` (stage5 final, == SwallowCode-v2), language == Python, clean_text, len >= 64 chars, length <= 32768 (no truncation); exact and near duplicates and benchmark overlaps removed",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "tokyotech-llm/swallow-code-v2",
+     "revision": "a98c80e3cc4150450f30b9eb8dd9d1e0097d1cfa",
+     "files": [
+      "stage5-auto-format/python/medium/train_0001.jsonl",
+      "stage5-auto-format/python/medium/train_0040.jsonl",
+      "stage5-auto-format/python/medium/train_0080.jsonl",
+      "stage5-auto-format/python/medium/train_0131.jsonl",
+      "stage5-auto-format/python/medium/train_0160.jsonl"
+     ],
+     "notes": [
+      "bytes 0-3,600,000,000 HTTP range, cut at last full line"
+     ]
+    }
+   ],
+   "removals": [
+    "dedup_minhash_vs_existing.npy",
+    "dedup_minhash_internal.npy",
+    "dedup_exact_vs_existing.npy",
+    "dedup_exact_internal.npy"
+   ]
+  },
+  "k_code_webdense": {
+   "block": "code",
+   "docs": 65032,
+   "tok32k": 105198194,
+   "license": "per source fineweb-edu ODC-BY, DCLM-baseline CC-BY-4.0, FinePDFs ODC-BY",
+   "generator": "none (human web/PDF text)",
+   "filters": "random 100% of the source docs scanned; code-dense tutorial heuristic; seeded random selection to 1.2e+08 tokens (chars/3.6); decontaminated in pretraining and again here, deduplicated against the other pools",
+   "derived_from": {
+    "stage": "01_pretrain",
+    "artifact": "the pretrain document pools fwedu4, dclm and finepdfs",
+    "upstream_repos": [
+     "HuggingFaceFW/fineweb-edu",
+     "mlfoundations/dclm-baseline-1.0-parquet",
+     "HuggingFaceFW/finepdfs-edu"
+    ]
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": [
+    "dedup_minhash_vs_existing.npy",
+    "dedup_minhash_internal.npy",
+    "dedup_exact_vs_existing.npy",
+    "dedup_exact_internal.npy"
+   ]
+  },
+  "l_fiction": {
+   "block": "longdoc",
+   "docs": 8059,
+   "tok32k": 120037869,
+   "license": "public domain (US) books; PG-19 dataset Apache-2.0, sedthh/gutenberg_english MIT",
+   "generator": "human (Project Gutenberg books, pre-1929)",
+   "filters": "LAMBADA book filter (>=25% coverage of a passage) inherited; chunks used by pretrain and midtrain 1 excluded from tag 0; tag 1 = fill from books used only in pretraining",
+   "derived_from": {
+    "stage": "01_pretrain and 02_midtrain1",
+    "artifact": "their Project Gutenberg pools",
+    "upstream_repos": [
+     "emozilla/pg19",
+     "sedthh/gutenberg_english"
+    ]
+   },
+   "stages": [
+    2
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "l_finepdfs_edu": {
+   "block": "longdoc",
+   "docs": 25242,
+   "tok32k": 350003680,
+   "license": "ODC-BY-1.0",
+   "generator": "human (PDFs from CommonCrawl, docling/rolmOCR extraction)",
+   "filters": "eng_Latn; 8192<=length<=32768; is_truncated=False; shards that no earlier stage read",
+   "stages": [
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "HuggingFaceFW/finepdfs-edu",
+     "revision": "9cfabe2127faca99b3d5c4dc6d1fcb397399ebde",
+     "files": [
+      "data/eng_Latn/train/000_00001.parquet",
+      "data/eng_Latn/train/000_00042.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "l_longmino": {
+   "block": "longdoc",
+   "docs": 29836,
+   "tok32k": 450587326,
+   "license": "ODC-BY-1.0",
+   "generator": "human (olmOCR-extracted science/academic PDFs)",
+   "filters": "olmocr_science_pdfs-<topic>-2e13 (8-16k) / -2e14 (16-32k) only; adult_content, synth_rex/synth_cwe excluded; length>=4096 and <=32768; per-bucket target 0.27B/0.18B spread over topics ~ sqrt(dir size)",
+   "stages": [
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "allenai/dolma3_longmino_pool",
+     "revision": "564e991b38d7114db554b608a256b7e027a027a1",
+     "files": [
+      "data/olmocr_science_pdfs-art_and_design-2e13/p050_shard_00005531.jsonl.zst",
+      "data/olmocr_science_pdfs-art_and_design-2e14/p050_shard_00004711.jsonl.zst",
+      "data/olmocr_science_pdfs-crime_and_law-2e13/p030_shard_00004467.jsonl.zst",
+      "data/olmocr_science_pdfs-crime_and_law-2e13/p050_shard_00004459.jsonl.zst",
+      "data/olmocr_science_pdfs-crime_and_law-2e14/p030_shard_00005327.jsonl.zst",
+      "data/olmocr_science_pdfs-crime_and_law-2e14/p050_shard_00005319.jsonl.zst",
+      "data/olmocr_science_pdfs-education_and_jobs-2e13/p030_shard_00002369.jsonl.zst",
+      "data/olmocr_science_pdfs-education_and_jobs-2e13/p050_shard_00002342.jsonl.zst",
+      "data/olmocr_science_pdfs-education_and_jobs-2e14/p030_shard_00001581.jsonl.zst",
+      "data/olmocr_science_pdfs-education_and_jobs-2e14/p050_shard_00001554.jsonl.zst",
+      "data/olmocr_science_pdfs-electronics_and_hardware-2e13/p050_shard_00005993.jsonl.zst",
+      "data/olmocr_science_pdfs-electronics_and_hardware-2e14/p050_shard_00006005.jsonl.zst",
+      "data/olmocr_science_pdfs-entertainment-2e13/p050_shard_00005917.jsonl.zst",
+      "data/olmocr_science_pdfs-entertainment-2e14/p050_shard_00005909.jsonl.zst",
+      "data/olmocr_science_pdfs-fashion_and_beauty-2e13/p050_shard_00006110.jsonl.zst",
+      "data/olmocr_science_pdfs-fashion_and_beauty-2e14/p050_shard_00006103.jsonl.zst",
+      "data/olmocr_science_pdfs-finance_and_business-2e13/p030_shard_00005011.jsonl.zst",
+      "data/olmocr_science_pdfs-finance_and_business-2e13/p050_shard_00004999.jsonl.zst",
+      "data/olmocr_science_pdfs-finance_and_business-2e14/p030_shard_00004804.jsonl.zst",
+      "data/olmocr_science_pdfs-finance_and_business-2e14/p050_shard_00004792.jsonl.zst",
+      "data/olmocr_science_pdfs-food_and_dining-2e13/p050_shard_00006086.jsonl.zst",
+      "data/olmocr_science_pdfs-food_and_dining-2e14/p050_shard_00006097.jsonl.zst",
+      "data/olmocr_science_pdfs-games-2e13/p050_shard_00005980.jsonl.zst",
+      "data/olmocr_science_pdfs-games-2e14/p050_shard_00006029.jsonl.zst",
+      "data/olmocr_science_pdfs-health-2e13/p030_shard_00002726.jsonl.zst",
+      "data/olmocr_science_pdfs-health-2e13/p050_shard_00002703.jsonl.zst",
+      "data/olmocr_science_pdfs-health-2e14/p030_shard_00003744.jsonl.zst",
+      "data/olmocr_science_pdfs-health-2e14/p050_shard_00003721.jsonl.zst",
+      "data/olmocr_science_pdfs-history_and_geography-2e13/p050_shard_00005878.jsonl.zst",
+      "data/olmocr_science_pdfs-history_and_geography-2e14/p050_shard_00005379.jsonl.zst",
+      "data/olmocr_science_pdfs-home_and_hobbies-2e13/p050_shard_00005977.jsonl.zst",
+      "data/olmocr_science_pdfs-home_and_hobbies-2e14/p050_shard_00005983.jsonl.zst",
+      "data/olmocr_science_pdfs-industrial-2e13/p050_shard_00005674.jsonl.zst",
+      "data/olmocr_science_pdfs-industrial-2e14/p050_shard_00005959.jsonl.zst",
+      "data/olmocr_science_pdfs-literature-2e13/p050_shard_00004726.jsonl.zst",
+      "data/olmocr_science_pdfs-literature-2e14/p050_shard_00004250.jsonl.zst",
+      "data/olmocr_science_pdfs-politics-2e13/p030_shard_00004500.jsonl.zst",
+      "data/olmocr_science_pdfs-politics-2e13/p050_shard_00004492.jsonl.zst",
+      "data/olmocr_science_pdfs-politics-2e14/p030_shard_00003965.jsonl.zst",
+      "data/olmocr_science_pdfs-politics-2e14/p050_shard_00003957.jsonl.zst",
+      "data/olmocr_science_pdfs-religion-2e13/p050_shard_00005519.jsonl.zst",
+      "data/olmocr_science_pdfs-religion-2e14/p050_shard_00003428.jsonl.zst",
+      "data/olmocr_science_pdfs-science_math_and_technology-2e13/p030_shard_00000225.jsonl.zst",
+      "data/olmocr_science_pdfs-science_math_and_technology-2e13/p050_shard_00000150.jsonl.zst",
+      "data/olmocr_science_pdfs-science_math_and_technology-2e14/p030_shard_00000935.jsonl.zst",
+      "data/olmocr_science_pdfs-science_math_and_technology-2e14/p050_shard_00000860.jsonl.zst",
+      "data/olmocr_science_pdfs-software-2e13/p050_shard_00002758.jsonl.zst",
+      "data/olmocr_science_pdfs-software-2e14/p050_shard_00005898.jsonl.zst",
+      "data/olmocr_science_pdfs-software_development-2e13/p030_shard_00003178.jsonl.zst",
+      "data/olmocr_science_pdfs-software_development-2e13/p050_shard_00003171.jsonl.zst",
+      "data/olmocr_science_pdfs-software_development-2e14/p030_shard_00005570.jsonl.zst",
+      "data/olmocr_science_pdfs-software_development-2e14/p050_shard_00005563.jsonl.zst",
+      "data/olmocr_science_pdfs-sports_and_fitness-2e13/p050_shard_00005705.jsonl.zst",
+      "data/olmocr_science_pdfs-sports_and_fitness-2e14/p050_shard_00005865.jsonl.zst",
+      "data/olmocr_science_pdfs-transportation-2e13/p050_shard_00004345.jsonl.zst",
+      "data/olmocr_science_pdfs-transportation-2e14/p050_shard_00003192.jsonl.zst",
+      "data/olmocr_science_pdfs-travel_and_tourism-2e13/p050_shard_00006091.jsonl.zst",
+      "data/olmocr_science_pdfs-travel_and_tourism-2e14/p050_shard_00006102.jsonl.zst"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "l_retrieval": {
+   "block": "longdoc",
+   "docs": 16597,
+   "tok32k": 233648751,
+   "license": "inherits source pools (ODC-By / public domain / per-source)",
+   "generator": "programmatic (no LLM)",
+   "filters": "source docs minus removed and validation documents, minus documents that share 12 words in a row with our retrieval probes; p_pretrain prose tags only; each source doc used once",
+   "derived_from": {
+    "stage": "03_midtrain2",
+    "artifact": "the pools l_longmino, l_finepdfs_edu, l_fiction, c_cosmo2 and p_pretrain, with seed 20261208"
+   },
+   "stages": [
+    2
+   ],
+   "removals": [
+    "short_lt4096.npy"
+   ]
+  },
+  "l_transduction": {
+   "block": "longdoc",
+   "docs": 4525,
+   "tok32k": 54013949,
+   "license": "OpenMDW-1.1",
+   "generator": "programmatic (no LLM)",
+   "filters": "single-turn rows; rendered as instruction+input then 'Output:' + target; rows >32768 length dropped",
+   "stages": [
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Long-Context-Transduction-v1",
+     "revision": "90fa9816dd6e9a6bdb123a73fc1a2ed6408783e0",
+     "files": [
+      "data/train.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "p_midtrain1": {
+   "block": "replay",
+   "docs": 2629123,
+   "tok32k": 750027494,
+   "license": "per source (ODC-BY / CC-BY / PD / per-source)",
+   "generator": "mixed: human web, PDF and code text, and synthetic text of 2024 to 2026",
+   "filters": "uniform random docs per source, quota = 7.5e+08 tok x share in the pretrain mix; fill-in-the-middle documents and reserved ids skipped / >32768",
+   "derived_from": {
+    "stage": "02_midtrain1",
+    "artifact": "train.bin, sha256 99b83e021a30f752cddcfec7e157aa31d5f03bb368203ac45e908d430d46f6b5"
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "p_pretrain": {
+   "block": "replay",
+   "docs": 829468,
+   "tok32k": 1000028259,
+   "license": "per source (ODC-BY / CC-BY / PD / per-source)",
+   "generator": "mixed: human web, PDF and code text, and synthetic text of 2024 to 2026",
+   "filters": "uniform random docs per source, quota = 1e+09 tok x share in the pretrain mix; fill-in-the-middle documents and reserved ids skipped / >32768",
+   "derived_from": {
+    "stage": "01_pretrain",
+    "artifact": "train.bin, sha256 5667ebdf56b4eb1294912b5e37e7cc2c11f64696fc73ae5fab38df523dd99417"
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "p_pretrain_chunks": {
+   "block": "replay",
+   "docs": 90115,
+   "tok32k": 273489046,
+   "license": "per source (ODC-BY / CC-BY / PD / per-source)",
+   "generator": "mixed: human web, PDF and code text, and synthetic text of 2024 to 2026",
+   "filters": "prose tags ['cosmo2', 'dclm', 'fiction', 'finemath4', 'finepdfs', 'finephrase', 'fwedu4', 'synth']; source length > 4096; removed and validation documents skipped; line-aligned chunks <= 3800",
+   "derived_from": {
+    "stage": "01_pretrain",
+    "artifact": "train.bin, sha256 5667ebdf56b4eb1294912b5e37e7cc2c11f64696fc73ae5fab38df523dd99417, through the pool p_pretrain"
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": []
+  },
+  "r_behaviors": {
+   "block": "reasoning",
+   "docs": 82917,
+   "tok32k": 259822552,
+   "license": "Apache-2.0",
+   "generator": "GPT-OSS-120B (high reasoning effort, final text only; search-grounded on Nemotron-CC-v2.1 HQ)",
+   "filters": "upstream token_count<=7500 prefilter, then rows <=8192 tokens (dropped, not truncated); uniform hash sample; clean_text (gpt-oss unicode); 'Good luck!'/'Happy X!' sign-offs stripped",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "IFM/Pretrain-Behaviors",
+     "revision": "3345e13d7f3f6d0ecb5fdd67b37aed289f3191f5",
+     "files": [
+      "reasoning/reasoning.chunk0-96efdc95d8-00000.parquet",
+      "planning/planning.chunk0-160f3594ed-00000.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_codeio_ifm": {
+   "block": "reasoning",
+   "docs": 118664,
+   "tok32k": 284369179,
+   "license": "Apache-2.0",
+   "generator": "gpt-oss-120b (CodeI/O pipeline reproduced by IFM)",
+   "filters": "uniform hash sample of shard 00000 to ~0.29B tokens (1.3x 0.22B); 'User:/Assistant:' -> 'Question:/Reasoning:'; multi-turn rows (execution feedback turns) kept only if the final feedback is positive, rendered with 'Feedback:'/'Revised reasoning:'; clean_text",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "IFM/Code-Reasoning",
+     "revision": "e971bd7801485b24bb217dcde9d46f4bad42ea00",
+     "files": [
+      "codeio/codeio.chunk0-3b19cd463b-00000.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_codeio_pyedu": {
+   "block": "reasoning",
+   "docs": 89960,
+   "tok32k": 123176519,
+   "license": "ODC-BY",
+   "generator": "DeepSeek-V2.5 (CodeI/O-PyEdu, execution-verified feedback)",
+   "filters": "rows whose turn-1 answer was verified correct by execution (81,948; rendered Question/Reasoning) or turn-1 wrong + turn-2 verified correct (12,724; rendered with both attempts and the execution feedback); never-correct rows dropped (124,150); dedup on prompt ukey",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "hkust-nlp/CodeIO-PyEdu-Reasoning",
+     "revision": "6f45f6f4091ecd089054574ab46936994f420b24",
+     "files": [
+      "pyedur_full.jsonl"
+     ],
+     "notes": [
+      "bytes 0-1.5e9 HTTP range, cut at last full line"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_ifm_math": {
+   "block": "reasoning",
+   "docs": 154625,
+   "tok32k": 160906437,
+   "license": "Apache-2.0",
+   "generator": "gpt-oss (IFM math-thinking-oss; answers not verified)",
+   "filters": "rows with upstream token_count<=2200, uniform hash sample to ~0.16B tokens (1.3x 0.12B); plain text as released; clean_text + sign-off strip",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "IFM/Math-Reasoning",
+     "revision": "e249295774c3a66943e1483dbf53e0c811bc41dd",
+     "files": [
+      "math-thinking-oss/math_oss_dataset_filtered_clean.chunk0-9dcc808e59-00000.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_libremath": {
+   "block": "reasoning",
+   "docs": 24065,
+   "tok32k": 3152804,
+   "license": "Apache-2.0",
+   "generator": "K2-Horizon-375B text; facts/answers computed in Python",
+   "filters": "rows assigned to midtrain by prompt hash only; dedup on problem ukey; template check",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "opencerebral/LibreMath-v1",
+     "revision": "f13e158fbf50defc8d34f9941229902464e1ef72",
+     "files": [
+      "data/train.jsonl"
+     ],
+     "sha256": {
+      "data/train.jsonl": "70f562e931eaa641ba56411d06fd34bf76c6568ee8640591c23e09282d407187"
+     }
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_logic": {
+   "block": "reasoning",
+   "docs": 20557,
+   "tok32k": 43019497,
+   "license": "ruletaker: Apache-2.0; prontoqa: Apache-2.0; folio: CC-BY-SA-4.0 (mirror card says 'cc'; upstream Yale-LILY/FOLIO is CC-BY-SA-4.0); logiqa2: unclear, the mirror says MIT and the README of the upstream repository csitfun/LogiQA2.0 CC BY-NC-SA 4.0 (questions from Chinese civil-service exams, translated); synlogic: MIT",
+   "generator": "none (procedural: RuleTaker/ProntoQA/SynLogic; human: FOLIO/LogiQA2.0)",
+   "filters": "EXCLUDED: tasksource/reclor (non-commercial), reasoning-core/synlogic (no license). SynLogic: non-English (CJK) prompts dropped, RL boilerplate stripped. Items of one source packed into ~6k-char docs (blank-line separated)",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "tasksource/ruletaker",
+     "revision": "a3e0880baeb6ec3d478f4c4d85afe04b21b6cf7f",
+     "files": [
+      "data/train-*.parquet"
+     ]
+    },
+    {
+     "repo": "tasksource/prontoqa",
+     "revision": "2b99cc18e64b1684e29ba69f966306d9cc563e8d",
+     "files": [
+      "*.json (all 58)"
+     ]
+    },
+    {
+     "repo": "tasksource/folio",
+     "revision": "04c740613c4973cdecfce8b198d12dda85828e1d",
+     "files": [
+      "folio_v2_train.jsonl"
+     ]
+    },
+    {
+     "repo": "datatune/LogiQA2.0",
+     "revision": "edbf6440d36a03f715c0c9d479f421f2ece87d6a",
+     "files": [
+      "MRC/train.txt",
+      "NLI/train.txt"
+     ]
+    },
+    {
+     "repo": "MiniMaxAI/SynLogic",
+     "revision": "bb4297b82b9c28ef39249f48386cefd5e856618a",
+     "files": [
+      "synlogic_easy/train.parquet",
+      "synlogic_hard/train.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_math_v4": {
+   "block": "reasoning",
+   "docs": 105686,
+   "tok32k": 725638843,
+   "license": "CC-BY-4.0 / CC-BY-SA-4.0 (per-row license field)",
+   "generator": "DeepSeek-V4-Pro (high)",
+   "filters": "rows assigned to midtrain by prompt hash; cot + tir rows without tool calls; plain-text render (boilerplate prompt suffix stripped); whole rows <=32768",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Math-v4",
+     "revision": "84d42ad0cb960f07f951b9baa9ed2b46a5a18c66",
+     "files": [
+      "data/train-00000-of-00012.parquet",
+      "data/train-00001-of-00012.parquet",
+      "data/train-00002-of-00012.parquet",
+      "data/train-00003-of-00012.parquet",
+      "data/train-00004-of-00012.parquet",
+      "data/train-00005-of-00012.parquet",
+      "data/train-00006-of-00012.parquet",
+      "data/train-00007-of-00012.parquet",
+      "data/train-00008-of-00012.parquet",
+      "data/train-00009-of-00012.parquet",
+      "data/train-00010-of-00012.parquet",
+      "data/train-00011-of-00012.parquet"
+     ],
+     "sha256": {
+      "data/train-00000-of-00012.parquet": "875c8a6d140801280a7fb13d2b791042fceca486a3257b54f93036322481199f",
+      "data/train-00001-of-00012.parquet": "f16de3f66b6a945b92d1bc6aac215c7937a85dc38b471f1252e52ff943e65cac",
+      "data/train-00002-of-00012.parquet": "031ef71b64801e7cdc1b009c1a8a2cafce5672ff2b5d5511df2d78203d064647",
+      "data/train-00003-of-00012.parquet": "034864d01b994ad674a55dada5e2875d09ee09be2d2b51ba040bd9a22620ba21",
+      "data/train-00004-of-00012.parquet": "44fb29f0e291ac7bc8f2c00731d8840c281aab0d200642f6d04bcbb8bc353a8c",
+      "data/train-00005-of-00012.parquet": "995572b19f986ff8d292b5f1db7321f92a947f2c0da32880468d5fda539e9454",
+      "data/train-00006-of-00012.parquet": "94779d41154d7bca1f68a8fb53444345b369437cfd89653493c6b2a852b76f95",
+      "data/train-00007-of-00012.parquet": "a70db4b691bdbf61599b7ca5218a28e9b2065d5e1b90e04ab726dddba24e21e0",
+      "data/train-00008-of-00012.parquet": "11e457211574c3c82bf8166f9b0e1a12416d31803217b2ab9c6d65fd2b5de687",
+      "data/train-00009-of-00012.parquet": "6ba5c2388a63032484c2716112cd8641f912234309f2b3eba4de1f38c006fe54",
+      "data/train-00010-of-00012.parquet": "ba31ae10a5a66ea963738a25c4e2134493cd6e879f95178fc9874933e5293bed",
+      "data/train-00011-of-00012.parquet": "d817ed6bcab49ee323a47d88c63d0c9e677b40f0119ccc06a77e6bc4d70d6ee7"
+     }
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_openthink": {
+   "block": "reasoning",
+   "docs": 16989,
+   "tok32k": 2254448,
+   "license": "Apache-2.0",
+   "generator": "questions GLM-5.3-flash; traces MiMo-v2.6-flash (self-consistency x2; some Beam-1.0-501B re-solves in the audit)",
+   "filters": "rows assigned to midtrain by prompt hash only ('default' subset, ukey%2==0, not RL); dedup on question ukey; template check",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "FloorIsAwake/OpenThink-v1.1",
+     "revision": "68c113414fc875e73797fd3f73975e9106824eaa",
+     "files": [
+      "data/openthink.jsonl",
+      "data/openthink_hybrid.jsonl",
+      "data/openthink_strict.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_procpile": {
+   "block": "reasoning",
+   "docs": 254914,
+   "tok32k": 603272293,
+   "license": "CC-BY-4.0",
+   "generator": "none (code-generated, solver-verified; reasoning-core rc13)",
+   "filters": "dedup on _deduplication_key; water-filled family sampling to ~0.60B tokens, family cap 6%, arithmetic/word-problem group ['arithmetics', 'equation_system', 'math_word_problem', 'process_inversion'] <=2.5% each (10% combined); template check per item vs GSM-Symbolic/ArithMark-3/GSM8K skeletons (flagged items isolated in their own docs and removed); items of one family packed into ~6k-char docs",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "reasoning-core/procedural-pile",
+     "revision": "0e3216537b0cb7df8709c6cae34bfceae6450068",
+     "files": [
+      "data/train-00000.parquet",
+      "data/train-00004.parquet",
+      "data/train-00008.parquet",
+      "data/train-00012.parquet",
+      "data/train-00016.parquet",
+      "data/train-00020.parquet",
+      "data/train-00024.parquet",
+      "data/train-00028.parquet",
+      "data/train-00032.parquet",
+      "data/train-00036.parquet",
+      "data/train-00040.parquet",
+      "data/train-00044.parquet",
+      "data/train-00048.parquet",
+      "data/train-00052.parquet",
+      "data/train-00056.parquet",
+      "data/train-00060.parquet",
+      "data/train-00064.parquet",
+      "data/train-00068.parquet",
+      "data/train-00072.parquet",
+      "data/train-00076.parquet",
+      "data/train-00080.parquet",
+      "data/train-00084.parquet",
+      "data/train-00088.parquet",
+      "data/train-00092.parquet",
+      "data/train-00096.parquet"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "r_science_v2": {
+   "block": "reasoning",
+   "docs": 28792,
+   "tok32k": 377298104,
+   "license": "CC-BY-SA-4.0",
+   "generator": "DeepSeek-V4-Pro (per-row generation_model)",
+   "filters": "rows assigned to midtrain by prompt hash; DeepSeek-V4-Pro rows only; plain text; whole rows <=32768",
+   "stages": [
+    1,
+    2
+   ],
+   "upstream": [
+    {
+     "repo": "nvidia/Nemotron-SFT-Science-v2",
+     "revision": "6536a5021222a94126968e8c92f29ee47fc8a7df",
+     "files": [
+      "vendor.jsonl"
+     ]
+    }
+   ],
+   "removals": [
+    "rl_ukeys.npy"
+   ]
+  },
+  "s_dolmino_stem": {
+   "block": "stem",
+   "docs": 1444190,
+   "tok32k": 741135406,
+   "license": "ODC-BY 1.0 (Dolmino) / per source (TinyGSM, PleIAs SYNTH)",
+   "generator": "web math + Qwen3 rewrite (MegaMatt) + synthetic (TinyMATH, TinyGSM, SYNTH); 2025-10 Dolmino release",
+   "filters": "STEM sources only; not used in midtrain 1; benchmark overlaps and forbidden documents of the midtrain-1 pool excluded; <=32768 tokens",
+   "derived_from": {
+    "stage": "02_midtrain1",
+    "artifact": "the document pool of midtrain 1",
+    "upstream_repos": [
+     "allenai/dolma3_dolmino_mix-100B-1025",
+     "TinyGSM/TinyGSM",
+     "PleIAs/SYNTH"
+    ]
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": []
+  },
+  "s_midtrain1_stemqa": {
+   "block": "stem",
+   "docs": 3854223,
+   "tok32k": 840004891,
+   "license": "per source (ODC-BY / CC-BY / PD / per-source)",
+   "generator": "mixed: human web, PDF and code text, and synthetic text of 2024 to 2026",
+   "filters": "midtrain-1 STEM/QA/MCQ sub-sources only ['d_math_meta', 'd_progverif', 'd_omr_full', 'omr4k', 'd_tinymath', 'd_cranemath', 'synth_qa', 'd_nemo_qa', 'd_math', 'd_megamatt', 'numina_mt', 'tinygsm', 'd_flashcards', 'mc_flash', 'mc_synth']; uniform random docs per source, quota = 8.4e+08 tok x midtrain 1 share; skip reserved ids / >32768",
+   "derived_from": {
+    "stage": "02_midtrain1",
+    "artifact": "train.bin, sha256 99b83e021a30f752cddcfec7e157aa31d5f03bb368203ac45e908d430d46f6b5"
+   },
+   "stages": [
+    1,
+    2
+   ],
+   "removals": []
+  }
+ }
+}

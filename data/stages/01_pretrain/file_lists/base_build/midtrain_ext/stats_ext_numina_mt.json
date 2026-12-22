@@ -1,0 +1,17 @@
+{
+"repo": "project-numina/NuminaMath-1.5",
+"files": [
+{
+"file": "data/train-00000-of-00003.parquet",
+"group": null
+},
+{
+"file": "data/train-00001-of-00003.parquet",
+"group": null
+},
+{
+"file": "data/train-00002-of-00003.parquet",
+"group": null
+}
+]
+}

@@ -1,0 +1,12 @@
+{
+ "note": "Seeds, counts and shares of the simulator data. sft.episodes: the episode seeds are 0 to episodes - 1. sft.episode_seed and sft.id_prefix are fixed text: the first is hashed with the episode seed, the ids decide the validation split and the wording of the prompt. rl.pools are built in this order. max_items null = every item that passes.",
+ "sft": {"episodes": 235000, "reasoning_share": 0.15, "episode_seed": "ep3", "id_prefix": "asim3_", "reasoning_seed": 0, "window_order_seed": 0},
+ "rl": {
+  "exclude_episodes": 250000,
+  "pools": {
+   "heldout": {"first_seed": 30000000, "seeds": 3600, "max_items": 600},
+   "panel": {"first_seed": 20000000, "seeds": 1000, "max_items": 500},
+   "train": {"first_seed": 10000000, "seeds": 80000, "max_items": null}
+  }
+ }
+}

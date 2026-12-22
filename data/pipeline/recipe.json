@@ -1,0 +1,50 @@
+{
+ "note": "Budgets, shares and seeds of the pool pipeline (stage 01 and the public part of stage 02). pool_budget and the totals of the first selection are GPT-2 tokens.",
+ "stage_seed": {"pretrain": 869, "midtrain": 856, "pretrain_code_extra": 1425, "midtrain_mc": 1159},
+ "code_language_share": {
+  "Python": 0.44, "C++": 0.10, "Java": 0.10, "JavaScript": 0.09, "TypeScript": 0.07, "C": 0.07, "Go": 0.05, "Rust": 0.04, "C#": 0.03, "Shell": 0.03
+ },
+ "pool_budget": {
+  "pretrain": {
+   "fwedu4": 10.4e9, "dclm": 6.8e9, "finepdfs": 7.8e9, "stackv2": 6.7e9, "finephrase": 3.6e9, "synth": 5.75e9, "finemath4": 5.75e9, "cosmo2": 0.9e9
+  },
+  "midtrain": {
+   "d_math_meta": 0.6e9, "d_progverif": 0.3e9, "d_omr_full": 0.6e9, "omr4k": 0.3e9, "d_tinymath": 0.42e9, "d_cranemath": 0.75e9,
+   "d_code_meta": 0.6e9, "d_ot2_code": 0.4e9, "d_cranecode": 0.85e9, "synth_qa": 0.6e9, "d_nemo_qa": 0.6e9, "d_math": 0.5e9, "d_megamatt": 0.3e9,
+   "numina_mt": 0.25e9, "tinygsm": 0.25e9, "d_fim": 0.95e9, "d_flashcards": 0.8e9, "d_rcqa": 0.4e9, "d_flan": 0.5e9, "st2_mt": 0.17e9,
+   "nemo_on4k": 0.17e9, "synth_gen": 0.82e9, "finephrase_mt": 0.42e9
+  },
+  "pretrain_code_extra": {"stackv2": 2.2e9},
+  "midtrain_mc": {"mc_flash": 0.40e9, "mc_synth": 0.14e9}
+ },
+ "select_pretrain": {
+  "total": 41e9,
+  "seed": 101,
+  "shares": {
+   "stackv2": 0.14, "finepdfs": 0.15, "synth": 0.13, "finemath4": 0.13, "fwedu4": 0.20, "dclm": 0.12, "finephrase": 0.08, "fiction": 0.03, "cosmo2": 0.02
+  }
+ },
+ "select_midtrain": {
+  "total": 11e9,
+  "seed": 103,
+  "groups": {
+   "math_reasoning": {"d_cranemath*": 3.0, "d_math_meta": 3.0, "d_progverif": 1.3, "d_omr_full": 3.8, "omr4k": 2.0, "d_tinymath": 2.9},
+   "code_reasoning": {"d_cranecode*": 4.6, "d_code_meta": 3.6, "d_ot2_code": 1.8},
+   "qa_reasoning": {"d_nemo_qa*": 4.0, "synth_qa": 4.0},
+   "math_natural": {"d_math*": 3.0, "d_megamatt": 2.0, "numina_mt": 1.6, "tinygsm": 1.4},
+   "code_natural": {"d_fim*": 7.0},
+   "qa_instruction": {"d_flashcards*": 5.5, "d_rcqa": 2.8, "d_flan": 3.7, "st2_mt": 1.0, "nemo_on4k": 1.0},
+   "synth_general": {"synth_gen*": 6.0},
+   "finephrase": {"finephrase_mt*": 3.0},
+   "replay": {"replay:fwedu4*": 5.5, "replay:dclm": 4.5, "replay:finepdfs": 5.0},
+   "fiction": {"fiction_mt*": 2.0}
+  }
+ },
+ "select_pretrain_release": {"seed": 111, "code_share": 0.14},
+ "select_midtrain_release": {
+  "seed": 113,
+  "letter_mc_share": 0.04,
+  "letter_mc": {"mc:mc_flash*": 0.03, "mc:mc_synth": 0.01},
+  "letter_mc_tokens_per_gpt2_token": {"mc:mc_flash": 0.95, "mc:mc_synth": 0.95}
+ }
+}

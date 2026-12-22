@@ -1,0 +1,349 @@
+{
+ "what": "Scores behind the tables in docs/evaluation.md. All values are fractions.",
+ "models": {
+  "release": { "weights": "model.safetensors of karat-24k, MOPD step 50", "sha256": "fde5bd32a1b8c75caf3b8113165792df81565161ef37c20adbcf2b894d5851cc" },
+  "rl-joint-step75": { "weights": "rl-joint-step75 in karat-24k-checkpoints, joint RL step 75, the starting point of MOPD", "sha256": "290869ae196e87f130fbf539f2bbff62bb74f66f5cc7a2dfcd7b53896edb58f4" },
+  "sft": { "weights": "sft in karat-24k-checkpoints, the starting point of RL", "sha256": "855670bdecadbb4396df2bcc2d6aa6a370fe3dab5b89a880dbc7c31090d3ad6f" },
+  "LFM2.5-350M": { "weights": "LiquidAI/LFM2.5-350M", "revision": "9921cd4d82c0e3986887aa4b376f9446729ef8a3" },
+  "LFM2-350M": { "weights": "LiquidAI/LFM2-350M", "revision": "f37d3f5c8c5484bc01dad379a595cf4c68c4e70e" },
+  "SmolLM2-360M-Instruct": { "weights": "HuggingFaceTB/SmolLM2-360M-Instruct", "revision": "a10cc1512eabd3dde888204e902eca88bddb4951" },
+  "KLM-1.6-Chat": { "weights": "MinimaLabs/KLM-1.6-Chat", "revision": "8fb7672abf4334913d92627c1bd2b568e0c7e5c1" }
+ },
+ "protocol": {
+  "date": "2026-12-21 and 22",
+  "decoding": "greedy, zero-shot chat prompts, full test sets, our own harness",
+  "karat": "fp32, trained loop count 2, 'Reasoning: off' unless the name says reasoning_on",
+  "baselines": "bf16, transformers 5.27.1, each model's own chat template, thinking off where the template has a switch",
+  "software": "torch 2.15.0, transformers 5.27.1, bfcl-eval 2026.3.23, on NVIDIA GeForce RTX 5090. Dataset revisions are in eval/sources.lock.json.",
+  "outputs": "All raw outputs were saved, and every value is computed from them.",
+  "max_new_tokens": { "gsm8k": 1024, "gsm8k_reasoning_on": 3072, "math500": 2048, "math500_reasoning_on": 4096, "ifeval": 1536, "humaneval_plus": 1024, "mbpp_plus": 1024, "mmlu": 256, "bfcl_simple": 384, "bfcl_multiple": 384, "bfcl_parallel": 512, "needle": 48, "bfcl_v4": 512, "tool_simulator_per_turn": 256 },
+  "se": "Binomial standard error, sqrt(p(1-p)/n). Approximate for ifeval_mean_of_4, which averages four metrics.",
+  "cut_off_at_limit": "Share of answers that stopped at the token limit.",
+  "ifeval_mean_of_4": "Mean of prompt-level and instruction-level accuracy, strict and loose."
+ },
+ "notes": [
+  "The bfcl_simple, bfcl_multiple and bfcl_parallel rows are our harness's own scoring of three BFCL categories. The bfcl_v4 rows use the official bfcl_eval scorer and a prompt handler of ours.",
+  "The tables show these values in percent with one decimal. Half-way values are rounded up, for example 0.7825 to 78.3.",
+  "bfcl_v4_overall_partial is not the leaderboard number. Web search, Java and JavaScript were not run, and the official weights are rescaled over what ran.",
+  "BFCL v4 context limits: KLM-1.6-Chat 16,384 tokens, SmolLM2-360M-Instruct 8,192, Karat 65,536 by harness default, no cap for the LFM models. An entry that does not fit counts as failed.",
+  "tool_simulator rows come from our own multi-turn tool-use simulator. The models were trained on tasks from the same simulator, and these are 600 held-out tasks. The call rates are shares of all calls made in those tasks.",
+  "The release step was picked by comparing MOPD steps 25, 50 and 75 on checks that include subsets of these benchmarks. That gives the release scores a small selection bias.",
+  "BFCL v4 of the release: multi_turn_long_context_62 ran out of GPU memory and multi_turn_long_context_144 was longer than the context limit. Both count as failed. The memory setup conversation memory_rec_sum_prereq_17-finance-2 was also too long and did not run.",
+  "Generation is not fully repeatable from run to run, so small differences are noise."
+ ],
+ "results": {
+  "gsm8k": {
+   "n": 1319,
+   "scores": {
+    "release": { "value": 0.522365, "se": 0.0138, "cut_off_at_limit": 0.0205 },
+    "rl-joint-step75": { "value": 0.503412, "se": 0.0138, "cut_off_at_limit": 0.0053 },
+    "sft": { "value": 0.481425, "se": 0.0138, "cut_off_at_limit": 0.0523 },
+    "LFM2.5-350M": { "value": 0.300986, "se": 0.0126, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.404852, "se": 0.0135, "cut_off_at_limit": 0.0091 },
+    "SmolLM2-360M-Instruct": { "value": 0.06141, "se": 0.0066, "cut_off_at_limit": 0.1857 },
+    "KLM-1.6-Chat": { "value": 0.22138, "se": 0.0114, "cut_off_at_limit": 0.1092 }
+   }
+  },
+  "gsm8k_reasoning_on": {
+   "n": 1319,
+   "scores": {
+    "release": { "value": 0.502654, "se": 0.0138, "cut_off_at_limit": 0.0258 },
+    "rl-joint-step75": { "value": 0.504928, "se": 0.0138, "cut_off_at_limit": 0.003 },
+    "sft": { "value": 0.47536, "se": 0.0138, "cut_off_at_limit": 0.1713 }
+   }
+  },
+  "math500": {
+   "n": 500,
+   "scores": {
+    "release": { "value": 0.282, "se": 0.0201, "cut_off_at_limit": 0.132 },
+    "rl-joint-step75": { "value": 0.278, "se": 0.02, "cut_off_at_limit": 0.06 },
+    "sft": { "value": 0.284, "se": 0.0202, "cut_off_at_limit": 0.266 },
+    "LFM2.5-350M": { "value": 0.14, "se": 0.0155, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.24, "se": 0.0191, "cut_off_at_limit": 0.022 },
+    "SmolLM2-360M-Instruct": { "value": 0.0, "se": 0.0, "cut_off_at_limit": 0.448 },
+    "KLM-1.6-Chat": { "value": 0.16, "se": 0.0164, "cut_off_at_limit": 0.3 }
+   }
+  },
+  "math500_reasoning_on": {
+   "n": 500,
+   "scores": {
+    "release": { "value": 0.282, "se": 0.0201, "cut_off_at_limit": 0.156 },
+    "rl-joint-step75": { "value": 0.28, "se": 0.0201, "cut_off_at_limit": 0.09 },
+    "sft": { "value": 0.232, "se": 0.0189, "cut_off_at_limit": 0.432 }
+   }
+  },
+  "mbpp_plus": {
+   "n": 378,
+   "scores": {
+    "release": { "value": 0.314815, "se": 0.0239, "cut_off_at_limit": 0.0026 },
+    "rl-joint-step75": { "value": 0.333333, "se": 0.0242, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 0.238095, "se": 0.0219, "cut_off_at_limit": 0.0794 },
+    "LFM2.5-350M": { "value": 0.280423, "se": 0.0231, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.060847, "se": 0.0123, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.238095, "se": 0.0219, "cut_off_at_limit": 0.0132 },
+    "KLM-1.6-Chat": { "value": 0.179894, "se": 0.0198, "cut_off_at_limit": 0.0026 }
+   }
+  },
+  "humaneval_plus": {
+   "n": 164,
+   "scores": {
+    "release": { "value": 0.176829, "se": 0.0298, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 0.170732, "se": 0.0294, "cut_off_at_limit": 0.0061 },
+    "sft": { "value": 0.170732, "se": 0.0294, "cut_off_at_limit": 0.061 },
+    "LFM2.5-350M": { "value": 0.134146, "se": 0.0266, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.121951, "se": 0.0256, "cut_off_at_limit": 0.0183 },
+    "SmolLM2-360M-Instruct": { "value": 0.189024, "se": 0.0306, "cut_off_at_limit": 0.0671 },
+    "KLM-1.6-Chat": { "value": 0.140244, "se": 0.0271, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "mmlu": {
+   "n": 14042,
+   "scores": {
+    "release": { "value": 0.363766, "se": 0.0041, "cut_off_at_limit": 0.0508 },
+    "rl-joint-step75": { "value": 0.354081, "se": 0.004, "cut_off_at_limit": 0.0489 },
+    "sft": { "value": 0.361131, "se": 0.0041, "cut_off_at_limit": 0.0927 },
+    "LFM2.5-350M": { "value": 0.378863, "se": 0.0041, "cut_off_at_limit": 0.0014 },
+    "LFM2-350M": { "value": 0.367754, "se": 0.0041, "cut_off_at_limit": 0.1035 },
+    "SmolLM2-360M-Instruct": { "value": 0.254024, "se": 0.0037, "cut_off_at_limit": 0.0 },
+    "KLM-1.6-Chat": { "value": 0.264706, "se": 0.0037, "cut_off_at_limit": 0.0046 }
+   }
+  },
+  "ifeval_mean_of_4": {
+   "n": 541,
+   "scores": {
+    "release": { "value": 0.487724, "se": 0.0215, "cut_off_at_limit": 0.3068 },
+    "rl-joint-step75": { "value": 0.488624, "se": 0.0215, "cut_off_at_limit": 0.3013 },
+    "sft": { "value": 0.410813, "se": 0.0212, "cut_off_at_limit": 0.5139 },
+    "LFM2.5-350M": { "value": 0.783729, "se": 0.0177, "cut_off_at_limit": 0.0591 },
+    "LFM2-350M": { "value": 0.64432, "se": 0.0206, "cut_off_at_limit": 0.0555 },
+    "SmolLM2-360M-Instruct": { "value": 0.407515, "se": 0.0211, "cut_off_at_limit": 0.3715 },
+    "KLM-1.6-Chat": { "value": 0.701847, "se": 0.0197, "cut_off_at_limit": 0.0092 }
+   }
+  },
+  "ifeval_prompt_strict": {
+   "n": 541,
+   "scores": {
+    "release": { "value": 0.410351, "se": 0.0211 },
+    "rl-joint-step75": { "value": 0.406654, "se": 0.0211 },
+    "sft": { "value": 0.332717, "se": 0.0203 },
+    "LFM2.5-350M": { "value": 0.731978, "se": 0.019 },
+    "LFM2-350M": { "value": 0.561922, "se": 0.0213 },
+    "SmolLM2-360M-Instruct": { "value": 0.336414, "se": 0.0203 },
+    "KLM-1.6-Chat": { "value": 0.639556, "se": 0.0206 }
+   }
+  },
+  "bfcl_simple": {
+   "n": 400,
+   "scores": {
+    "release": { "value": 0.74, "se": 0.0219, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 0.72, "se": 0.0224, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 0.725, "se": 0.0223, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.81, "se": 0.0196, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.7875, "se": 0.0205, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.1275, "se": 0.0167, "cut_off_at_limit": 0.2275 },
+    "KLM-1.6-Chat": { "value": 0.685, "se": 0.0232, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "bfcl_multiple": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.75, "se": 0.0306, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 0.695, "se": 0.0326, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 0.725, "se": 0.0316, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.63, "se": 0.0341, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.45, "se": 0.0352, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.065, "se": 0.0174, "cut_off_at_limit": 0.235 },
+    "KLM-1.6-Chat": { "value": 0.645, "se": 0.0338, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "bfcl_parallel": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.6, "se": 0.0346, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 0.585, "se": 0.0348, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 0.58, "se": 0.0349, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 0.555, "se": 0.0351, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 0.415, "se": 0.0348, "cut_off_at_limit": 0.005 },
+    "SmolLM2-360M-Instruct": { "value": 0.015, "se": 0.0086, "cut_off_at_limit": 0.28 },
+    "KLM-1.6-Chat": { "value": 0.255, "se": 0.0308, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "needle_8k": {
+   "n": 50,
+   "scores": {
+    "release": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.94, "se": 0.0336, "cut_off_at_limit": 0.0 },
+    "KLM-1.6-Chat": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 }
+   }
+  },
+  "needle_32k": {
+   "n": 50,
+   "scores": {
+    "release": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "rl-joint-step75": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "sft": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2.5-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "LFM2-350M": { "value": 1.0, "se": 0.0, "cut_off_at_limit": 0.0 },
+    "KLM-1.6-Chat": { "value": 0.86, "se": 0.0491, "cut_off_at_limit": 0.22 }
+   }
+  },
+  "tool_simulator_success": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.92, "se": 0.0111 },
+    "rl-joint-step75": { "value": 0.896667, "se": 0.0124 },
+    "sft": { "value": 0.903333, "se": 0.0121 }
+   }
+  },
+  "tool_simulator_duplicate_call_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.009211 },
+    "rl-joint-step75": { "value": 0.008826 },
+    "sft": { "value": 0.010471 }
+   }
+  },
+  "tool_simulator_repeat_previous_call_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.003509 },
+    "rl-joint-step75": { "value": 0.004854 },
+    "sft": { "value": 0.002182 }
+   }
+  },
+  "tool_simulator_error_rate": {
+   "n": 600,
+   "scores": {
+    "release": { "value": 0.054386 },
+    "rl-joint-step75": { "value": 0.054722 },
+    "sft": { "value": 0.051483 }
+   }
+  },
+  "bfcl_v4_overall_partial": {
+   "n": 4756,
+   "scores": {
+    "release": { "value": 0.191504 },
+    "rl-joint-step75": { "value": 0.202234 },
+    "sft": { "value": 0.195173 },
+    "LFM2.5-350M": { "value": 0.223797 },
+    "LFM2-350M": { "value": 0.159195 },
+    "SmolLM2-360M-Instruct": { "value": 0.097885 },
+    "KLM-1.6-Chat": { "value": 0.10853 }
+   }
+  },
+  "bfcl_v4_non_live": {
+   "n": 1000,
+   "scores": {
+    "release": { "value": 0.619375 },
+    "rl-joint-step75": { "value": 0.621875 },
+    "sft": { "value": 0.59125 },
+    "LFM2.5-350M": { "value": 0.63875 },
+    "LFM2-350M": { "value": 0.44125 },
+    "SmolLM2-360M-Instruct": { "value": 0.05875 },
+    "KLM-1.6-Chat": { "value": 0.429375 }
+   }
+  },
+  "bfcl_v4_live": {
+   "n": 1351,
+   "scores": {
+    "release": { "value": 0.395263 },
+    "rl-joint-step75": { "value": 0.373797 },
+    "sft": { "value": 0.374537 },
+    "LFM2.5-350M": { "value": 0.514434 },
+    "LFM2-350M": { "value": 0.277572 },
+    "SmolLM2-360M-Instruct": { "value": 0.031828 },
+    "KLM-1.6-Chat": { "value": 0.279793 }
+   }
+  },
+  "bfcl_v4_irrelevance": {
+   "n": 1124,
+   "scores": {
+    "release": { "value": 0.70806 },
+    "rl-joint-step75": { "value": 0.825066 },
+    "sft": { "value": 0.675377 },
+    "LFM2.5-350M": { "value": 0.826046 },
+    "LFM2-350M": { "value": 0.692487 },
+    "SmolLM2-360M-Instruct": { "value": 0.690422 },
+    "KLM-1.6-Chat": { "value": 0.161077 }
+   }
+  },
+  "bfcl_v4_multi_turn": {
+   "n": 800,
+   "scores": {
+    "release": { "value": 0.0125 },
+    "rl-joint-step75": { "value": 0.00125 },
+    "sft": { "value": 0.0175 },
+    "LFM2.5-350M": { "value": 0.0375 },
+    "LFM2-350M": { "value": 0.0 },
+    "SmolLM2-360M-Instruct": { "value": 0.0 },
+    "KLM-1.6-Chat": { "value": 0.0 }
+   }
+  },
+  "bfcl_v4_memory": {
+   "n": 465,
+   "scores": {
+    "release": { "value": 0.03871 },
+    "rl-joint-step75": { "value": 0.049462 },
+    "sft": { "value": 0.064516 },
+    "LFM2.5-350M": { "value": 0.036559 },
+    "LFM2-350M": { "value": 0.045161 },
+    "SmolLM2-360M-Instruct": { "value": 0.049462 },
+    "KLM-1.6-Chat": { "value": 0.053763 }
+   }
+  },
+  "bfcl_v4_multi_turn_base_repeat_call_rate": {
+   "n": 200,
+   "scores": {
+    "release": { "value": 0.400839 },
+    "rl-joint-step75": { "value": 0.474081 },
+    "sft": { "value": 0.615514 },
+    "LFM2.5-350M": { "value": 0.028838 },
+    "LFM2-350M": { "value": 0.030166 },
+    "SmolLM2-360M-Instruct": { "value": 0.252632 },
+    "KLM-1.6-Chat": { "value": 0.446939 }
+   }
+  }
+ },
+ "release_vs_joint_rl_paired": {
+  "note": "Per-item paired comparison on the full sets, computed from the saved outputs. ifeval is prompt strict.",
+  "results": {
+   "bfcl_multiple": { "joint_rl": 0.695, "release": 0.75, "delta": 0.055, "paired_se": 0.0176, "z": 3.1, "n": 200 },
+   "bfcl_parallel": { "joint_rl": 0.585, "release": 0.6, "delta": 0.015, "paired_se": 0.018, "z": 0.8, "n": 200 },
+   "bfcl_simple": { "joint_rl": 0.72, "release": 0.74, "delta": 0.02, "paired_se": 0.01, "z": 2.0, "n": 400 },
+   "gsm8k": { "joint_rl": 0.503412, "release": 0.522365, "delta": 0.018954, "paired_se": 0.0127, "z": 1.5, "n": 1319 },
+   "gsm8k_reasoning_on": { "joint_rl": 0.504928, "release": 0.502654, "delta": -0.002274, "paired_se": 0.0124, "z": -0.2, "n": 1319 },
+   "humaneval_plus": { "joint_rl": 0.170732, "release": 0.176829, "delta": 0.006098, "paired_se": 0.0183, "z": 0.3, "n": 164 },
+   "ifeval_prompt_strict": { "joint_rl": 0.406654, "release": 0.410351, "delta": 0.003697, "paired_se": 0.0153, "z": 0.2, "n": 541 },
+   "math500": { "joint_rl": 0.278, "release": 0.282, "delta": 0.004, "paired_se": 0.0177, "z": 0.2, "n": 500 },
+   "math500_reasoning_on": { "joint_rl": 0.28, "release": 0.282, "delta": 0.002, "paired_se": 0.0185, "z": 0.1, "n": 500 },
+   "mbpp_plus": { "joint_rl": 0.333333, "release": 0.314815, "delta": -0.018519, "paired_se": 0.0156, "z": -1.2, "n": 378 },
+   "mmlu": { "joint_rl": 0.354081, "release": 0.363766, "delta": 0.009685, "paired_se": 0.0025, "z": 3.9, "n": 14042 }
+  }
+ },
+ "release_length": {
+  "note": "MATH-500.",
+  "mean_tokens": { "release": 655, "release_reasoning_on": 1234, "rl-joint-step75": 447, "rl-joint-step75_reasoning_on": 984 },
+  "cut_off_at_limit": { "release": 0.132, "release_reasoning_on": 0.156, "rl-joint-step75": 0.06, "rl-joint-step75_reasoning_on": 0.09 }
+ },
+ "klm_thinking_on": {
+  "note": "KLM-1.6-Chat thinks by default. These are its scores with thinking on. The main table has thinking off.",
+  "results": {
+   "bfcl_multiple": { "value": 0.505, "n": 200, "cut_off_at_limit": 0.33 },
+   "bfcl_parallel": { "value": 0.215, "n": 200, "cut_off_at_limit": 0.31 },
+   "bfcl_simple": { "value": 0.5575, "n": 400, "cut_off_at_limit": 0.285 },
+   "gsm8k": { "value": 0.263078, "n": 1319, "cut_off_at_limit": 0.1865 },
+   "humaneval_plus": { "value": 0.140244, "n": 164, "cut_off_at_limit": 0.0366 },
+   "math500": { "value": 0.16, "n": 500, "cut_off_at_limit": 0.452 },
+   "mbpp_plus": { "value": 0.097884, "n": 378, "cut_off_at_limit": 0.4074 },
+   "mmlu": { "value": 0.116223, "n": 14042, "cut_off_at_limit": 0.9569 },
+   "needle_32k": { "value": 0.0, "n": 50, "cut_off_at_limit": 1.0 },
+   "needle_8k": { "value": 0.0, "n": 50, "cut_off_at_limit": 1.0 },
+   "ifeval_mean_of_4": { "value": 0.708067, "n": 541, "cut_off_at_limit": 0.1608 },
+   "ifeval_prompt_strict": { "value": 0.654344, "n": 541 }
+  }
+ }
+}

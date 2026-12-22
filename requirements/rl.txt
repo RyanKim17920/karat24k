@@ -1,0 +1,12 @@
+# RL and on-policy distillation: training plus the packages of the reward functions. nltk also needs its punkt_tab data.
+-r train.txt
+absl-py==2.5.1
+immutabledict==4.3.1
+langdetect==1.0.9
+math-verify==0.9.0
+nltk==3.10.4
+openapi-schema-validator==0.9.0
+pyyaml==6.0.5
+reasoning-gym==0.1.25
+sympy==1.14.0
+xmltodict==1.1.1

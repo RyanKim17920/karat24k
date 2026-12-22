@@ -1,0 +1,237 @@
+{
+ "total": 4050000000.0,
+ "stage_frac": [
+  0.15,
+  0.85
+ ],
+ "val_tokens": 6000000.0,
+ "seed": 2404,
+ "note": "Stage 1: documents up to 4096 tokens. Domain data 68% (the pools of holdout mix b without longdoc and retrieval, which hold no document that short), replay about 24% (pretraining documents up to 4096 tokens, plus long prose documents cut at line ends into chunks), instructions and multiple choice about 7% (midtrain-1 sources d_flan, d_rcqa, mc_flash, mc_synth and d_flashcards, no SFT pools). Block stem_gsm holds all short worked math that ends in a '####' answer line (synth_qa in s_midtrain1_stemqa, p_midtrain1 and s_dolmino_stem), so that these lines are at least as frequent as in midtrain 1 (11 per million tokens).",
+ "blocks": {
+  "s_midtrain1_stemqa@stem": "stem",
+  "s_dolmino_stem": "stem",
+  "r_math_v4": "stem",
+  "r_science_v2": "stem",
+  "r_procpile": "stem",
+  "r_ifm_math": "stem",
+  "r_libremath": "stem",
+  "r_openthink": "stem",
+  "a_agentic_v4": "agentic",
+  "a_if_chat_v4": "agentic",
+  "a_math_v4_tir": "agentic",
+  "a_swe_misc": "agentic",
+  "a_swe_openswe": "agentic",
+  "a_terminal_pivot": "agentic",
+  "k_code_swallow2": "code",
+  "k_code_stackedu": "code",
+  "k_code_webdense": "code",
+  "r_codeio_ifm": "reasoning",
+  "r_behaviors": "reasoning",
+  "r_codeio_pyedu": "reasoning",
+  "r_logic": "reasoning",
+  "c_cosmo2": "commonsense",
+  "c_cosmo_wikihow": "commonsense",
+  "c_behaviors_general": "commonsense",
+  "c_glucose": "commonsense",
+  "c_conceptnet": "commonsense",
+  "c_atomic": "commonsense",
+  "p_pretrain": "pretrain_replay",
+  "p_pretrain_chunks": "pretrain_replay",
+  "p_midtrain1@instr": "instr_mc",
+  "s_midtrain1_stemqa@mc": "instr_mc",
+  "s_midtrain1_stemqa@gsm": "stem_gsm",
+  "p_midtrain1@gsm": "stem_gsm",
+  "s_dolmino_stem@gsm": "stem_gsm"
+ },
+ "pools": {
+  "s_midtrain1_stemqa@stem": {
+   "base": "s_midtrain1_stemqa",
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_math_meta",
+    "d_progverif",
+    "d_omr_full",
+    "omr4k",
+    "d_tinymath",
+    "d_cranemath",
+    "d_nemo_qa",
+    "d_math",
+    "d_megamatt",
+    "numina_mt",
+    "tinygsm"
+   ],
+   "tokens": 320000000.0,
+   "max_epochs": 1.0
+  },
+  "s_dolmino_stem": {
+   "tokens": 170000000.0,
+   "max_epochs": 1.0,
+   "tags": [
+    "d_cranemath",
+    "d_math",
+    "d_megamatt",
+    "d_tinymath",
+    "d_math_meta",
+    "tinygsm"
+   ]
+  },
+  "r_math_v4": {
+   "tokens": 110000000.0,
+   "max_epochs": 1.0
+  },
+  "r_science_v2": {
+   "tokens": 14000000.0,
+   "max_epochs": 1.0
+  },
+  "r_procpile": {
+   "tokens": 120000000.0,
+   "max_epochs": 1.0
+  },
+  "r_ifm_math": {
+   "tokens": 120000000.0,
+   "max_epochs": 1.0
+  },
+  "r_libremath": {
+   "tokens": 3000000.0,
+   "max_epochs": 1.0
+  },
+  "r_openthink": {
+   "tokens": 2200000.0,
+   "max_epochs": 1.0
+  },
+  "a_agentic_v4": {
+   "tokens": 255000000.0,
+   "max_epochs": 1.2
+  },
+  "a_if_chat_v4": {
+   "tokens": 160000000.0,
+   "max_epochs": 1.2
+  },
+  "a_math_v4_tir": {
+   "tokens": 7000000.0,
+   "max_epochs": 1.2
+  },
+  "a_swe_misc": {
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "a_swe_openswe": {
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "a_terminal_pivot": {
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "k_code_swallow2": {
+   "tokens": 330000000.0,
+   "max_epochs": 1.0
+  },
+  "k_code_stackedu": {
+   "tokens": 190000000.0,
+   "max_epochs": 1.0
+  },
+  "k_code_webdense": {
+   "tokens": 30000000.0,
+   "max_epochs": 1.0
+  },
+  "r_codeio_ifm": {
+   "tokens": 140000000.0,
+   "max_epochs": 1.0
+  },
+  "r_behaviors": {
+   "tokens": 110000000.0,
+   "max_epochs": 1.0
+  },
+  "r_codeio_pyedu": {
+   "tokens": 95000000.0,
+   "max_epochs": 1.0
+  },
+  "r_logic": {
+   "tokens": 35000000.0,
+   "max_epochs": 1.0
+  },
+  "c_cosmo2": {
+   "tokens": 200000000.0,
+   "max_epochs": 1.0
+  },
+  "c_cosmo_wikihow": {
+   "tokens": 80000000.0,
+   "max_epochs": 1.0
+  },
+  "c_behaviors_general": {
+   "tokens": 80000000.0,
+   "max_epochs": 1.0
+  },
+  "c_glucose": {
+   "tokens": 9000000.0,
+   "max_epochs": 1.0
+  },
+  "c_conceptnet": {
+   "tokens": 6500000.0,
+   "max_epochs": 1.0
+  },
+  "c_atomic": {
+   "tokens": 3400000.0,
+   "max_epochs": 1.0
+  },
+  "p_pretrain": {
+   "tokens": 665000000.0,
+   "max_epochs": 1.0
+  },
+  "p_pretrain_chunks": {
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "p_midtrain1@instr": {
+   "base": "p_midtrain1",
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_flan",
+    "d_rcqa",
+    "mc_flash",
+    "mc_synth",
+    "d_flashcards"
+   ],
+   "tokens": 150000000.0,
+   "max_epochs": 1.0
+  },
+  "s_midtrain1_stemqa@mc": {
+   "base": "s_midtrain1_stemqa",
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_flashcards",
+    "mc_flash",
+    "mc_synth"
+   ],
+   "tokens": 135000000.0,
+   "max_epochs": 1.0
+  },
+  "s_midtrain1_stemqa@gsm": {
+   "base": "s_midtrain1_stemqa",
+   "kgroup": "midtrain1",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "p_midtrain1@gsm": {
+   "base": "p_midtrain1",
+   "kgroup": "midtrain1",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  },
+  "s_dolmino_stem@gsm": {
+   "base": "s_dolmino_stem",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 1000000000.0,
+   "max_epochs": 1.0
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+"repo": "HuggingFaceFW/finephrase",
+"files": [
+{
+"file": "math/001_00097_15.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00098_12.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00094_18.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00095_14.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00091_22.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00092_16.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00088_27.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00089_12.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00085_31.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00086_16.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00082_6.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00083_20.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00080_1.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00080_20.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00077_14.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00077_21.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00074_19.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00074_24.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00071_23.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00071_27.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00068_28.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00068_3.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00065_32.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00065_3.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00062_7.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00062_32.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00060_10.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00059_4.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00057_15.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00056_9.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00054_16.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00054_12.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00051_20.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00051_17.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00048_25.parquet",
+"group": "math"
+},
+{
+"file": "tutorial/001_00048_21.parquet",
+"group": "tutorial"
+},
+{
+"file": "math/001_00045_3.parquet",
+"group": "math"
+}
+]
+}

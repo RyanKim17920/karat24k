@@ -1,0 +1,12 @@
+{
+ "corpus": {
+  "pretrain/train.bin": {"bytes": 82175416302, "tokens_gpt2": 41087708151, "docs": 34693197, "sha256": "f1294903cc901c727038eb3e1e75f31f26015b1d8ed6848a0be131c35dd1f577"},
+  "midtrain/train.bin": {"bytes": 23092518344, "tokens_gpt2": 11546259172, "docs": 16350147, "sha256": "0ed14cca2baa943dfa7945dc9761a6115c46ae917a76048a34fe2d2428ea04d6"},
+  "sft/train.bin": {"bytes": 8300100990, "tokens_gpt2": 4150050495, "docs": 6163602, "sha256": "b7e6805bc51c2ca1afd2dee27bef53f74c3f07ebfa6496791d5eb44caa7eaabc"}
+ },
+ "outputs": {
+  "raw.json": {"bytes": 3502066, "sha256": "2d3116c3015bd41722d97d54ef3594b6b9c77e528310003ce4d67f030536bee6", "vocab": 49136, "merges": 48880},
+  "train_stats.json": {"docs": 1893355, "bytes": 7429111792, "bad_utf8": 38, "vocab": 49136},
+  "tokenizer.json": {"bytes": 2317910, "sha256": "f302701771ffc9f25899ab0542ccb4301ae42643e7e78ddc9caef79aebd810e3", "vocab": 32768, "merges": 32496, "hf": "ryankim17920/golden-data:tokenizer/tokenizer.json"}
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "outputs": {
+  "rg_heldout_600.jsonl": {
+   "bytes": 2107592,
+   "sha256": "d3d8d9885e9a10c008711933c47dcbed7f1ffe7ab4e1db388ef4b498650fb52c"
+  },
+  "wp_heldout.jsonl": {
+   "bytes": 22251203,
+   "sha256": "6c354730f963fed4419122c686e843094a08d474f58b1734b9aa5214230a0e1c"
+  }
+ }
+}

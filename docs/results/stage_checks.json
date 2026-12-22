@@ -1,0 +1,28 @@
+{
+ "what": "Checks run during RL on the checkpoints in karat-24k-checkpoints, used to choose steps and distillation teachers. Read from score files.",
+ "difference_from_results_json": "These checks ran during RL and are separate runs from results.json, so the values can differ. GSM8K uses 500 problems and MATH-500 uses 300. The other rows use the full sets.",
+ "limit_4096": "Rows ending in _limit_4096 allow 4,096 new tokens, the limit used for math in RL. The other rows use the limits in results.json.",
+ "not_kept": "The score files of the same checks on MOPD steps 25, 50 and 75 were not kept.",
+ "results": {
+  "bfcl_multiple": { "n": 200, "sft": 0.73, "rl-joint-step75": 0.69, "rl-math-step50": 0.71, "rl-agentic-code-step50": 0.735 },
+  "bfcl_parallel": { "n": 200, "sft": 0.58, "rl-joint-step75": 0.585, "rl-math-step50": 0.52, "rl-agentic-code-step50": 0.605 },
+  "bfcl_simple": { "n": 400, "sft": 0.72, "rl-joint-step75": 0.725, "rl-math-step50": 0.685, "rl-agentic-code-step50": 0.7475 },
+  "gsm8k": { "n": 500, "sft": 0.482, "rl-joint-step75": 0.512, "rl-math-step50": 0.524, "rl-agentic-code-step50": 0.472 },
+  "gsm8k_reasoning_on": { "n": 500, "sft": 0.456, "rl-joint-step75": 0.48, "rl-math-step50": 0.516, "rl-agentic-code-step50": 0.496 },
+  "humaneval_plus": { "n": 164, "sft": 0.170732, "rl-joint-step75": 0.176829, "rl-math-step50": 0.189024, "rl-agentic-code-step50": 0.195122 },
+  "ifeval_mean_of_4": { "n": 541, "sft": 0.407503, "rl-joint-step75": 0.500489, "rl-math-step50": 0.455426, "rl-agentic-code-step50": 0.444522 },
+  "ifeval_prompt_strict": { "n": 541, "sft": 0.321627, "rl-joint-step75": 0.414048, "rl-math-step50": 0.367837, "rl-agentic-code-step50": 0.377079 },
+  "math500": { "n": 300, "sft": 0.286667, "rl-joint-step75": 0.276667, "rl-math-step50": 0.286667, "rl-agentic-code-step50": 0.266667 },
+  "math500_reasoning_on": { "n": 300, "sft": 0.216667, "rl-joint-step75": 0.31, "rl-math-step50": 0.28, "rl-agentic-code-step50": 0.276667 },
+  "mbpp_plus": { "n": 378, "sft": 0.251323, "rl-joint-step75": 0.322751, "rl-math-step50": 0.261905, "rl-agentic-code-step50": 0.306878 },
+  "gsm8k_limit_4096": { "n": 500, "sft": 0.496, "rl-joint-step75": 0.498, "rl-math-step50": 0.53, "rl-agentic-code-step50": 0.476 },
+  "gsm8k_reasoning_on_limit_4096": { "n": 500, "sft": 0.43, "rl-joint-step75": 0.47, "rl-math-step50": 0.516, "rl-agentic-code-step50": 0.478 },
+  "math500_limit_4096": { "n": 300, "sft": 0.306667, "rl-joint-step75": 0.253333, "rl-math-step50": 0.293333, "rl-agentic-code-step50": 0.256667 },
+  "math500_reasoning_on_limit_4096": { "n": 300, "sft": 0.216667, "rl-joint-step75": 0.31, "rl-math-step50": 0.28, "rl-agentic-code-step50": 0.276667 },
+  "tool_simulator_success": { "n": 600, "sft": 0.905, "rl-agentic-code-step50": 0.921667 }
+ },
+ "mopd_step_75_vs_step_50": {
+  "note": "Paired differences, step 75 minus step 50, on the same checks, from the release document. It says BFCL was flat and gives no standard errors.",
+  "delta": { "math500": -0.027, "math500_reasoning_on": -0.02, "humaneval_plus": -0.012, "ifeval": -0.013, "gsm8k_reasoning_on": 0.03 }
+ }
+}

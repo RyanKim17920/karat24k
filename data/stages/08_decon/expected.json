@@ -1,0 +1,276 @@
+{
+ "stage": "08_decon",
+ "verified": "2026-12-12",
+ "outputs": {
+  "agentic/bench_agentic.pkl": {
+   "bytes": 230450623,
+   "counts": {
+    "grams": {
+     "13": 4405665,
+     "8": 1841
+    },
+    "tasks": {
+     "bfcl_agentic": 292,
+     "bfcl_live": 2105,
+     "bfcl_multiturn": 549,
+     "bfcl_nonlive": 1287,
+     "ifbench": 300,
+     "ifbench_mt": 3161,
+     "ifeval": 541,
+     "tau2_airline": 1748,
+     "tau2_retail": 1062,
+     "tau2_telecom": 2363
+    }
+   },
+   "sha256": "563128b848904cfea243ff1cbd0734baa002142a63ab00ccfec2c2bfd634bb78"
+  },
+  "agentic/bench_stats.json": {
+   "bytes": 312,
+   "counts": {
+    "bfcl_sigs": 2372,
+    "refs": 2556,
+    "short_exact": 320,
+    "tau2_sigs": 73
+   },
+   "sha256": "0f14270e79c066505947b44772f206d07298617952e503b13f970e4078b8aace"
+  },
+  "agentic/if_templates.json": {
+   "bytes": 8372,
+   "sha256": "e931521ea84227dc245beba3509ecb211e9c7fab211f0a78ca940f6aafd72bec"
+  },
+  "agentic/ref_texts.json": {
+   "bytes": 3126038,
+   "sha256": "156424edda23ff2851529dda0204b0de5f5ac2adccda658de740ffe61a48be59"
+  },
+  "agentic/short_exact.json": {
+   "bytes": 24645,
+   "sha256": "13205d774131112ffc0e8b89db18c4fb408f49c7988275cdd725e1a639844f8a"
+  },
+  "agentic/sigs.json": {
+   "bytes": 263572,
+   "sha256": "763b3f2d8ff708c26f4cc691ca498f4a5b057a60ea38891e97e95a27c0a870a1"
+  },
+  "bench.pkl": {
+   "bytes": 119386673,
+   "counts": {
+    "grams": {
+     "13": 2347338,
+     "8": 14278
+    },
+    "tasks": {
+     "arc_challenge": 1172,
+     "arc_easy": 2376,
+     "boolq": 3270,
+     "hellaswag": 10042,
+     "lambada_openai": 5153,
+     "mmlu": 14042,
+     "openbookqa": 500,
+     "piqa": 1838,
+     "sciq": 1000,
+     "winogrande": 1267
+    }
+   },
+   "sha256": "699ad719acef141a7763ff0e37d25833073557a1317cc96f58a94b9071facf39"
+  },
+  "bench_agentic_full.pkl": {
+   "bytes": 231762531,
+   "counts": {
+    "grams": {
+     "13": 4428515,
+     "8": 2491
+    },
+    "tasks": {
+     "bfcl_agentic": 292,
+     "bfcl_live": 2105,
+     "bfcl_multiturn": 549,
+     "bfcl_nonlive": 1287,
+     "if_multiif": 1218,
+     "ifbench": 300,
+     "ifbench_mt": 3161,
+     "ifeval": 541,
+     "tau2_airline": 1748,
+     "tau2_retail": 1062,
+     "tau2_telecom": 2363
+    }
+   },
+   "sha256": "803bd7cd889f2d88e2f70f17974c07f25cb2890b3eca15371285d3a7a73286b8"
+  },
+  "bench_agentic_extra.pkl": {
+   "bytes": 1783150,
+   "counts": {
+    "tasks": {
+     "when2call": 2283
+    },
+    "tool_sigs": 685
+   },
+   "sha256": "7cee59ebcfc10d1365c04eed59e573aa70e2b8bf9cb67b6abb9e7ea95d21f091"
+  },
+  "bench_code_extra.pkl": {
+   "bytes": 62940580,
+   "counts": {
+    "tasks": {
+     "bigcodebench": 2280,
+     "humanevalplus": 164,
+     "livecodebench": 1055,
+     "mbppplus": 378
+    }
+   },
+   "sha256": "60d2d40f188354dafa8b6282ddfa490b21b51b16842a77651a859da108fa67c2"
+  },
+  "bench_full.pkl": {
+   "bytes": 268010175,
+   "counts": {
+    "grams": {
+     "13": 5471626,
+     "8": 14485
+    },
+    "tasks": {
+     "arc_challenge": 1172,
+     "arc_easy": 2376,
+     "arithmark3": 1000,
+     "boolq": 3270,
+     "gsm8k": 2638,
+     "gsm_symbolic": 12500,
+     "hellaswag": 10042,
+     "humaneval": 164,
+     "lambada_openai": 5153,
+     "math": 5000,
+     "math500": 500,
+     "mbpp": 974,
+     "mmlu": 14042,
+     "multiple": 8222,
+     "openbookqa": 500,
+     "piqa": 1838,
+     "sciq": 1000,
+     "winogrande": 1267
+    }
+   },
+   "sha256": "672ad8e6466aa593cc0462ecbf580919a1c8805075a9f8c1e5c3fbdb9e97ab6e"
+  },
+  "bench_code.pkl": {
+   "bytes": 156302401,
+   "counts": {
+    "grams": {
+     "13": 3114726,
+     "8": 14278
+    },
+    "tasks": {
+     "arc_challenge": 1172,
+     "arc_easy": 2376,
+     "boolq": 3270,
+     "hellaswag": 10042,
+     "humaneval": 164,
+     "lambada_openai": 5153,
+     "mbpp": 974,
+     "mmlu": 14042,
+     "multiple": 8222,
+     "openbookqa": 500,
+     "piqa": 1838,
+     "sciq": 1000,
+     "winogrande": 1267
+    }
+   },
+   "sha256": "3e2581d9dea02f6fa2cee26f9c70bf8ff62db19dc809e6d91a858de7e4c1db0c"
+  },
+  "bench_math.pkl": {
+   "bytes": 230916968,
+   "counts": {
+    "grams": {
+     "13": 4732473,
+     "8": 14485
+    },
+    "tasks": {
+     "arc_challenge": 1172,
+     "arc_easy": 2376,
+     "boolq": 3270,
+     "gsm8k": 2638,
+     "hellaswag": 10042,
+     "humaneval": 164,
+     "lambada_openai": 5153,
+     "math": 5000,
+     "math500": 500,
+     "mbpp": 974,
+     "mmlu": 14042,
+     "multiple": 8222,
+     "openbookqa": 500,
+     "piqa": 1838,
+     "sciq": 1000,
+     "winogrande": 1267
+    }
+   },
+   "sha256": "315ffc371f4bbcbca4756480fb2a797efbbfe6c95db6d6ec834f6c0c2464847e"
+  },
+  "if_templates_full.json": {
+   "bytes": 8372,
+   "sha256": "e931521ea84227dc245beba3509ecb211e9c7fab211f0a78ca940f6aafd72bec"
+  },
+  "midtrain2_bench/bench_agentic_full.pkl": {
+   "bytes": 266029563,
+   "counts": {
+    "tasks": {
+     "bfcl_agentic": 292,
+     "bfcl_live": 2105,
+     "bfcl_multiturn": 549,
+     "bfcl_nonlive": 1287,
+     "ifbench": 300,
+     "ifbench_mt": 3161,
+     "ifeval": 541,
+     "multi_if": 13447,
+     "tau2_airline": 1748,
+     "tau2_retail": 1062,
+     "tau2_telecom": 2363
+    }
+   },
+   "sha256": "b44095909004b4521723c8c9f6be61cad37fd18c9ff1298de7d6428009df296f"
+  },
+  "midtrain2_bench/bench_midtrain2_extra.pkl": {
+   "bytes": 88556686,
+   "counts": {
+    "tasks": {
+     "arithmark3": 1000,
+     "csqa": 2361,
+     "gsmsym_qa": 12500,
+     "gsmsym_sol": 12500,
+     "siqa": 1954
+    }
+   },
+   "sha256": "810b3779362eb7b5ac9622d4e9dc461c720fa0b9798eabfc79aa2322e01ebf99"
+  },
+  "midtrain2_bench/csqa_pairs.json": {
+   "bytes": 2718022,
+   "sha256": "1a8a1143eff8dc0a8d1f22bee0f80e16c0c38abb994e41b4ee5d9422b4fdc9da"
+  },
+  "midtrain2_bench/hellaswag_titles.json": {
+   "bytes": 1189383,
+   "counts": {
+    "titles": 38261,
+    "wikihow_rows": 38446
+   },
+   "sha256": "3d6b303740eff949b223e34be80f37e52dad22f9a8fbab0d7b47325993640415"
+  },
+  "midtrain2_bench/multi_if_prompts.json": {
+   "bytes": 4237562,
+   "sha256": "81544553fe47269bae30d0b76f967597193f2c6ded993be803808066c9fa41e2"
+  },
+  "midtrain2_bench/siqa_contexts.json": {
+   "bytes": 2850139,
+   "sha256": "09cded7725c18aa91f6c5bd4d35ab8700e45124cd56b5cb20e262e06c6afb776"
+  },
+  "midtrain2_bench/skeletons.json": {
+   "bytes": 3702801,
+   "sha256": "a042428728b48d73af9224f523669ec9724208435eabe3c06163118ef3529d79"
+  },
+  "short_exact_full.json": {
+   "bytes": 24645,
+   "sha256": "13205d774131112ffc0e8b89db18c4fb408f49c7988275cdd725e1a639844f8a"
+  },
+  "short_exact_extra.json": {
+   "bytes": 12289,
+   "sha256": "95135d8cb05f8b00f4775cd6bba5bacc047f5b643f55bfeecb72617c2676b4b7"
+  },
+  "sigs_w2c.json": {
+   "bytes": 76611,
+   "sha256": "22d4d77ef7d0bd62b1dd5b346a6e4d68f076530d2e199544faba0997fa5fa365"
+  }
+ }
+}

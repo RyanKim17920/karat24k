@@ -1,0 +1,21 @@
+{
+"repo": "TinyGSM/TinyGSM",
+"files": [
+{
+"file": "data/train-00008-of-00017.parquet",
+"group": null
+},
+{
+"file": "data/train-00010-of-00017.parquet",
+"group": null
+},
+{
+"file": "data/train-00012-of-00017.parquet",
+"group": null
+},
+{
+"file": "data/train-00014-of-00017.parquet",
+"group": null
+}
+]
+}

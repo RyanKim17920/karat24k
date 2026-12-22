@@ -1,0 +1,13 @@
+{
+"repo": "HuggingFaceFW/finepdfs-edu",
+"files": [
+{
+"file": "data/eng_Latn/train/000_00000.parquet",
+"group": null
+},
+{
+"file": "data/eng_Latn/train/000_00010.parquet",
+"group": null
+}
+]
+}

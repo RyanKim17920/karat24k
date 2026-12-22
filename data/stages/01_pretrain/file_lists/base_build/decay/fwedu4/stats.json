@@ -1,0 +1,105 @@
+{
+ "repo": "HuggingFaceFW/fineweb-edu",
+ "files": [
+  {
+   "file": "sample/100BT/006_00000.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00001.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00002.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00003.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00004.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00005.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00006.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00007.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00008.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/006_00009.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00000.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00001.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00002.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00003.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00004.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00005.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00006.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00007.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00008.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/007_00009.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/008_00000.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/008_00001.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/008_00002.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/008_00003.parquet",
+   "group": null
+  },
+  {
+   "file": "sample/100BT/008_00004.parquet",
+   "group": null
+  }
+ ]
+}

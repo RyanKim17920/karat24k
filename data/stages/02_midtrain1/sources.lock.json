@@ -1,0 +1,221 @@
+{
+ "stage": "02_midtrain1",
+ "note": "All sha256 values are the HF LFS sha256 at the pinned revision. Downloaded copies were hashed on 2026-12-12 and match.",
+ "sources": {
+  "nemotron_agentic_v4": {
+   "type": "hf",
+   "repo": "nvidia/Nemotron-SFT-Agentic-v4",
+   "repo_type": "dataset",
+   "revision": "18b60c5a9925a85b6c45a6b6ca53e57a18701a51",
+   "files": [
+    {
+     "path": "data/knowledge_agent.jsonl",
+     "bytes": 8188427258,
+     "sha256": "d61de107071159124ee0c776e0ad52e342347816fc25bdb5e890edf6165c7c68"
+    },
+    {
+     "path": "data/tool_calling.jsonl",
+     "bytes": 10691196106,
+     "sha256": "fd0594764bebf79e60887fbef08169e8b68912d66a46d3e1b622b47c57e6430e"
+    }
+   ]
+  },
+  "nemotron_if_chat_v4": {
+   "type": "hf",
+   "repo": "nvidia/Nemotron-SFT-Instruction-Following-Chat-v4",
+   "repo_type": "dataset",
+   "revision": "53cb67a8ecb33dc445f9f3a2d23460d02ec7c3c6",
+   "files": [
+    {
+     "path": "data/instruction_following_for_response_length_control.jsonl",
+     "bytes": 1752557922,
+     "sha256": "b213ea1a19722ea0c296bfaaf5cd401838f20e414012329be2dfa5fec1d209c0"
+    },
+    {
+     "path": "data/multi_turn_instruction_following.jsonl",
+     "bytes": 7999995866,
+     "range_bytes": 8000000000,
+     "sha256": "236e9a0c26a263d533032b471a8ef0d3b78a570b8309bc94893cd1d8b5bc298f",
+     "full_file_bytes": 54279346263,
+     "full_file_sha256": "16ac6717811768440aab7917c4a6792662c01efc050c23d212561436cba26d76",
+     "note": "PREFIX: bytes [0, 8e9) of the pinned file, truncated after the last newline. sha256 is of the truncated prefix, full_file_sha256 of the whole file"
+    }
+   ]
+  },
+  "nemotron_math_v4_tir": {
+   "type": "hf",
+   "repo": "nvidia/Nemotron-SFT-Math-v4",
+   "repo_type": "dataset",
+   "revision": "84d42ad0cb960f07f951b9baa9ed2b46a5a18c66",
+   "files": [
+    {
+     "path": "data/train-00000-of-00012.parquet",
+     "bytes": 480546925,
+     "sha256": "875c8a6d140801280a7fb13d2b791042fceca486a3257b54f93036322481199f"
+    },
+    {
+     "path": "data/train-00001-of-00012.parquet",
+     "bytes": 480722556,
+     "sha256": "f16de3f66b6a945b92d1bc6aac215c7937a85dc38b471f1252e52ff943e65cac"
+    },
+    {
+     "path": "data/train-00002-of-00012.parquet",
+     "bytes": 466886234,
+     "sha256": "031ef71b64801e7cdc1b009c1a8a2cafce5672ff2b5d5511df2d78203d064647"
+    },
+    {
+     "path": "data/train-00003-of-00012.parquet",
+     "bytes": 462990730,
+     "sha256": "034864d01b994ad674a55dada5e2875d09ee09be2d2b51ba040bd9a22620ba21"
+    },
+    {
+     "path": "data/train-00004-of-00012.parquet",
+     "bytes": 462449732,
+     "sha256": "44fb29f0e291ac7bc8f2c00731d8840c281aab0d200642f6d04bcbb8bc353a8c"
+    },
+    {
+     "path": "data/train-00005-of-00012.parquet",
+     "bytes": 464588741,
+     "sha256": "995572b19f986ff8d292b5f1db7321f92a947f2c0da32880468d5fda539e9454"
+    },
+    {
+     "path": "data/train-00006-of-00012.parquet",
+     "bytes": 462440717,
+     "sha256": "94779d41154d7bca1f68a8fb53444345b369437cfd89653493c6b2a852b76f95"
+    },
+    {
+     "path": "data/train-00007-of-00012.parquet",
+     "bytes": 462607990,
+     "sha256": "a70db4b691bdbf61599b7ca5218a28e9b2065d5e1b90e04ab726dddba24e21e0"
+    },
+    {
+     "path": "data/train-00008-of-00012.parquet",
+     "bytes": 457248703,
+     "sha256": "11e457211574c3c82bf8166f9b0e1a12416d31803217b2ab9c6d65fd2b5de687"
+    },
+    {
+     "path": "data/train-00009-of-00012.parquet",
+     "bytes": 446657149,
+     "sha256": "6ba5c2388a63032484c2716112cd8641f912234309f2b3eba4de1f38c006fe54"
+    },
+    {
+     "path": "data/train-00010-of-00012.parquet",
+     "bytes": 446997948,
+     "sha256": "ba31ae10a5a66ea963738a25c4e2134493cd6e879f95178fc9874933e5293bed"
+    },
+    {
+     "path": "data/train-00011-of-00012.parquet",
+     "bytes": 443759282,
+     "sha256": "d817ed6bcab49ee323a47d88c63d0c9e677b40f0119ccc06a77e6bc4d70d6ee7"
+    }
+   ]
+  },
+  "ukisai_qwen38_agent": {
+   "type": "hf",
+   "repo": "ukisai/Qwen3.8-27B-multi-turn-agent-sft",
+   "repo_type": "dataset",
+   "revision": "fdcb98488ccc07e5da66d9627d75b7d5d13d80cc",
+   "files": [
+    {
+     "path": "qwen38-agent-sft-combined-100pct.parquet",
+     "bytes": 145821074,
+     "sha256": "40fa83521dafe95d8bfa80a76ceb2ede3fccf9b3d03903cbce6dd11a09497d4f"
+    }
+   ]
+  },
+  "nemotron_terminal_pivot": {
+   "type": "hf",
+   "repo": "nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1",
+   "repo_type": "dataset",
+   "revision": "eaef26944643644c8a3dbbf361ce6128142f5976",
+   "files": [
+    {
+     "path": "atcb_terminal_pivot_release_final_v2.jsonl",
+     "bytes": 1372462504,
+     "sha256": "2d55e4f135a3722cacc3e0987f018734ad61de0824a3ea870cf18fe9ac36f482"
+    }
+   ]
+  }
+ },
+ "base": {
+  "type": "hf",
+  "repo": "ryankim17920/golden-data",
+  "repo_type": "dataset",
+  "revision": "REVISION in data/common/golden_data.py",
+  "files": [
+   {
+    "path": "midtrain/train.bin",
+    "bytes": 20063825594,
+    "sha256": "584e85756a151f7ef12ed454d64a7f6c5cc98b827c400639a3257388f75d9deb"
+   },
+   {
+    "path": "midtrain/train_docsrc.npy",
+    "bytes": 28927906,
+    "sha256": "0bb1e5495c20b13ca9d5425ed0cdb94a33ced390b5ed1ca166137fedc7379bde"
+   },
+   {
+    "path": "midtrain/val.bin",
+    "bytes": 12945176,
+    "sha256": "b721b3768dccad71c00ac05a9bd1fc53a32da8e49f0869af64546d5eb6ad059e"
+   },
+   {
+    "path": "midtrain/val_docsrc.npy",
+    "bytes": 12286,
+    "sha256": "0d0700e7bbad27f4f48028c7ddbc5085865a78e2bfe8733af9920abdb507734b"
+   },
+   {
+    "path": "midtrain/mix.json",
+    "note": "build record, pinned by the revision only"
+   },
+   {
+    "path": "midtrain/fim_map.json",
+    "bytes": 481,
+    "git_blob": "e8649208b6a73a4b852f721653e04e93f0c851b4"
+   },
+   {
+    "path": "tokenizer/tokenizer.json",
+    "bytes": 2317910,
+    "sha256": "f302701771ffc9f25899ab0542ccb4301ae42643e7e78ddc9caef79aebd810e3",
+    "note": "== repo tokenizer/tokenizer.json"
+   }
+  ]
+ },
+ "tiktoken": {
+  "encoding": "gpt2",
+  "note": "tiktoken gpt2 BPE, used for the GPT-2 pool ids and the render check. pip tiktoken downloads it from openaipublic.blob.core.windows.net"
+ },
+ "decontam_benchmarks_git": {
+  "note": "Inputs of the decontamination tables. Needed only to re-run the decontamination instead of using decisions/. Stage 08_decon builds the tables and pins the HF benchmarks",
+  "repos": [
+   {
+    "url": "https://github.com/ShishirPatil/gorilla",
+    "commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+    "sparse": [
+     "berkeley-function-call-leaderboard/bfcl_eval/data",
+     "berkeley-function-call-leaderboard/data"
+    ],
+    "extra": "bfcl_v3/: files of berkeley-function-call-leaderboard/data at c15b2a151662cac9839c96d7dfb1493b5329c975^ matching BFCL_v3|multi_turn_func_doc|possible_answer"
+   },
+   {
+    "url": "https://github.com/sierra-research/tau2-bench",
+    "commit": "eb922f20204e3ed2e639699c87c6844f294d48e2",
+    "sparse": [
+     "data/tau2/domains",
+     "src/tau2/domains"
+    ]
+   },
+   {
+    "url": "https://github.com/allenai/IFBench",
+    "commit": "488918665d53f867fa908a293769ec6e71e74aec"
+   },
+   {
+    "url": "https://github.com/google-research/google-research",
+    "commit": "2d88d558b4f8fb32f5023719b2ea3efe97a6ccd7",
+    "sparse": [
+     "instruction_following_eval"
+    ]
+   }
+  ],
+  "also": "bench_math.pkl, also from stage 08_decon"
+ }
+}

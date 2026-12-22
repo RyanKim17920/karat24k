@@ -1,0 +1,41 @@
+{
+"repo": "common-pile/stackv2_edu_filtered",
+"files": [
+{
+"file": "stack-edu-0073.json.gz",
+"group": "Python"
+},
+{
+"file": "stack-edu-0020.json.gz",
+"group": "C++"
+},
+{
+"file": "stack-edu-0038.json.gz",
+"group": "Java"
+},
+{
+"file": "stack-edu-0050.json.gz",
+"group": "JavaScript"
+},
+{
+"file": "stack-edu-0091.json.gz",
+"group": "TypeScript"
+},
+{
+"file": "stack-edu-0018.json.gz",
+"group": "C"
+},
+{
+"file": "stack-edu-0034.json.gz",
+"group": "Go"
+},
+{
+"file": "stack-edu-0086.json.gz",
+"group": "Rust"
+},
+{
+"file": "stack-edu-0028.json.gz",
+"group": "C#"
+}
+]
+}

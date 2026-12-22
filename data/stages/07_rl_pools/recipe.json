@@ -1,0 +1,20 @@
+{
+ "note": "Caps, shares and seeds of the RL pools. A cap counts items, null = no cap. backfill: the caps of the released selection, which backfill.py only checks.",
+ "panel_per_domain": 500,
+ "gsm8k_split": {"seed": 0, "heldout": 1000},
+ "first": {
+  "cap": {
+   "rl_math_v2": null, "math_v4": null, "openthink": null, "libremath": null, "gsm8k": null, "oci": null, "dolci_code": null,
+   "if_multi": 30000, "so_v2": 20000, "freeform": null, "citation": null, "calendar": null,
+   "agentic_v4": null, "ctu_pivot": 30000, "fc_pivot": null, "toolace": 8000, "when2call": null
+  },
+  "no_call_max_share": 0.25
+ },
+ "backfill": {
+  "cap": {
+   "cascade": 8431, "polaris": 9000, "deepmath": 16000, "dapo": 7498, "acereason": 3500, "omr_rl": 7000, "deepscaler": 1500,
+   "taco": null, "synthetic1": null, "nemo_cc": null, "xcoder": null, "toolace_rest": null, "synth_apigen": 15000, "xlam_irrel": null
+  },
+  "unvalidated_cap": {"xcoder": 12000}
+ }
+}

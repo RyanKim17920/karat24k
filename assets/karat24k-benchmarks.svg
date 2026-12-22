@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1060" width="1640" height="1060" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0a100"/><stop offset="1" stop-color="#f6dc98"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d4d4d"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d7d7d"/><stop offset="1" stop-color="#b3b3b3"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a6a6a6"/><stop offset="1" stop-color="#cfcfcf"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbcbcb"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient>
+</defs><rect width="1640" height="1060" fill="#ffffff"/>
+<text x="24" y="36" font-size="18" font-weight="700" fill="#111">MMLU</text><text x="24" y="56" font-size="14" fill="#757575">Knowledge</text>
+<text x="62" y="292.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="62" y="242.4" font-size="12" text-anchor="end" fill="#757575">10</text>
+<text x="62" y="192.8" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="62" y="143.2" font-size="12" text-anchor="end" fill="#757575">30</text>
+<path d="M78 288V111.4Q78 107.4 82.0 107.4H126.0Q130 107.4 130 111.4V288Z" fill="url(#g0)"/>
+<text x="104.0" y="100.4" font-size="15" text-anchor="middle" fill="#111" font-weight="700">36.4</text>
+<text x="104.0" y="305" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M138 288V104.0Q138 100.0 142.0 100.0H186.0Q190 100.0 190 104.0V288Z" fill="url(#g1)"/>
+<text x="164.0" y="93.0" font-size="15" text-anchor="middle" fill="#111">37.9</text>
+<text x="164.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M198 288V109.5Q198 105.5 202.0 105.5H246.0Q250 105.5 250 109.5V288Z" fill="url(#g2)"/>
+<text x="224.0" y="98.5" font-size="15" text-anchor="middle" fill="#111">36.8</text>
+<text x="224.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M258 288V166.0Q258 162.0 262.0 162.0H306.0Q310 162.0 310 166.0V288Z" fill="url(#g3)"/>
+<text x="284.0" y="155.0" font-size="15" text-anchor="middle" fill="#111">25.4</text>
+<text x="284.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M318 288V160.5Q318 156.5 322.0 156.5H366.0Q370 156.5 370 160.5V288Z" fill="url(#g4)"/>
+<text x="344.0" y="149.5" font-size="15" text-anchor="middle" fill="#111">26.5</text>
+<text x="344.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="72" x2="376" y1="288" y2="288" stroke="#c9c9c9"/>
+<text x="424" y="36" font-size="18" font-weight="700" fill="#111">IFEval, mean of 4 metrics</text><text x="424" y="56" font-size="14" fill="#757575">Instruction Following</text>
+<text x="462" y="292.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="462" y="244.0" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="462" y="196.1" font-size="12" text-anchor="end" fill="#757575">40</text>
+<text x="462" y="148.1" font-size="12" text-anchor="end" fill="#757575">60</text>
+<path d="M478 288V175.0Q478 171.0 482.0 171.0H526.0Q530 171.0 530 175.0V288Z" fill="url(#g0)"/>
+<text x="504.0" y="164.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">48.8</text>
+<text x="504.0" y="305" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M538 288V104.0Q538 100.0 542.0 100.0H586.0Q590 100.0 590 104.0V288Z" fill="url(#g1)"/>
+<text x="564.0" y="93.0" font-size="15" text-anchor="middle" fill="#111">78.4</text>
+<text x="564.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M598 288V137.6Q598 133.6 602.0 133.6H646.0Q650 133.6 650 137.6V288Z" fill="url(#g2)"/>
+<text x="624.0" y="126.6" font-size="15" text-anchor="middle" fill="#111">64.4</text>
+<text x="624.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M658 288V194.2Q658 190.2 662.0 190.2H706.0Q710 190.2 710 194.2V288Z" fill="url(#g3)"/>
+<text x="684.0" y="183.2" font-size="15" text-anchor="middle" fill="#111">40.8</text>
+<text x="684.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M718 288V123.7Q718 119.7 722.0 119.7H766.0Q770 119.7 770 123.7V288Z" fill="url(#g4)"/>
+<text x="744.0" y="112.7" font-size="15" text-anchor="middle" fill="#111">70.2</text>
+<text x="744.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="472" x2="776" y1="288" y2="288" stroke="#c9c9c9"/>
+<text x="824" y="36" font-size="18" font-weight="700" fill="#111">GSM8K</text><text x="824" y="56" font-size="14" fill="#757575">Math</text>
+<text x="862" y="292.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="862" y="220.0" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="862" y="147.9" font-size="12" text-anchor="end" fill="#757575">40</text>
+<path d="M878 288V104.0Q878 100.0 882.0 100.0H926.0Q930 100.0 930 104.0V288Z" fill="url(#g0)"/>
+<text x="904.0" y="93.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">52.2</text>
+<text x="904.0" y="305" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M938 288V183.6Q938 179.6 942.0 179.6H986.0Q990 179.6 990 183.6V288Z" fill="url(#g1)"/>
+<text x="964.0" y="172.6" font-size="15" text-anchor="middle" fill="#111">30.1</text>
+<text x="964.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M998 288V146.1Q998 142.1 1002.0 142.1H1046.0Q1050 142.1 1050 146.1V288Z" fill="url(#g2)"/>
+<text x="1024.0" y="135.1" font-size="15" text-anchor="middle" fill="#111">40.5</text>
+<text x="1024.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M1058 288V270.0Q1058 266.0 1062.0 266.0H1106.0Q1110 266.0 1110 270.0V288Z" fill="url(#g3)"/>
+<text x="1084.0" y="259.0" font-size="15" text-anchor="middle" fill="#111">6.1</text>
+<text x="1084.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1118 288V212.4Q1118 208.4 1122.0 208.4H1166.0Q1170 208.4 1170 212.4V288Z" fill="url(#g4)"/>
+<text x="1144.0" y="201.4" font-size="15" text-anchor="middle" fill="#111">22.1</text>
+<text x="1144.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="872" x2="1176" y1="288" y2="288" stroke="#c9c9c9"/>
+<text x="1224" y="36" font-size="18" font-weight="700" fill="#111">MATH-500</text><text x="1224" y="56" font-size="14" fill="#757575">Math</text>
+<text x="1262" y="292.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="1262" y="225.3" font-size="12" text-anchor="end" fill="#757575">10</text>
+<text x="1262" y="158.7" font-size="12" text-anchor="end" fill="#757575">20</text>
+<path d="M1278 288V104.0Q1278 100.0 1282.0 100.0H1326.0Q1330 100.0 1330 104.0V288Z" fill="url(#g0)"/>
+<text x="1304.0" y="93.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">28.2</text>
+<text x="1304.0" y="305" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M1338 288V198.7Q1338 194.7 1342.0 194.7H1386.0Q1390 194.7 1390 198.7V288Z" fill="url(#g1)"/>
+<text x="1364.0" y="187.7" font-size="15" text-anchor="middle" fill="#111">14.0</text>
+<text x="1364.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M1398 288V132.0Q1398 128.0 1402.0 128.0H1446.0Q1450 128.0 1450 132.0V288Z" fill="url(#g2)"/>
+<text x="1424.0" y="121.0" font-size="15" text-anchor="middle" fill="#111">24.0</text>
+<text x="1424.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<text x="1484.0" y="281.0" font-size="15" text-anchor="middle" fill="#111">0.0</text>
+<text x="1484.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1518 288V185.3Q1518 181.3 1522.0 181.3H1566.0Q1570 181.3 1570 185.3V288Z" fill="url(#g4)"/>
+<text x="1544.0" y="174.3" font-size="15" text-anchor="middle" fill="#111">16.0</text>
+<text x="1544.0" y="305" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="1272" x2="1576" y1="288" y2="288" stroke="#c9c9c9"/>
+<text x="24" y="366" font-size="18" font-weight="700" fill="#111">HumanEval+</text><text x="24" y="386" font-size="14" fill="#757575">Coding</text>
+<text x="62" y="622.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="62" y="572.3" font-size="12" text-anchor="end" fill="#757575">5</text>
+<text x="62" y="522.5" font-size="12" text-anchor="end" fill="#757575">10</text>
+<text x="62" y="472.8" font-size="12" text-anchor="end" fill="#757575">15</text>
+<path d="M78 618V445.9Q78 441.9 82.0 441.9H126.0Q130 441.9 130 445.9V618Z" fill="url(#g0)"/>
+<text x="104.0" y="434.9" font-size="15" text-anchor="middle" fill="#111" font-weight="700">17.7</text>
+<text x="104.0" y="635" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M138 618V488.7Q138 484.7 142.0 484.7H186.0Q190 484.7 190 488.7V618Z" fill="url(#g1)"/>
+<text x="164.0" y="477.7" font-size="15" text-anchor="middle" fill="#111">13.4</text>
+<text x="164.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M198 618V500.6Q198 496.6 202.0 496.6H246.0Q250 496.6 250 500.6V618Z" fill="url(#g2)"/>
+<text x="224.0" y="489.6" font-size="15" text-anchor="middle" fill="#111">12.2</text>
+<text x="224.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M258 618V434.0Q258 430.0 262.0 430.0H306.0Q310 430.0 310 434.0V618Z" fill="url(#g3)"/>
+<text x="284.0" y="423.0" font-size="15" text-anchor="middle" fill="#111">18.9</text>
+<text x="284.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M318 618V482.7Q318 478.7 322.0 478.7H366.0Q370 478.7 370 482.7V618Z" fill="url(#g4)"/>
+<text x="344.0" y="471.7" font-size="15" text-anchor="middle" fill="#111">14.0</text>
+<text x="344.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="72" x2="376" y1="618" y2="618" stroke="#c9c9c9"/>
+<text x="424" y="366" font-size="18" font-weight="700" fill="#111">MBPP+</text><text x="424" y="386" font-size="14" fill="#757575">Coding</text>
+<text x="462" y="622.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="462" y="562.3" font-size="12" text-anchor="end" fill="#757575">10</text>
+<text x="462" y="502.6" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="462" y="443.0" font-size="12" text-anchor="end" fill="#757575">30</text>
+<path d="M478 618V434.0Q478 430.0 482.0 430.0H526.0Q530 430.0 530 434.0V618Z" fill="url(#g0)"/>
+<text x="504.0" y="423.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">31.5</text>
+<text x="504.0" y="635" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M538 618V454.9Q538 450.9 542.0 450.9H586.0Q590 450.9 590 454.9V618Z" fill="url(#g1)"/>
+<text x="564.0" y="443.9" font-size="15" text-anchor="middle" fill="#111">28.0</text>
+<text x="564.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M598 618V585.6Q598 581.6 602.0 581.6H646.0Q650 581.6 650 585.6V618Z" fill="url(#g2)"/>
+<text x="624.0" y="574.6" font-size="15" text-anchor="middle" fill="#111">6.1</text>
+<text x="624.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M658 618V480.0Q658 476.0 662.0 476.0H706.0Q710 476.0 710 480.0V618Z" fill="url(#g3)"/>
+<text x="684.0" y="469.0" font-size="15" text-anchor="middle" fill="#111">23.8</text>
+<text x="684.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M718 618V514.6Q718 510.6 722.0 510.6H766.0Q770 510.6 770 514.6V618Z" fill="url(#g4)"/>
+<text x="744.0" y="503.6" font-size="15" text-anchor="middle" fill="#111">18.0</text>
+<text x="744.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="472" x2="776" y1="618" y2="618" stroke="#c9c9c9"/>
+<text x="824" y="366" font-size="18" font-weight="700" fill="#111">BFCL simple</text><text x="824" y="386" font-size="14" fill="#757575">Tool Use</text>
+<text x="862" y="622.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="862" y="575.6" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="862" y="529.2" font-size="12" text-anchor="end" fill="#757575">40</text>
+<text x="862" y="482.7" font-size="12" text-anchor="end" fill="#757575">60</text>
+<text x="862" y="436.3" font-size="12" text-anchor="end" fill="#757575">80</text>
+<path d="M878 618V450.2Q878 446.2 882.0 446.2H926.0Q930 446.2 930 450.2V618Z" fill="url(#g0)"/>
+<text x="904.0" y="439.2" font-size="15" text-anchor="middle" fill="#111" font-weight="700">74.0</text>
+<text x="904.0" y="635" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M938 618V434.0Q938 430.0 942.0 430.0H986.0Q990 430.0 990 434.0V618Z" fill="url(#g1)"/>
+<text x="964.0" y="423.0" font-size="15" text-anchor="middle" fill="#111">81.0</text>
+<text x="964.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M998 618V439.2Q998 435.2 1002.0 435.2H1046.0Q1050 435.2 1050 439.2V618Z" fill="url(#g2)"/>
+<text x="1024.0" y="428.2" font-size="15" text-anchor="middle" fill="#111">78.8</text>
+<text x="1024.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M1058 618V592.4Q1058 588.4 1062.0 588.4H1106.0Q1110 588.4 1110 592.4V618Z" fill="url(#g3)"/>
+<text x="1084.0" y="581.4" font-size="15" text-anchor="middle" fill="#111">12.8</text>
+<text x="1084.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1118 618V463.0Q1118 459.0 1122.0 459.0H1166.0Q1170 459.0 1170 463.0V618Z" fill="url(#g4)"/>
+<text x="1144.0" y="452.0" font-size="15" text-anchor="middle" fill="#111">68.5</text>
+<text x="1144.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="872" x2="1176" y1="618" y2="618" stroke="#c9c9c9"/>
+<text x="1224" y="366" font-size="18" font-weight="700" fill="#111">BFCL multiple</text><text x="1224" y="386" font-size="14" fill="#757575">Tool Use</text>
+<text x="1262" y="622.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="1262" y="571.9" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="1262" y="521.7" font-size="12" text-anchor="end" fill="#757575">40</text>
+<text x="1262" y="471.6" font-size="12" text-anchor="end" fill="#757575">60</text>
+<path d="M1278 618V434.0Q1278 430.0 1282.0 430.0H1326.0Q1330 430.0 1330 434.0V618Z" fill="url(#g0)"/>
+<text x="1304.0" y="423.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">75.0</text>
+<text x="1304.0" y="635" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M1338 618V464.1Q1338 460.1 1342.0 460.1H1386.0Q1390 460.1 1390 464.1V618Z" fill="url(#g1)"/>
+<text x="1364.0" y="453.1" font-size="15" text-anchor="middle" fill="#111">63.0</text>
+<text x="1364.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M1398 618V509.2Q1398 505.2 1402.0 505.2H1446.0Q1450 505.2 1450 509.2V618Z" fill="url(#g2)"/>
+<text x="1424.0" y="498.2" font-size="15" text-anchor="middle" fill="#111">45.0</text>
+<text x="1424.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M1458 618V605.7Q1458 601.7 1462.0 601.7H1506.0Q1510 601.7 1510 605.7V618Z" fill="url(#g3)"/>
+<text x="1484.0" y="594.7" font-size="15" text-anchor="middle" fill="#111">6.5</text>
+<text x="1484.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1518 618V460.3Q1518 456.3 1522.0 456.3H1566.0Q1570 456.3 1570 460.3V618Z" fill="url(#g4)"/>
+<text x="1544.0" y="449.3" font-size="15" text-anchor="middle" fill="#111">64.5</text>
+<text x="1544.0" y="635" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="1272" x2="1576" y1="618" y2="618" stroke="#c9c9c9"/>
+<text x="24" y="696" font-size="18" font-weight="700" fill="#111">BFCL parallel</text><text x="24" y="716" font-size="14" fill="#757575">Tool Use</text>
+<text x="62" y="952.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="62" y="889.3" font-size="12" text-anchor="end" fill="#757575">20</text>
+<text x="62" y="826.7" font-size="12" text-anchor="end" fill="#757575">40</text>
+<text x="62" y="764.0" font-size="12" text-anchor="end" fill="#757575">60</text>
+<path d="M78 948V764.0Q78 760.0 82.0 760.0H126.0Q130 760.0 130 764.0V948Z" fill="url(#g0)"/>
+<text x="104.0" y="753.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">60.0</text>
+<text x="104.0" y="965" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M138 948V778.1Q138 774.1 142.0 774.1H186.0Q190 774.1 190 778.1V948Z" fill="url(#g1)"/>
+<text x="164.0" y="767.1" font-size="15" text-anchor="middle" fill="#111">55.5</text>
+<text x="164.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M198 948V822.0Q198 818.0 202.0 818.0H246.0Q250 818.0 250 822.0V948Z" fill="url(#g2)"/>
+<text x="224.0" y="811.0" font-size="15" text-anchor="middle" fill="#111">41.5</text>
+<text x="224.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M258 948V945.6Q258 943.3 260.4 943.3H307.6Q310 943.3 310 945.6V948Z" fill="url(#g3)"/>
+<text x="284.0" y="936.3" font-size="15" text-anchor="middle" fill="#111">1.5</text>
+<text x="284.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M318 948V872.1Q318 868.1 322.0 868.1H366.0Q370 868.1 370 872.1V948Z" fill="url(#g4)"/>
+<text x="344.0" y="861.1" font-size="15" text-anchor="middle" fill="#111">25.5</text>
+<text x="344.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="72" x2="376" y1="948" y2="948" stroke="#c9c9c9"/>
+<text x="424" y="696" font-size="18" font-weight="700" fill="#111">BFCL v4, partial overall</text><text x="424" y="716" font-size="14" fill="#757575">Tool Use</text>
+<text x="462" y="952.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="462" y="868.1" font-size="12" text-anchor="end" fill="#757575">10</text>
+<text x="462" y="784.1" font-size="12" text-anchor="end" fill="#757575">20</text>
+<path d="M478 948V790.9Q478 786.9 482.0 786.9H526.0Q530 786.9 530 790.9V948Z" fill="url(#g0)"/>
+<text x="504.0" y="779.9" font-size="15" text-anchor="middle" fill="#111" font-weight="700">19.2</text>
+<text x="504.0" y="965" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M538 948V764.0Q538 760.0 542.0 760.0H586.0Q590 760.0 590 764.0V948Z" fill="url(#g1)"/>
+<text x="564.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">22.4</text>
+<text x="564.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M598 948V818.6Q598 814.6 602.0 814.6H646.0Q650 814.6 650 818.6V948Z" fill="url(#g2)"/>
+<text x="624.0" y="807.6" font-size="15" text-anchor="middle" fill="#111">15.9</text>
+<text x="624.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M658 948V869.8Q658 865.8 662.0 865.8H706.0Q710 865.8 710 869.8V948Z" fill="url(#g3)"/>
+<text x="684.0" y="858.8" font-size="15" text-anchor="middle" fill="#111">9.8</text>
+<text x="684.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M718 948V860.5Q718 856.5 722.0 856.5H766.0Q770 856.5 770 860.5V948Z" fill="url(#g4)"/>
+<text x="744.0" y="849.5" font-size="15" text-anchor="middle" fill="#111">10.9</text>
+<text x="744.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="472" x2="776" y1="948" y2="948" stroke="#c9c9c9"/>
+<text x="824" y="696" font-size="18" font-weight="700" fill="#111">Needle in a haystack, 8k</text><text x="824" y="716" font-size="14" fill="#757575">Long Context</text>
+<text x="862" y="952.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="862" y="905.0" font-size="12" text-anchor="end" fill="#757575">25</text>
+<text x="862" y="858.0" font-size="12" text-anchor="end" fill="#757575">50</text>
+<text x="862" y="811.0" font-size="12" text-anchor="end" fill="#757575">75</text>
+<text x="862" y="764.0" font-size="12" text-anchor="end" fill="#757575">100</text>
+<path d="M878 948V764.0Q878 760.0 882.0 760.0H926.0Q930 760.0 930 764.0V948Z" fill="url(#g0)"/>
+<text x="904.0" y="753.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">100.0</text>
+<text x="904.0" y="965" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M938 948V764.0Q938 760.0 942.0 760.0H986.0Q990 760.0 990 764.0V948Z" fill="url(#g1)"/>
+<text x="964.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">100.0</text>
+<text x="964.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M998 948V764.0Q998 760.0 1002.0 760.0H1046.0Q1050 760.0 1050 764.0V948Z" fill="url(#g2)"/>
+<text x="1024.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">100.0</text>
+<text x="1024.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<path d="M1058 948V775.3Q1058 771.3 1062.0 771.3H1106.0Q1110 771.3 1110 775.3V948Z" fill="url(#g3)"/>
+<text x="1084.0" y="764.3" font-size="15" text-anchor="middle" fill="#111">94.0</text>
+<text x="1084.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1118 948V764.0Q1118 760.0 1122.0 760.0H1166.0Q1170 760.0 1170 764.0V948Z" fill="url(#g4)"/>
+<text x="1144.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">100.0</text>
+<text x="1144.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="872" x2="1176" y1="948" y2="948" stroke="#c9c9c9"/>
+<text x="1224" y="696" font-size="18" font-weight="700" fill="#111">Needle in a haystack, 32k</text><text x="1224" y="716" font-size="14" fill="#757575">Long Context</text>
+<text x="1262" y="952.0" font-size="12" text-anchor="end" fill="#757575">0</text>
+<text x="1262" y="905.0" font-size="12" text-anchor="end" fill="#757575">25</text>
+<text x="1262" y="858.0" font-size="12" text-anchor="end" fill="#757575">50</text>
+<text x="1262" y="811.0" font-size="12" text-anchor="end" fill="#757575">75</text>
+<text x="1262" y="764.0" font-size="12" text-anchor="end" fill="#757575">100</text>
+<path d="M1278 948V764.0Q1278 760.0 1282.0 760.0H1326.0Q1330 760.0 1330 764.0V948Z" fill="url(#g0)"/>
+<text x="1304.0" y="753.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">100.0</text>
+<text x="1304.0" y="965" font-size="12.5" text-anchor="middle" fill="#444" font-weight="700">Karat</text>
+<path d="M1338 948V764.0Q1338 760.0 1342.0 760.0H1386.0Q1390 760.0 1390 764.0V948Z" fill="url(#g1)"/>
+<text x="1364.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">100.0</text>
+<text x="1364.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2.5</text>
+<path d="M1398 948V764.0Q1398 760.0 1402.0 760.0H1446.0Q1450 760.0 1450 764.0V948Z" fill="url(#g2)"/>
+<text x="1424.0" y="753.0" font-size="15" text-anchor="middle" fill="#111">100.0</text>
+<text x="1424.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">LFM2</text>
+<text x="1484.0" y="941.0" font-size="15" text-anchor="middle" fill="#111">--</text>
+<text x="1484.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">SmolLM2</text>
+<path d="M1518 948V790.3Q1518 786.3 1522.0 786.3H1566.0Q1570 786.3 1570 790.3V948Z" fill="url(#g4)"/>
+<text x="1544.0" y="779.3" font-size="15" text-anchor="middle" fill="#111">86.0</text>
+<text x="1544.0" y="965" font-size="12.5" text-anchor="middle" fill="#444">KLM-1.6</text>
+<line x1="1272" x2="1576" y1="948" y2="948" stroke="#c9c9c9"/>
+<rect x="150" y="1019" width="34" height="14" rx="2" fill="#e0a100"/><text x="194" y="1032" font-size="16" fill="#111" font-weight="700">Karat-24K <tspan fill="#757575" font-weight="400">247.7M</tspan></text>
+<rect x="378.5" y="1019" width="34" height="14" rx="2" fill="#4d4d4d"/><text x="422.5" y="1032" font-size="16" fill="#111">LFM2.5-350M <tspan fill="#757575" font-weight="400">354.5M</tspan></text>
+<rect x="617.2" y="1019" width="34" height="14" rx="2" fill="#7d7d7d"/><text x="661.2" y="1032" font-size="16" fill="#111">LFM2-350M <tspan fill="#757575" font-weight="400">354.5M</tspan></text>
+<rect x="837.7" y="1019" width="34" height="14" rx="2" fill="#a6a6a6"/><text x="881.7" y="1032" font-size="16" fill="#111">SmolLM2-360M-Instruct <tspan fill="#757575" font-weight="400">361.8M</tspan></text>
+<rect x="1167.4" y="1019" width="34" height="14" rx="2" fill="#cbcbcb"/><text x="1211.4" y="1032" font-size="16" fill="#111">KLM-1.6-Chat <tspan fill="#757575" font-weight="400">99.0M</tspan></text>
+</svg>

@@ -1,0 +1,344 @@
+{
+ "note": "outputs = the pretrain and midtrain files of golden-data, compared by size and sha256. not_byte_exact = files of the same release that hold build times and paths, so a rebuild cannot match them byte for byte. intermediates = values of the release build that the SAMPLE=1 checks compare with.",
+ "outputs": {
+  "pretrain/train.bin": {
+   "bytes": 76652308550,
+   "hf": "ryankim17920/golden-data:pretrain/train.bin",
+   "sha256": "5667ebdf56b4eb1294912b5e37e7cc2c11f64696fc73ae5fab38df523dd99417",
+   "tokens": 38326154275,
+   "docs": 30210754,
+   "dtype": "uint16",
+   "eos_id": 32752,
+   "max_id": 32759
+  },
+  "pretrain/val.bin": {
+   "bytes": 34063378,
+   "hf": "ryankim17920/golden-data:pretrain/val.bin",
+   "sha256": "2d7afa01a50c36e2e5855d684489d9c4092cfa1e24c94e0c7627e9f64c966d23",
+   "tokens": 17031689,
+   "docs": 14002,
+   "dtype": "uint16"
+  },
+  "pretrain/train_docsrc.npy": {
+   "bytes": 30210882,
+   "hf": "ryankim17920/golden-data:pretrain/train_docsrc.npy",
+   "sha256": "b673f0ddd52489bac299e737939ecd20d995c71833fff6bfb351752990713194"
+  },
+  "pretrain/val_docsrc.npy": {
+   "bytes": 14130,
+   "hf": "ryankim17920/golden-data:pretrain/val_docsrc.npy",
+   "sha256": "4d07d2d1e46da67ac273032ba38a9f722e8dc2f6b15eff79f62f707a86e2f9ff"
+  },
+  "midtrain/train.bin": {
+   "bytes": 20063825594,
+   "hf": "ryankim17920/golden-data:midtrain/train.bin",
+   "sha256": "584e85756a151f7ef12ed454d64a7f6c5cc98b827c400639a3257388f75d9deb",
+   "tokens": 10031912797,
+   "docs": 28927778,
+   "dtype": "uint16",
+   "eos_id": 32752,
+   "max_id": 32762
+  },
+  "midtrain/val.bin": {
+   "bytes": 12945176,
+   "hf": "ryankim17920/golden-data:midtrain/val.bin",
+   "sha256": "b721b3768dccad71c00ac05a9bd1fc53a32da8e49f0869af64546d5eb6ad059e",
+   "tokens": 6472588,
+   "docs": 12158,
+   "dtype": "uint16"
+  },
+  "midtrain/train_docsrc.npy": {
+   "bytes": 28927906,
+   "hf": "ryankim17920/golden-data:midtrain/train_docsrc.npy",
+   "sha256": "0bb1e5495c20b13ca9d5425ed0cdb94a33ced390b5ed1ca166137fedc7379bde"
+  },
+  "midtrain/val_docsrc.npy": {
+   "bytes": 12286,
+   "hf": "ryankim17920/golden-data:midtrain/val_docsrc.npy",
+   "sha256": "0d0700e7bbad27f4f48028c7ddbc5085865a78e2bfe8733af9920abdb507734b"
+  },
+  "midtrain/fim_map.json": {
+   "bytes": 481,
+   "hf": "ryankim17920/golden-data:midtrain/fim_map.json",
+   "git_blob": "e8649208b6a73a4b852f721653e04e93f0c851b4",
+   "sha256": "596cda80bbc7cf58cb73a45efa7240e6ebd610346352911eb2c1ba1f020b360c"
+  }
+ },
+ "not_byte_exact": ["pretrain/mix.json", "pretrain/verify.json", "midtrain/mix.json", "midtrain/verify.json"],
+ "intermediates": {
+  "pool_build/plans/pretrain_release.npz": {
+   "stream": {
+    "len": 30210754,
+    "dtype": "uint8",
+    "sha256_of_array_bytes": "d4ba54dec589fb19ee991d28c93b0f66192879b9d33aa0fc629851e11d18b590"
+   },
+   "doc": {
+    "len": 30210754,
+    "dtype": "int64",
+    "sha256_of_array_bytes": "e97d9d43db48061e97a360cb9f508e339610ec4c4965bc3ba66679ad83f1030b"
+   },
+   "src": {
+    "len": 30210754,
+    "dtype": "uint8",
+    "sha256_of_array_bytes": "1358b3a77aee7e05e8cd60fc3e531cb0a1974dfee3db0e65f5b2258c317047bd"
+   },
+   "ntok": {
+    "len": 30210754,
+    "dtype": "int64",
+    "sha256_of_array_bytes": "0eccc54fc945fbd827e66ee44cddd41d25e41dbe5fb632a4dc164ebdf1c70674"
+   }
+  },
+  "pool_build/plans/midtrain_release.npz": {
+   "stream": {
+    "len": 28927778,
+    "dtype": "uint8",
+    "sha256_of_array_bytes": "c9eea8927fe894ec38b930f93d7ace59baa50d62c20c568c12bebd980755ba79"
+   },
+   "doc": {
+    "len": 28927778,
+    "dtype": "int64",
+    "sha256_of_array_bytes": "03b5bc62a7e5e7824c13c84fd9e4331074db467e9814a433908329933e91f56c"
+   },
+   "src": {
+    "len": 28927778,
+    "dtype": "uint8",
+    "sha256_of_array_bytes": "95803c2cdb03435d36161c1479ddc5f137d3300886174e20ab9ba55e5133ce1a"
+   },
+   "ntok": {
+    "len": 28927778,
+    "dtype": "int64",
+    "sha256_of_array_bytes": "ae316ec89e561966b89f68e29526ea570141d8cb7934966b3f59b4ba7b514782"
+   }
+  },
+  "pool_build/pools/pretrain": {
+   "tokens_gpt2": 46441060344,
+   "docs": 34578528,
+   "per_source_kept": {
+    "fwedu4": 9156967265,
+    "dclm": 6402054941,
+    "finepdfs": 7232926376,
+    "stackv2": 6523443496,
+    "finephrase": 3418496969,
+    "synth": 5749190139,
+    "finemath4": 5753172611,
+    "cosmo2": 897859494,
+    "fiction": 1306949053
+   }
+  },
+  "pool_build/contam/pretrain/remove.npz:doc": {
+   "len": 3830,
+   "sha256_of_array_bytes": "2e3267be789c94fc4967fe8ff04026db6ba50f2876c9a4d41e67fa56bc317ecd"
+  },
+  "pool_build/pools/midtrain": {
+   "tokens_gpt2": 10799358123,
+   "docs": 26849074,
+   "per_source_kept": {
+    "d_math_meta": 392446909,
+    "d_progverif": 138664569,
+    "d_omr_full": 468783047,
+    "omr4k": 301029223,
+    "d_tinymath": 419773877,
+    "d_cranemath": 753148615,
+    "d_code_meta": 467796402,
+    "d_ot2_code": 32751226,
+    "d_cranecode": 860111806,
+    "synth_qa": 600132624,
+    "d_nemo_qa": 603236699,
+    "d_math": 502469758,
+    "d_megamatt": 302467535,
+    "numina_mt": 203358271,
+    "tinygsm": 250080103,
+    "d_fim": 948707899,
+    "d_flashcards": 800560121,
+    "d_rcqa": 399877828,
+    "d_flan": 503266802,
+    "st2_mt": 172432864,
+    "nemo_on4k": 176595206,
+    "synth_gen": 821383699,
+    "finephrase_mt": 420761061,
+    "fiction_mt": 259521979
+   }
+  },
+  "pool_build/contam/midtrain/remove.npz:doc": {
+   "len": 61875,
+   "sha256_of_array_bytes": "293d95f3674096deed8fe7bb9ae13bc944036a55c9b15c4c8a5c38565731374f"
+  },
+  "pool_build/pools/pretrain_code_extra": {
+   "tokens_gpt2": 1940402126,
+   "docs": 1057331,
+   "per_source_kept": {
+    "stackv2": 1940402126
+   }
+  },
+  "pool_build/contam/pretrain_code_extra/remove.npz:doc": {
+   "len": 50,
+   "sha256_of_array_bytes": "b724e2d66c7c7e86edddc0ac4cc8b78fe30d8c8fd9b77f382340ccb13d0246da"
+  },
+  "pool_build/pools/midtrain_mc": {
+   "tokens_gpt2": 540400197,
+   "docs": 7118487,
+   "per_source_kept": {
+    "mc_flash": 400398094,
+    "mc_synth": 140002103
+   }
+  },
+  "pool_build/contam/midtrain_mc/remove.npz:doc": {
+   "len": 12043,
+   "sha256_of_array_bytes": "2f3c5fb884043c51981108dce38f7b3838d482e2ab31b29267ab399c3bd29d5e"
+  },
+  "pool_build/pools/pretrain/cosmo2/stats.json": {
+   "rows_seen": 1235363,
+   "docs_kept": 1229449,
+   "docs_dropped_dup": 5914,
+   "train_tokens": 900377783,
+   "bucket_tokens": [
+    28138133,
+    28366748,
+    28013066,
+    28210566,
+    28325616,
+    28119106,
+    28098361,
+    27945774,
+    28097694,
+    28074108,
+    28199727,
+    28226659,
+    28062373,
+    28249641,
+    28237264,
+    27894058,
+    28027141,
+    28204466,
+    28057347,
+    28267948,
+    28006497,
+    28170455,
+    28078812,
+    28135306,
+    28074041,
+    28099147,
+    28272355,
+    28318047,
+    27971377,
+    28301620,
+    27934390,
+    28199940
+   ],
+   "bucket_docs": [
+    38454,
+    38752,
+    38292,
+    38596,
+    38557,
+    38362,
+    38447,
+    38221,
+    38370,
+    38452,
+    38273,
+    38638,
+    38389,
+    38488,
+    38475,
+    38040,
+    38332,
+    38487,
+    38322,
+    38601,
+    38262,
+    38464,
+    38384,
+    38436,
+    38388,
+    38495,
+    38520,
+    38571,
+    38369,
+    38501,
+    38090,
+    38421
+   ]
+  },
+  "pool_build/pools/midtrain/d_progverif/stats.json": {
+   "rows_seen": 138522,
+   "docs_kept": 133447,
+   "docs_dropped_dup": 28,
+   "train_tokens": 138664569,
+   "bucket_tokens": [
+    4338625,
+    4377446,
+    4335670,
+    4327067,
+    4303955,
+    4186027,
+    4275906,
+    4354126,
+    4527964,
+    4462711,
+    4299147,
+    4385650,
+    4313476,
+    4478958,
+    4186105,
+    4387202,
+    4263219,
+    4289234,
+    4264130,
+    4299914,
+    4336177,
+    4300488,
+    4407205,
+    4431447,
+    4286161,
+    4367973,
+    4260802,
+    4288405,
+    4479479,
+    4255463,
+    4251354,
+    4343083
+   ],
+   "bucket_docs": [
+    4173,
+    4240,
+    4194,
+    4174,
+    4099,
+    4088,
+    4129,
+    4195,
+    4300,
+    4303,
+    4145,
+    4191,
+    4135,
+    4209,
+    4087,
+    4263,
+    4138,
+    4084,
+    4202,
+    4132,
+    4063,
+    4150,
+    4160,
+    4256,
+    4142,
+    4147,
+    4135,
+    4178,
+    4288,
+    4160,
+    4070,
+    4217
+   ]
+  },
+  "pool_build/pools/midtrain/d_progverif/_src (rebuilt, 32 buckets concatenated)": {
+   "sha256": "54be7b67db0a4533718fd79e4ecd606629d01219217aec75d7cee8292a293c08"
+  },
+  "pool_build/pools/pretrain/cosmo2/_src (rebuilt, 32 buckets concatenated)": {
+   "sha256": "20e90662ed1eabf4203e0a2ddea8d120f98c8728224e55c7b8a742f5483339d2"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "what": "BFCL v4 accuracy by category, scored by the official bfcl_eval evaluator. Web search, Java and JavaScript were not run.",
+ "categories": {
+  "live_irrelevance": { "n": 884, "release": 0.70362, "rl-joint-step75": 0.804299, "sft": 0.667421, "LFM2.5-350M": 0.789593, "LFM2-350M": 0.63914, "SmolLM2-360M-Instruct": 0.547511, "KLM-1.6-Chat": 0.292986 },
+  "live_multiple": { "n": 1053, "release": 0.37037, "rl-joint-step75": 0.347578, "sft": 0.352327, "LFM2.5-350M": 0.505223, "LFM2-350M": 0.245014, "SmolLM2-360M-Instruct": 0.02754, "KLM-1.6-Chat": 0.247863 },
+  "live_parallel_multiple": { "n": 24, "release": 0.25, "rl-joint-step75": 0.291667, "sft": 0.208333, "LFM2.5-350M": 0.5, "LFM2-350M": 0.041667, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.208333 },
+  "live_parallel": { "n": 16, "release": 0.6875, "rl-joint-step75": 0.6875, "sft": 0.6875, "LFM2.5-350M": 0.5, "LFM2-350M": 0.125, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.125 },
+  "live_relevance": { "n": 16, "release": 0.875, "rl-joint-step75": 0.625, "sft": 0.6875, "LFM2.5-350M": 0.75, "LFM2-350M": 0.75, "SmolLM2-360M-Instruct": 0.5, "KLM-1.6-Chat": 0.875 },
+  "live_simple": { "n": 258, "release": 0.492248, "rl-joint-step75": 0.468992, "sft": 0.46124, "LFM2.5-350M": 0.554264, "LFM2-350M": 0.44186, "SmolLM2-360M-Instruct": 0.054264, "KLM-1.6-Chat": 0.426357 },
+  "multi_turn_base": { "n": 200, "release": 0.015, "rl-joint-step75": 0.0, "sft": 0.025, "LFM2.5-350M": 0.05, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_long_context": { "n": 200, "release": 0.01, "rl-joint-step75": 0.0, "sft": 0.025, "LFM2.5-350M": 0.035, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_miss_func": { "n": 200, "release": 0.01, "rl-joint-step75": 0.0, "sft": 0.005, "LFM2.5-350M": 0.015, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "multi_turn_miss_param": { "n": 200, "release": 0.015, "rl-joint-step75": 0.005, "sft": 0.015, "LFM2.5-350M": 0.05, "LFM2-350M": 0.0, "SmolLM2-360M-Instruct": 0.0, "KLM-1.6-Chat": 0.0 },
+  "irrelevance": { "n": 240, "release": 0.7125, "rl-joint-step75": 0.845833, "sft": 0.683333, "LFM2.5-350M": 0.8625, "LFM2-350M": 0.745833, "SmolLM2-360M-Instruct": 0.833333, "KLM-1.6-Chat": 0.029167 },
+  "multiple": { "n": 200, "release": 0.74, "rl-joint-step75": 0.73, "sft": 0.745, "LFM2.5-350M": 0.635, "LFM2-350M": 0.455, "SmolLM2-360M-Instruct": 0.055, "KLM-1.6-Chat": 0.62 },
+  "parallel_multiple": { "n": 200, "release": 0.415, "rl-joint-step75": 0.445, "sft": 0.37, "LFM2.5-350M": 0.535, "LFM2-350M": 0.11, "SmolLM2-360M-Instruct": 0.015, "KLM-1.6-Chat": 0.145 },
+  "parallel": { "n": 200, "release": 0.59, "rl-joint-step75": 0.59, "sft": 0.525, "LFM2.5-350M": 0.57, "LFM2-350M": 0.41, "SmolLM2-360M-Instruct": 0.025, "KLM-1.6-Chat": 0.28 },
+  "simple_python": { "n": 400, "release": 0.7325, "rl-joint-step75": 0.7225, "sft": 0.725, "LFM2.5-350M": 0.815, "LFM2-350M": 0.79, "SmolLM2-360M-Instruct": 0.14, "KLM-1.6-Chat": 0.6725 },
+  "memory_kv": { "n": 155, "release": 0.025806, "rl-joint-step75": 0.032258, "sft": 0.051613, "LFM2.5-350M": 0.051613, "LFM2-350M": 0.025806, "SmolLM2-360M-Instruct": 0.064516, "KLM-1.6-Chat": 0.045161 },
+  "memory_rec_sum": { "n": 155, "release": 0.077419, "rl-joint-step75": 0.109677, "sft": 0.103226, "LFM2.5-350M": 0.032258, "LFM2-350M": 0.051613, "SmolLM2-360M-Instruct": 0.051613, "KLM-1.6-Chat": 0.03871 },
+  "memory_vector": { "n": 155, "release": 0.012903, "rl-joint-step75": 0.006452, "sft": 0.03871, "LFM2.5-350M": 0.025806, "LFM2-350M": 0.058065, "SmolLM2-360M-Instruct": 0.032258, "KLM-1.6-Chat": 0.077419 }
+ }
+}

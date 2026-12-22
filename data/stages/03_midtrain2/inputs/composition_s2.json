@@ -1,0 +1,405 @@
+{
+ "total": 1550000000.0,
+ "stage_frac": [
+  0.2,
+  0.35,
+  0.45
+ ],
+ "val_tokens": 3000000.0,
+ "seed": 2405,
+ "note": "Stage 2: long context, about 1 part long documents (4097 to 32768 tokens) to 2 parts short documents (up to 4096 tokens: domain data, replay, instructions and multiple choice). Pools with 'fresh' leave out the documents of stage 1. Files with rows of 8k, 16k and 32k tokens. Block stem_gsm holds worked math that ends in a '####' answer line. With the dolmino stem pool it keeps these lines at least as frequent as in midtrain 1.",
+ "blocks": {
+  "a_agentic_v4@long": "long_agentic",
+  "a_swe_openswe@long": "long_agentic",
+  "a_math_v4_tir@long": "long_agentic",
+  "a_if_chat_v4@long": "long_agentic",
+  "a_swe_misc@long": "long_agentic",
+  "a_terminal_pivot@long": "long_agentic",
+  "l_longmino": "long_doc",
+  "l_finepdfs_edu": "long_doc",
+  "l_fiction": "long_doc",
+  "l_retrieval": "long_retrieval",
+  "l_transduction": "long_retrieval",
+  "r_math_v4@long": "long_reasoning",
+  "r_science_v2@long": "long_reasoning",
+  "r_codeio_ifm@long": "long_reasoning",
+  "r_behaviors@long": "long_reasoning",
+  "k_code_swallow2@long": "long_code",
+  "k_code_stackedu@long": "long_code",
+  "c_behaviors_general@long": "long_reasoning",
+  "s_midtrain1_stemqa@stem": "stem",
+  "s_dolmino_stem": "stem",
+  "r_math_v4": "stem",
+  "r_procpile": "stem",
+  "r_ifm_math": "stem",
+  "r_science_v2": "stem",
+  "r_libremath": "stem",
+  "r_openthink": "stem",
+  "a_agentic_v4": "agentic",
+  "a_if_chat_v4": "agentic",
+  "a_math_v4_tir": "agentic",
+  "k_code_swallow2": "code",
+  "k_code_stackedu": "code",
+  "k_code_webdense": "code",
+  "r_codeio_ifm": "reasoning",
+  "r_behaviors": "reasoning",
+  "r_codeio_pyedu": "reasoning",
+  "r_logic": "reasoning",
+  "c_cosmo2": "commonsense",
+  "c_cosmo_wikihow": "commonsense",
+  "c_behaviors_general": "commonsense",
+  "c_glucose": "commonsense",
+  "c_conceptnet": "commonsense",
+  "c_atomic": "commonsense",
+  "p_pretrain": "pretrain_replay",
+  "p_pretrain_chunks": "pretrain_replay",
+  "p_midtrain1@instr": "instr_mc",
+  "s_midtrain1_stemqa@mc": "instr_mc",
+  "s_midtrain1_stemqa@gsm": "stem_gsm",
+  "p_midtrain1@gsm": "stem_gsm",
+  "s_dolmino_stem@gsm": "stem_gsm"
+ },
+ "pools": {
+  "a_agentic_v4@long": {
+   "tokens": 90000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_agentic_v4"
+  },
+  "a_swe_openswe@long": {
+   "tokens": 45000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_swe_openswe"
+  },
+  "a_math_v4_tir@long": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_math_v4_tir"
+  },
+  "a_if_chat_v4@long": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_if_chat_v4"
+  },
+  "a_swe_misc@long": {
+   "tokens": 5000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_swe_misc"
+  },
+  "a_terminal_pivot@long": {
+   "tokens": 5000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "a_terminal_pivot"
+  },
+  "l_longmino": {
+   "tokens": 50000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768
+  },
+  "l_finepdfs_edu": {
+   "tokens": 50000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768
+  },
+  "l_fiction": {
+   "tokens": 20000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768
+  },
+  "l_retrieval": {
+   "tokens": 45000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768
+  },
+  "l_transduction": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768
+  },
+  "r_math_v4@long": {
+   "tokens": 40000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "r_math_v4"
+  },
+  "r_science_v2@long": {
+   "tokens": 30000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "r_science_v2"
+  },
+  "r_codeio_ifm@long": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "r_codeio_ifm"
+  },
+  "r_behaviors@long": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "r_behaviors"
+  },
+  "k_code_swallow2@long": {
+   "tokens": 25000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "k_code_swallow2"
+  },
+  "k_code_stackedu@long": {
+   "tokens": 15000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "k_code_stackedu"
+  },
+  "c_behaviors_general@long": {
+   "tokens": 10000000.0,
+   "max_epochs": 1.0,
+   "minlen": 4097,
+   "maxlen": 32768,
+   "base": "c_behaviors_general"
+  },
+  "s_midtrain1_stemqa@stem": {
+   "tokens": 80000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_math_meta",
+    "d_progverif",
+    "d_omr_full",
+    "omr4k",
+    "d_tinymath",
+    "d_cranemath",
+    "d_nemo_qa",
+    "d_math",
+    "d_megamatt",
+    "numina_mt",
+    "tinygsm"
+   ],
+   "base": "s_midtrain1_stemqa",
+   "fresh": true
+  },
+  "s_dolmino_stem": {
+   "tokens": 70000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true,
+   "tags": [
+    "d_cranemath",
+    "d_math",
+    "d_megamatt",
+    "d_tinymath",
+    "d_math_meta",
+    "tinygsm"
+   ]
+  },
+  "r_math_v4": {
+   "tokens": 28000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "r_procpile": {
+   "tokens": 30000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "r_ifm_math": {
+   "tokens": 30000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "r_science_v2": {
+   "tokens": 4000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "r_libremath": {
+   "tokens": 1000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "r_openthink": {
+   "tokens": 600000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "a_agentic_v4": {
+   "tokens": 65000000.0,
+   "max_epochs": 1.2,
+   "maxlen": 4096
+  },
+  "a_if_chat_v4": {
+   "tokens": 40000000.0,
+   "max_epochs": 1.2,
+   "maxlen": 4096
+  },
+  "a_math_v4_tir": {
+   "tokens": 2000000.0,
+   "max_epochs": 1.2,
+   "maxlen": 4096
+  },
+  "k_code_swallow2": {
+   "tokens": 85000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "k_code_stackedu": {
+   "tokens": 48000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "k_code_webdense": {
+   "tokens": 8000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "r_codeio_ifm": {
+   "tokens": 36000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "r_behaviors": {
+   "tokens": 28000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "r_codeio_pyedu": {
+   "tokens": 24000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "r_logic": {
+   "tokens": 9000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "c_cosmo2": {
+   "tokens": 51000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "c_cosmo_wikihow": {
+   "tokens": 20000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "c_behaviors_general": {
+   "tokens": 20000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "fresh": true
+  },
+  "c_glucose": {
+   "tokens": 2300000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "c_conceptnet": {
+   "tokens": 1700000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "c_atomic": {
+   "tokens": 900000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "p_pretrain": {
+   "tokens": 125000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "p_pretrain_chunks": {
+   "tokens": 70000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096
+  },
+  "p_midtrain1@instr": {
+   "tokens": 40000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_flan",
+    "d_rcqa",
+    "mc_flash",
+    "mc_synth",
+    "d_flashcards"
+   ],
+   "base": "p_midtrain1"
+  },
+  "s_midtrain1_stemqa@mc": {
+   "tokens": 35000000.0,
+   "max_epochs": 1.0,
+   "maxlen": 4096,
+   "kgroup": "midtrain1",
+   "tags": [
+    "d_flashcards",
+    "mc_flash",
+    "mc_synth"
+   ],
+   "base": "s_midtrain1_stemqa"
+  },
+  "s_midtrain1_stemqa@gsm": {
+   "base": "s_midtrain1_stemqa",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 25000000.0,
+   "max_epochs": 2.0,
+   "maxlen": 4096,
+   "kgroup": "midtrain1"
+  },
+  "p_midtrain1@gsm": {
+   "base": "p_midtrain1",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 25000000.0,
+   "max_epochs": 2.0,
+   "maxlen": 4096,
+   "kgroup": "midtrain1"
+  },
+  "s_dolmino_stem@gsm": {
+   "base": "s_dolmino_stem",
+   "tags": [
+    "synth_qa"
+   ],
+   "tokens": 25000000.0,
+   "max_epochs": 2.0,
+   "maxlen": 4096
+  }
+ }
+}

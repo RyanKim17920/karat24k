@@ -1,0 +1,70 @@
+# Pretraining: 73,099 steps of 524,288 tokens at context 1,024.
+name = "pretrain"
+seed = 0
+tokens_per_step = 524288
+micro_tokens = 32768          # tokens per forward pass on one GPU
+loop = false                  # the layer 10-17 loop is added in midtrain2_s1
+copy_ramp_steps = 1844.64       # the ramp r of the copy head (karat/copy_head.py) rises linearly to 1 over 2% of the 92,232 steps
+
+[[segments]]
+seq_len = 1024
+steps = 73099
+file = "pretrain/train.bin"
+global_rope_scale = 1.0
+ssmax_pos = "row"
+
+[data]
+order = "permutation"
+order_seed = 0
+order_population = "drawn"    # permute the windows this stage draws, taken from the start of the file
+
+[optimizer]
+adamw_lr = 3e-3
+muon_lr = 5e-3
+adamw_betas = [0.9, 0.95]
+weight_decay = 0.1            # AdamW tensors with two or more dimensions, except tables, depth reads and the loop
+muon_momentum = 0.95
+muon_ns_steps = 5
+ngram_betas = [0.75, 0.95]    # the n-gram tables and the value-embedding table have their own AdamW
+ngram_weight_decay = 0.025
+clip_grad_norm = 1.0
+
+[schedule]
+warmup_steps = 1845           # 2% of the 92,232 steps of pretrain + midtrain1
+decay_start_step = 73099      # no decay in this stage
+decay_shape = "1-sqrt"
+end_factor = 1.0
+end_on_last_step = false
+
+[ema]
+beta = 0.9995
+mode = "off"
+
+[guards]
+slow_params = ["log_decay_rate", "ssmax_scale"]   # KDA decay rates and SSMax scales
+slow_lr_mult = 0.1
+kda_decay_max = 1024.0        # absolute ceiling of the decay rate
+kda_relative_cap = 2.0        # ceiling relative to the largest decay rate at the start of midtrain1
+kda_cap_source = "off"
+
+[validation]
+file = "pretrain/val.bin"
+tokens = 2097152              # windows of 1,024 tokens, evenly spaced over the file
+seq_len = 1024
+batch_size = 8
+every_steps = 250
+
+[gate]
+mode = "running_min"
+margin = 0.05
+consecutive = 2
+first_step = 2000
+grad_norm_limit = 2.0         # stop if more than grad_norm_rate of the last grad_norm_window steps exceed this
+grad_norm_rate = 0.2
+grad_norm_window = 500
+
+[checkpoint]
+rolling_seconds = 900
+keep_every_steps = 3815
+keep_full = true
+log_every_steps = 10

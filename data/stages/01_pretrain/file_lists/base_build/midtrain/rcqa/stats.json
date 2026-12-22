@@ -1,0 +1,7049 @@
+{
+"repo": "allenai/dolma3_dolmino_mix-100B-1125",
+"files": [
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f1.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f100.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f159.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f153.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f180.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f207.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f242.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f233.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f295.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f287.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f320.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f350.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f70.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f92.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f123.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f105.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f149.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f172.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f154.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f204.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f23.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f257.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f237.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f317.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f293.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f318.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f7.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f341.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f1.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f39.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f60.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f149.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f177.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f202.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f226.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f197.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f302.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f50.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f31.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f82.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f101.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f155.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f18.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f257.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f48.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f72.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f123.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f37.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f178.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f207.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f117.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f147.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f177.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f287.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f202.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f228.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f37.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f100.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f127.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f300.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f337.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f242.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f80.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f295.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f130.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f344.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f161.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f65.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f91.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f118.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f143.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f320.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f197.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f222.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f249.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f97.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f12.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f174.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f201.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f52.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f229.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f257.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f283.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f13.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f156.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f337.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f182.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f50.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f206.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f77.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f233.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f107.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f261.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f197.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f223.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f46.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f95.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f304.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f329.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f150.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f176.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f65.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f206.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f94.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f12.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f145.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f286.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f172.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f197.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f333.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f225.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f36.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f274.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f325.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f81.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f107.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f137.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f352.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f241.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f51.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f266.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f80.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f293.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f348.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f159.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f185.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f213.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f16.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f7.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f332.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f154.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f184.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f241.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f132.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f3.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f357.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f282.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f310.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f111.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f338.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f137.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f84.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f268.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f291.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f222.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f318.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f348.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f70.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f95.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f346.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f121.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f6.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f156.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f182.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f118.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f208.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f236.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f264.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f287.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f314.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f342.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f372.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f60.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f326.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f111.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f281.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f222.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f308.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f249.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f275.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f365.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f30.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f325.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f347.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f93.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f12.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f147.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f211.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f18.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f237.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f23.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f285.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f342.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f335.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f65.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f81.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f116.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f176.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f206.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f231.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f286.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f279.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f31.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f306.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f366.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f49.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f6.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f82.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f110.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f161.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f223.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f237.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f272.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f261.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f301.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f291.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f316.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f47.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f74.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f37.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f6.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f84.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f150.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f132.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f20.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f225.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f186.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f28.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f234.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f308.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f338.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f287.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f59.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f314.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f364.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f47.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f213.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f135.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f239.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f161.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f223.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f251.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f338.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f308.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f108.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f360.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f5.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f158.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f74.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f185.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f10.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f127.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f236.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f261.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f182.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f210.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f315.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f269.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f72.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f324.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f44.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f179.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f70.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f200.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f229.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f119.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f269.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f348.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f66.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f249.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f93.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f118.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f300.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f332.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f174.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f360.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f20.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f23.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f284.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f315.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f343.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f369.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f301.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f164.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f354.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f8.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f249.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f105.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f275.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f302.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f332.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f182.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f36.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f56.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f236.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f84.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f264.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f108.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f135.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f315.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f159.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f341.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f350.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f374.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f225.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f64.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f281.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f120.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f305.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f147.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f173.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f353.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f226.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f79.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f106.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f280.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f136.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f366.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f81.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f107.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f300.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f328.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f359.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f187.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f111.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f294.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f35.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f268.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f90.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f116.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f324.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f350.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f174.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f197.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f8.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f223.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f135.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f358.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f50.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f291.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f320.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f161.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f45.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f187.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f71.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f213.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f241.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f15.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f305.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f173.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f333.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f361.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f23.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f256.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f286.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f314.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f137.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f341.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f69.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f123.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f153.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f292.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f179.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f231.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f366.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f56.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f8.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f316.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f13.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f74.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f67.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f10.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f101.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f127.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f16.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f154.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f182.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f208.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f234.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f260.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f288.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f44.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f71.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f93.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f77.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f106.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f15.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f127.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f174.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f155.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f205.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f184.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f230.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f211.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f292.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f266.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f318.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f294.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f72.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f342.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f100.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f15.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f178.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f228.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f254.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f279.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f221.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f254.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f51.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f310.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f84.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f110.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f77.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f13.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f156.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f180.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f272.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f205.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f234.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f324.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f49.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f0.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f152.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f18.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f90.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f119.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f239.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f148.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f264.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f178.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f229.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f35.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f64.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f9.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f305.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f158.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f272.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f184.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f302.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f338.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f56.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f266.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f83.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f296.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f131.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f66.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f93.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f119.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f274.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f45.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f275.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f121.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f3.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f146.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f347.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f203.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f230.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f77.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f258.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f285.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f131.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f310.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f52.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f207.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f78.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f234.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f346.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f47.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f251.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f74.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f305.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f33.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f177.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f66.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f95.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f233.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f120.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f26.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f146.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f287.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f173.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f310.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f226.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f275.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f111.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f328.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f352.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f56.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f83.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f108.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f248.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f353.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f242.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f52.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f267.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f81.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f294.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f105.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f134.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f349.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f160.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f60.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f186.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f239.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f134.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f314.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f337.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f71.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f304.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f333.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f39.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f155.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f64.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f185.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f105.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f242.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f30.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f196.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f221.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f358.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f251.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f285.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00043_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f170.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00012_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f219.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f269.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f292.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f248.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f349.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f274.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f44.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f71.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f320.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00044_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f347.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f122.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f60.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00013_f9.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f119.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f237.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f288.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f315.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f248.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f343.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f328.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00045_f9.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f352.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00014_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f221.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f170.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f282.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f223.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f338.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f369.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f300.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f327.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00046_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f348.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f64.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00015_f94.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f120.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f148.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f180.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f204.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f264.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f230.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f314.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f286.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f343.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f31.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f66.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00047_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00016_f82.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f12.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f110.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f145.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f134.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f177.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f207.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f280.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f307.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f336.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f335.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f367.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f5.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f60.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00017_f83.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00048_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f111.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f110.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f134.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f302.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f292.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f318.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f48.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f346.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f372.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00018_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00049_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f176.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f133.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f200.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f226.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f187.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f254.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f280.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f235.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f288.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f6.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f316.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00019_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f340.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f115.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f365.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f48.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00050_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f136.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f266.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f291.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f309.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00020_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f335.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f361.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f134.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f50.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f159.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00051_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f186.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f100.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f210.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f237.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f158.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f262.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f184.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f211.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f316.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f240.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f45.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f27.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00021_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f325.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f352.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f152.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f45.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f18.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f71.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f202.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00052_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f230.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f121.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f26.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f145.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f337.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f221.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f59.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00022_f86.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f115.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f299.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f144.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f324.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f169.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f349.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f68.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00053_f94.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f119.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f301.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f145.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f333.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f361.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f202.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00023_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f285.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f319.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f170.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f344.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f370.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00054_f9.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f302.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f166.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f355.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f190.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00024_f80.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f25.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f106.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f129.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f158.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f333.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f360.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f238.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00055_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f136.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f316.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f16.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f342.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f65.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f240.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00025_f91.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f114.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f297.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f38.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f227.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f66.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00056_f97.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f282.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f121.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f306.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f148.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f354.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f2.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f227.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00026_f81.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f253.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f107.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f281.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f31.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f367.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00057_f82.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f272.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f108.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f301.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f329.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f36.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f188.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00027_f89.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f141.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f295.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f193.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f39.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f269.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00058_f91.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f3.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f118.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f325.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f143.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f351.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00028_f80.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f224.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f251.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f136.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f277.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f165.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f304.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f195.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f36.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f240.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f51.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f266.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00059_f78.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f292.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f321.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f135.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f346.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f46.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f189.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f72.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f214.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00029_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f242.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f127.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f278.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f306.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f176.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f334.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f2.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f362.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f231.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00060_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f288.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f113.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f315.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f138.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f342.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f44.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f70.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00030_f97.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f246.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f124.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f270.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f154.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f293.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f18.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f205.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f335.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f367.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f291.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00061_f80.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f317.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f105.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f341.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00031_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f68.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00032_f0.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00062_f97.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f100.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f129.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f161.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f155.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f196.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f183.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f209.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f244.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f236.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f271.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f261.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f30.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f289.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f47.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f352.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f72.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f55.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00000_f94.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00032_f78.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f125.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f107.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f150.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f128.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f175.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f156.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f206.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f185.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f231.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f212.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f240.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f293.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f267.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f295.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f45.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f32.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00001_f73.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f345.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f102.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f40.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f62.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f150.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00033_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f179.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f115.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f204.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f142.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f229.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f170.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f255.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f28.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f222.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f305.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f255.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f331.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f28.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00002_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f340.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f42.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00034_f78.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f198.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f131.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f221.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f157.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f181.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f206.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f235.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f327.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f26.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f5.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00003_f74.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f1.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f340.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f4.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f153.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f64.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f180.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00035_f91.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f120.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f151.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f265.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f179.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f29.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f204.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f313.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f23.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f36.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f254.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f65.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f280.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00004_f90.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f306.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f115.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f337.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f41.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f167.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00036_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f103.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f220.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f129.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f247.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f159.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f273.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f185.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f303.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f217.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f339.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f245.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f57.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f268.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00005_f84.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f322.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f132.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f346.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f163.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f192.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f67.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f216.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00037_f94.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f248.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f12.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f275.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f145.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f170.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f199.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f46.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f225.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f76.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f250.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00006_f99.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f122.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f30.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f147.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f176.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f349.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f205.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f54.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f232.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00038_f78.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f259.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f104.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f286.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f132.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f312.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f158.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f34.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f184.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f208.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00007_f79.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f235.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f11.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f263.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f140.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f290.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f168.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f323.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f20.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f348.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f225.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f48.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f252.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f75.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f279.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00039_f98.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f306.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f126.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f330.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f152.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f43.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f178.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f67.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f21.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00008_f96.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f234.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f121.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f260.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f147.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f288.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f174.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f311.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f2.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f335.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f227.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f39.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f251.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f63.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f276.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00040_f87.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f298.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f112.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f329.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f14.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f353.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f164.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f58.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f191.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00009_f85.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f218.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f109.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f249.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f139.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f272.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f17.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f3.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f194.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f324.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f22.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f354.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f243.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f53.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f268.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00041_f83.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f295.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f106.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f320.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f136.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f35.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f162.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f61.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f19.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00010_f88.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f215.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f110.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part2/00042_f24.jsonl.zst",
+"group": "wiki_to_rcqa-part2"
+},
+{
+"file": "data/ingredient1-wiki_to_rcqa-part1/00011_f135.jsonl.zst",
+"group": "wiki_to_rcqa-part1"
+}
+]
+}

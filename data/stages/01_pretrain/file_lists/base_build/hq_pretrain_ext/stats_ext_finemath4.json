@@ -1,0 +1,69 @@
+{
+"repo": "HuggingFaceTB/finemath",
+"files": [
+{
+"file": "finemath-4plus/train-00002-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00006-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00010-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00014-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00018-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00022-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00026-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00030-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00034-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00038-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00042-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00046-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00050-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00054-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00058-of-00064.parquet",
+"group": null
+},
+{
+"file": "finemath-4plus/train-00062-of-00064.parquet",
+"group": null
+}
+]
+}
